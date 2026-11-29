@@ -1,0 +1,7 @@
+# Security
+Development only: web and API bind loopback, DB has no host mapping; internal DB network, same-origin proxy. Set POSTGRES_PASSWORD in untracked .env; startup requires nonempty password. Never log DATABASE_URL or credentials; errors use safe code and correlation ID; no auth/business data implemented. Do not expose to Internet. Future auth/tenant isolation, MFA, upload validation, TLS, rate limits, backup/restore, payment replay, licensing and privacy are mandatory per source §09. Dependency audit/secret scan/CI still required before release. Report vulnerabilities privately to Owner; no security certification.
+
+## 01D reviewed security evidence
+- npm audit --audit-level=low: exit 0, found 0 vulnerabilities; pip-audit against hashed dev lock: exit 0, no known vulnerabilities. These are point-in-time results, not certification.
+- Secret scan: 299 text files, high-confidence patterns and ignore checks PASS; no exhaustive history/binary/password review. No commits yet per Owner. Review staged files before first commit. Keep .env, personal paths/logs, exported ZIPs and other confidential artifacts out of remote unless expressly approved and sanitized. Do not use force audit fixes or audit ignores.
+- No production exposure, tenant/auth/payment controls not implemented. GitHub Actions still NOT_RUN.

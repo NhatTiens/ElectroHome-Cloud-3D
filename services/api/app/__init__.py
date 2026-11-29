@@ -1,0 +1,1 @@
+"""ElectroHome API foundation."""

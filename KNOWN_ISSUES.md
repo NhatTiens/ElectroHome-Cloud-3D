@@ -1,0 +1,31 @@
+# Known issues
+- B01: Docker/Compose/PostgreSQL server absent in current sandbox; no actual DB/migration/container verification.
+- B02: DNS to npm registry fails; npm lockfile cannot be generated/verified, frontend installation/build/test blocked. Do not fabricate lock.
+- B03: psycopg driver and Ruff absent; no clean Python install or lint verification until package access. API process tests may run with existing deps.
+- B04: Source groups 340 + 26 IDs; individual semantics within each range not provided. Preserve grouping; owner/engineer to approve split before product implementation.
+- B05: no GitHub remote or Windows workspace access; CI run and real Windows test pending.
+- B06: source benchmarks, cost assumptions and electrical standards are not independently verified in this phase; no product claims.
+
+## 01B update
+- B01 unchanged: Docker, PostgreSQL and Windows unavailable; no real DB/Compose results.
+- B02 confirmed by npm offline cache miss and live EAI_AGAIN. No package-lock.json.
+- B03 confirmed by uv offline cache miss and online timeout; Ruff unavailable. No requirements.lock.txt or requirements-dev.lock.txt; Dockerfile intentionally requires real runtime lock.
+- B05 unchanged: isolated Git initialized only for limited checks (zero tracked files, no remote or commit); no Windows repo/history or CI evidence.
+- B07: new verifier and universal lock flow have been tested only in offline sandbox/gating paths. Online resolver, clean install, pip-audit and Windows execution still need validation; no claim of compatibility until tested.
+- B08: limited token/path scan is not a complete secret audit; review actual Git index, full history and evidence before sharing. UI checkbox state is not a substitute for test logs.
+
+## 01D review — supersedes historical status above
+| ID | Status | Evidence / next action |
+|---|---|---|
+| B01 | CLOSED (Windows) | docker-version, compose-up, compose-ps, db-integration PASS |
+| B02 | CLOSED (Windows) | npm lock v3 supplied, npm ci / frontend tests / audit PASS |
+| B03 | CLOSED (Windows) | Both real hashed locks, clean install and lint PASS |
+| B04 | OPEN | Owner/engineer to approve individual semantics of grouped requirements before implementing |
+| B05 | OPEN | Windows evidence received; actual remote/CI and exact commit still absent |
+| B06 | OPEN / future scope | Technical data, market sources, electrical review and benchmarks not validated |
+| B07 | CLOSED (Windows) | Online resolver and 40 local checks PASS; other platforms not universally verified |
+| B08 | OPEN | 299 text-file secret scan limited; stage review, binary and private logs review pending; no history yet |
+| B09 | OPEN / nonblocking warning | backend-unit.txt: StarletteDeprecationWarning for httpx with TestClient; 6 tests PASS. Evaluate httpx2 in a separate approved dependency change; no suppression or untested migration now. |
+| B10 | OPEN / traceability | Original verifier does not emit source/lock hashes at execution. Uploaded hashes establish review snapshot, not proof of exact run inputs; capture commit and actual CI for release. |
+
+Evidence: `docs/evidence/verify-20261129T182331424613Z` and docs/acceptance/01D-evidence-review.md. Sandbox limitations remain distinct from Windows results. GitHub Actions and Owner sign-off NOT_RUN.

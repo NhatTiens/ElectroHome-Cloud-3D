@@ -1,0 +1,411 @@
+locator,kind,original_text,review_status
+SRC-P001,paragraph,ĐỀ ÁN SẢN PHẨM  /  KẾ HOẠCH KỸ THUẬT  /  TIÊU CHÍ NGHIỆM THU,TODO
+SRC-P002,paragraph,"ELECTROHOME
+CLOUD 3D",TODO
+SRC-P003,paragraph,"Nền tảng thiết kế, mô phỏng điện dân dụng, phân tích an toàn và dự toán thi công trên đám mây",TODO
+SRC-P004,paragraph,BÁO CÁO ĐỊNH HƯỚNG TRIỂN KHAI & CHECKLIST NGHIỆM THU,TODO
+SRC-P005,paragraph,"Phiên bản 1.0  |  29/11/2026
+Trạng thái: kế hoạch đề xuất, chưa triển khai và chưa có kết quả kiểm thử.",TODO
+SRC-P006,paragraph,Phạm vi tài liệu,TODO
+SRC-P007,paragraph,22 phân hệ • 340 đầu mục gốc và các yêu cầu Cloud bổ sung • 18 tháng định hướng • cổng nghiệm thu theo phiên bản • checklist có bằng chứng và trạng thái.,TODO
+SRC-P008,paragraph,"Nguyên tắc: đồ họa chân thực, tính toán có thể kiểm chứng, giá có nguồn, hạ tầng tiết kiệm, không đánh đồng cảnh báo mô phỏng với chứng nhận an toàn điện.",TODO
+SRC-P009,paragraph,KẾ HOẠCH TRIỂN KHAI,TODO
+SRC-P010,paragraph,01. Tóm tắt điều hành & bản đồ tài liệu,TODO
+SRC-P011,paragraph,"ElectroHome Cloud 3D là sản phẩm SaaS cho phép người dùng tạo công trình, bố trí thiết bị, dựng mạng điện ảo, mô phỏng trạng thái, nhận cảnh báo và xuất dự toán theo giá thị trường Việt Nam. Sản phẩm đầu tiên hướng tới đào tạo và lập dự toán sơ bộ, sau đó mới mở rộng sang kỹ thuật công trình đã được thẩm định.",TODO
+SRC-T01-R01,table row,Quyết định | Phương án chốt,TODO
+SRC-T01-R02,table row,"Khách hàng đầu tiên | Sinh viên, trường nghề, thợ điện, nhà thầu nhỏ; thử nghiệm với 5–10 người trước.",TODO
+SRC-T01-R03,table row,"MVP | Một nhà mẫu, 30 loại/mẫu thiết bị cơ bản, nguồn một pha, thiết kế 2D/3D, tính tải, cảnh báo đào tạo, BOM, xuất dự toán.",TODO
+SRC-T01-R04,table row,"Kiến trúc | Web-first, Hybrid Cloud; CPU worker cho bài toán nặng; GPU streaming là tùy chọn trả phí sau.",TODO
+SRC-T01-R05,table row,"Điểm khác biệt | Thiết bị có thông số, giá có nguồn, kết quả mô phỏng có thể truy vết, trải nghiệm đồ họa chân thực.",TODO
+SRC-T01-R06,table row,"Điều kiện bán | Nghiệm thu MVP, có khách thử nghiệm trả phí, quy trình hỗ trợ, dữ liệu có quyền sử dụng.",TODO
+SRC-T01-R07,table row,"Ngoài phạm vi MVP | BIM đầy đủ, thiết kế thi công được chứng nhận, mô phỏng xác suất cháy, hồ quang chuyên sâu, Marketplace, IoT thật, GPU streaming.",TODO
+SRC-P012,paragraph,Mục lục theo trang,TODO
+SRC-T02-R01,table row,Trang | Nội dung,TODO
+SRC-T02-R02,table row,"3–5 | Phạm vi, luồng nghiệp vụ, kiến trúc và dữ liệu",TODO
+SRC-T02-R03,table row,"6–9 | Mô phỏng điện, đồ họa, Cloud, thị trường và dự toán",TODO
+SRC-T02-R04,table row,"10–13 | Bảo mật, phát triển, ngân sách, tiêu chí chất lượng",TODO
+SRC-T02-R05,table row,"14–24 | Checklist nghiệm thu 22 phân hệ, ánh xạ đầu mục 001–340",TODO
+SRC-T02-R06,table row,"25–27 | Cổng phát hành, kiểm thử E2E, hồ sơ nghiệm thu và nguồn tham khảo",TODO
+SRC-P013,paragraph,Các ngưỡng số liệu trong tài liệu là mục tiêu kiểm thử đề xuất. Chỉ được công bố là kết quả thực tế sau khi có báo cáo benchmark và biên bản xác nhận.,TODO
+SRC-P014,paragraph,KẾ HOẠCH TRIỂN KHAI,TODO
+SRC-P015,paragraph,02. Phạm vi và yêu cầu nghiệp vụ,TODO
+SRC-P016,paragraph,Luồng nghiệp vụ chuẩn,TODO
+SRC-P017,paragraph,Tạo công trình → Thiết kế mặt bằng → Chọn SKU/thiết bị → Bố trí và tạo kết nối → Kiểm tra mô hình → Chạy mô phỏng → Xem cảnh báo → Bóc tách vật tư → Chọn bảng giá → Xuất dự toán → Lưu phiên bản.,TODO
+SRC-T03-R01,table row,Vai trò | Quyền và kết quả cần có,TODO
+SRC-T03-R02,table row,"Người học | Thực hành trong môi trường ảo, xem giải thích, nộp bài và nhận điểm.",TODO
+SRC-T03-R03,table row,"Thợ điện / nhà thầu | Thiết kế sơ bộ, kiểm tra dữ liệu, xuất BOM và báo giá theo dự án.",TODO
+SRC-T03-R04,table row,"Kỹ sư thẩm định | Duyệt đặc tính, bộ quy tắc, bộ test; xem giới hạn mô hình và nguồn dữ liệu.",TODO
+SRC-T03-R05,table row,"Nhà cung cấp | Cập nhật SKU, catalogue, giá, đơn vị, thuế và tồn kho theo quyền.",TODO
+SRC-T03-R06,table row,"Quản trị viên | Duyệt dữ liệu, quản lý tài khoản, phân quyền, chi phí và nhật ký.",TODO
+SRC-T03-R07,table row,"Chủ nhà | Xem mô hình, ngân sách, bản báo giá và các lưu ý; không sử dụng mô phỏng thay nghiệm thu.",TODO
+SRC-P018,paragraph,Các phiên bản sản phẩm,TODO
+SRC-T04-R01,table row,Phiên bản | Phạm vi | Không đưa vào,TODO
+SRC-T04-R02,table row,"P0 / Prototype | Mạch ảo và một phòng, kiểm chứng solver. | Giá thật tự động, thanh toán.",TODO
+SRC-T04-R03,table row,"P1 / MVP | Một nhà, 30 mẫu thiết bị, BOM, nhập bảng giá, cảnh báo giới hạn. | 3 pha, GPU, IoT thật.",TODO
+SRC-T04-R04,table row,"P2 / Beta | 100 SKU có nguồn, 5 nhà mẫu, cloud worker, đào tạo thử nghiệm. | Chứng nhận thiết kế thi công.",TODO
+SRC-T04-R05,table row,"P3 / v1.0 | Tài khoản trả phí, 300 SKU, 10 nhà mẫu, báo cáo và giám sát. | Tính năng nâng cao chưa được thẩm định.",TODO
+SRC-T04-R06,table row,"P4 / Expansion | GPU tùy chọn, AI, Solar, IoT, Marketplace, 2.000 SKU mục tiêu. | Chỉ mở module khi qua cổng riêng.",TODO
+SRC-P019,paragraph,KẾ HOẠCH TRIỂN KHAI,TODO
+SRC-P020,paragraph,03. Kiến trúc hệ thống và luồng xử lý,TODO
+SRC-P021,paragraph,"MVP dùng modular monolith: một API FastAPI, PostgreSQL, một worker khi cần, web React/Three.js và object storage. Không triển khai Kubernetes hay hai engine đồ họa trước khi chứng minh nhu cầu.",TODO
+SRC-T05-R01,table row,Lớp | Công nghệ / nhiệm vụ,TODO
+SRC-T05-R02,table row,"Client | React + TypeScript + Vite, Konva cho 2D, Three.js/R3F cho 3D; Web Worker/WASM khi cần.",TODO
+SRC-T05-R03,table row,"API | FastAPI, REST; WebSocket/SSE cho tiến độ; kiểm tra quyền tại từng tài nguyên.",TODO
+SRC-T05-R04,table row,Compute | Python/NumPy/SciPy cho solver tham chiếu; chuyển lõi đã kiểm chứng sang C++/WASM nếu benchmark cần.,TODO
+SRC-T05-R05,table row,"Worker | Celery + Redis hoặc RabbitMQ; task có idempotency key, timeout, retry hữu hạn và hủy tác vụ.",TODO
+SRC-T05-R06,table row,"Data | PostgreSQL; object storage R2/S3 tương thích; URL có quyền, CDN cho asset được phép công khai.",TODO
+SRC-T05-R07,table row,"GPU tùy chọn | Unreal Engine + Pixel Streaming/WebRTC; signaling, TURN khi cần; cấp phát theo phiên độc lập.",TODO
+SRC-T05-R08,table row,"Vận hành | Docker Compose, CI/CD, metrics, logs, backup; scale ngang và Kubernetes ở giai đoạn mở rộng.",TODO
+SRC-P022,paragraph,Luồng dữ liệu bắt buộc,TODO
+SRC-P023,paragraph,• Client gửi project revision + simulation config → API kiểm tra schema/quyền → tạo job → worker nhận snapshot bất biến → lưu kết quả kèm model version → client nhận tiến độ và kết quả.,TODO
+SRC-P024,paragraph,• Render client lấy trạng thái tính toán đã chuẩn hóa; FPS không được ảnh hưởng bước tính vật lý. Cloud GPU chỉ nhận snapshot và thao tác được cấp quyền.,TODO
+SRC-P025,paragraph,"• Mọi bản dự toán sử dụng BOM từ cùng revision, price snapshot bất biến; cập nhật giá mới tạo phiên bản mới, không sửa báo giá cũ.",TODO
+SRC-P026,paragraph,"• Khi cloud lỗi: lưu bản nháp local, hiển thị trạng thái offline/queued, không hiển thị kết quả cũ như kết quả mới.",TODO
+SRC-P027,paragraph,KẾ HOẠCH TRIỂN KHAI,TODO
+SRC-P028,paragraph,"04. Mô hình dữ liệu, API và quản lý mã nguồn",TODO
+SRC-T06-R01,table row,Nhóm dữ liệu | Trường / quy tắc chính,TODO
+SRC-T06-R02,table row,"Project | project_id, organization_id, revision, schema_version, unit_system, timestamps; optimistic locking.",TODO
+SRC-T06-R03,table row,"Geometry | building, floor, room, wall, transform, mesh_id; đơn vị SI; ID ổn định giữa 2D và 3D.",TODO
+SRC-T06-R04,table row,"Electrical graph | device_instance, terminal, node, cable, circuit, phase, source, protection; liên kết port rõ ràng.",TODO
+SRC-T06-R05,table row,"Product & asset | SKU, manufacturer, model, dimensions, rating, datasheet, asset_hash, license, verified_status.",TODO
+SRC-T06-R06,table row,"Price | SKU, supplier, region, unit, currency, tax_included, valid_at, source, stock_status.",TODO
+SRC-T06-R07,table row,"Result | job_id, revision_id, solver_version, scenario, assumptions, warnings, error, result_hash.",TODO
+SRC-T06-R08,table row,"Estimate | BOM revision, price_snapshot, rounding, tax, labor, contingency, totals, missing_items.",TODO
+SRC-T06-R09,table row,"Cloud & auth | tenant, role, session, quota, usage_events, invoice, audit, retention.",TODO
+SRC-P029,paragraph,API tối thiểu,TODO
+SRC-P030,paragraph,"POST /projects; GET/PATCH /projects/{id}; POST /projects/{id}/revisions; GET /products; POST /simulations; GET /simulations/{id}; POST /simulations/{id}/cancel; POST /estimates; GET /estimates/{id}/export; POST /prices/import. Mọi endpoint ghi dữ liệu kiểm tra schema, quyền, revision và lỗi có mã.",TODO
+SRC-P031,paragraph,Cấu trúc repository,TODO
+SRC-P032,paragraph,"apps/web • services/api • services/worker • packages/project-schema • packages/electrical-core • packages/thermal-core • packages/device-sdk • packages/cost-engine • assets/manifests • infra/compose • tests/{unit,integration,reference,e2e,performance} • docs/adr.",TODO
+SRC-P033,paragraph,"Branch chính được bảo vệ; mỗi thay đổi có issue, PR, test CI và review. Không commit secret, file build, database thật, asset không có giấy phép. Version schema và solver được ghi vào từng kết quả.",TODO
+SRC-P034,paragraph,KẾ HOẠCH TRIỂN KHAI,TODO
+SRC-P035,paragraph,05. Thiết kế bộ máy mô phỏng điện – nhiệt,TODO
+SRC-P036,paragraph,Chiến lược triển khai,TODO
+SRC-P037,paragraph,"Bắt đầu bằng solver AC xác lập RMS một pha, mô hình nguồn và tải đơn giản, mạng điện dạng graph. DC hoặc ba pha, chuyển tiếp, sóng hài và mô hình chi tiết sẽ chỉ được bổ sung khi có bộ test tham chiếu. Không dùng animation thay cho kết quả solver.",TODO
+SRC-T07-R01,table row,Bộ máy | Phạm vi và kiểm chứng,TODO
+SRC-T07-R02,table row,"Electrical | Giải mạng điện theo giả thiết được công bố; kiểm tra cân bằng nút, điện áp, dòng, công suất và trạng thái hở mạch.",TODO
+SRC-T07-R03,table row,"Device model | Tách rating, tải danh định và hành vi; không tự suy diễn tham số chưa có. Khi thiếu dữ liệu, báo UNKNOWN.",TODO
+SRC-T07-R04,table row,"Protection | Đặc tính thiết bị bảo vệ từ tài liệu nhà sản xuất đã duyệt; kiểm tra tác động bằng dữ liệu tham chiếu, không dùng ngưỡng tùy tiện.",TODO
+SRC-T07-R05,table row,"Thermal | Mô hình nhiệt tập trung có điều kiện môi trường, tham số vật liệu và giới hạn; mô hình chi tiết cần dữ liệu thực nghiệm.",TODO
+SRC-T07-R06,table row,"Fault & Safety | Kịch bản ảo do chuyên gia duyệt; kết quả là cảnh báo điều kiện, không dự đoán tỷ lệ cháy nổ hoặc bảo đảm an toàn.",TODO
+SRC-T07-R07,table row,"Energy | Tích phân công suất theo thời gian; biểu giá có phiên bản, vùng áp dụng, thuế; so sánh bằng cùng kịch bản.",TODO
+SRC-P038,paragraph,Chuẩn kiểm chứng kỹ thuật,TODO
+SRC-P039,paragraph,"• Bộ test vàng: mạch tải đơn giản, mạch nhiều nhánh, hở mạch, đổi trạng thái, mất dữ liệu. So sánh với tính tay và công cụ tham chiếu như ngspice trong phạm vi tương thích [1].",TODO
+SRC-P040,paragraph,• Mục tiêu sai lệch đại lượng xác lập ≤1% với bộ test đơn giản đã duyệt (hoặc ngưỡng tuyệt đối cho giá trị gần 0); kịch bản khác dùng dung sai do kỹ sư phê duyệt.,TODO
+SRC-P041,paragraph,"• Mỗi quy tắc an toàn phải có nguồn, phiên bản, phạm vi, test đúng/sai/thiếu dữ liệu và người duyệt. Đối chiếu QCVN 12:2014/BXD, các phần TCVN 7447 phù hợp và văn bản hiện hành [2].",TODO
+SRC-P042,paragraph,KẾ HOẠCH TRIỂN KHAI,TODO
+SRC-P043,paragraph,06. Đồ họa chân thực và ngân sách hiệu năng,TODO
+SRC-P044,paragraph,"Đồ họa Web sử dụng PBR, ánh sáng bake, shadow có giới hạn, HDRI, LOD và texture nén. Thiết bị dùng model chung cho các SKU tương tự, cổng điện và thuộc tính kỹ thuật tách riêng khỏi hình học.",TODO
+SRC-T08-R01,table row,Chỉ tiêu | Mục tiêu MVP / cách đo,TODO
+SRC-T08-R02,table row,"Thiết bị tham chiếu | Laptop Windows 11, i5/Ryzen 5, RAM 8 GB, GPU tích hợp WebGL2; High: RAM 16 GB, RTX 3060 hoặc tương đương.",TODO
+SRC-T08-R03,table row,"Cảnh chuẩn | Nhà 100 m², 30 mẫu thiết bị, 50 instance, 4–6 phòng; camera path 60 giây.",TODO
+SRC-T08-R04,table row,"FPS Low/High | P95 frame time ≤33,3 ms (30 FPS) trên máy phổ thông; ≤16,7 ms (60 FPS) trên máy High.",TODO
+SRC-T08-R05,table row,"Mở giao diện | P75 ≤3 giây trên mạng 50 Mbps; đo cold cache, ghi browser và phần cứng.",TODO
+SRC-T08-R06,table row,Cảnh tương tác | P75 ≤10 giây ở chế độ Low trên mạng 50 Mbps; tải phần còn lại bất đồng bộ.,TODO
+SRC-T08-R07,table row,RAM | Working set trình duyệt cho cảnh chuẩn ≤2 GB mục tiêu; ghi peak RAM/VRAM và không tăng bất thường sau 10 lượt mở/đóng.,TODO
+SRC-T08-R08,table row,"Thao tác | P95 phản hồi UI cục bộ ≤100 ms; solver tách worker, kết quả hiển thị bất đồng bộ.",TODO
+SRC-T08-R09,table row,"Asset | GLB, Meshopt/Draco, KTX2 [3]; LOD, instancing, frustum culling; kiểm tra sai tỷ lệ, port, material, license.",TODO
+SRC-P045,paragraph,Ngân sách dung lượng mục tiêu,TODO
+SRC-P046,paragraph,"Trang chủ 1–3 MB; ứng dụng lõi 20–50 MB; một cảnh Low/Medium 40–100 MB truyền tải tùy cache; thư viện dài hạn khoảng 17–44 GB (500 model riêng, 2.000 SKU, 100 nhà mẫu). Desktop chỉ đóng gói lõi, tải asset theo yêu cầu. Chưa tính engine Unreal, bản sao, backup và dữ liệu khách hàng.",TODO
+SRC-P047,paragraph,"Không đánh đổi tính đúng kỹ thuật để tăng FPS. Tự động giảm LOD, độ phân giải hoặc hiệu ứng; người dùng có quyền khóa chất lượng.",TODO
+SRC-P048,paragraph,KẾ HOẠCH TRIỂN KHAI,TODO
+SRC-P049,paragraph,07. Cloud Computing và tối ưu chi phí,TODO
+SRC-T09-R01,table row,Chế độ | Thiết kế,TODO
+SRC-T09-R02,table row,Local | Dựng 3D và mô phỏng cơ bản tại client; lưu cache; không gọi GPU cloud.,TODO
+SRC-T09-R03,table row,"Hybrid (mặc định) | Client render; tác vụ nặng qua API/worker. Giá, dự án, báo cáo và tài nguyên trên Cloud.",TODO
+SRC-T09-R04,table row,"Cloud Ultra (sau MVP) | Unreal Pixel Streaming [4], session riêng, giới hạn thời gian, xác nhận chi phí trước khi bắt đầu; có fallback về local.",TODO
+SRC-T09-R05,table row,"Scaling | Scale worker theo độ dài queue, CPU/RAM, thời gian chờ; scale GPU theo số phiên, giới hạn ngân sách và quota.",TODO
+SRC-T09-R06,table row,"Storage/CDN | Asset có hash và immutable cache; R2 không tính egress trực tiếp theo tài liệu [5], vẫn có phí lưu trữ và request.",TODO
+SRC-P050,paragraph,Chỉ tiêu vận hành thử nghiệm,TODO
+SRC-P051,paragraph,"• Load test 50 người đồng thời trong 30 phút: API đọc P95 ≤500 ms, ghi P95 ≤800 ms (không bao gồm solver); tỷ lệ lỗi 5xx <1%; ghi rõ endpoint mix và hạ tầng.",TODO
+SRC-P052,paragraph,"• Tác vụ tính toán nhẹ: P95 ≤2 giây trên cảnh chuẩn; tác vụ nặng trả job ID, có progress/cancel/timeout, không khóa giao diện.",TODO
+SRC-P053,paragraph,"• Cloud GPU: mục tiêu 1080p/30 FPS, P95 độ trễ input-to-display ≤150 ms ở mạng thử nghiệm 50 Mbps; thử kết nối lại, mất mạng, cô lập phiên và giải phóng GPU.",TODO
+SRC-P054,paragraph,• Cảnh báo ngân sách 70/90/100%; hard cap không cấp phiên mới khi vượt hạn mức; không tự bật chế độ phát sinh phí.,TODO
+SRC-P055,paragraph,Chi phí theo phiên (giả định lập ngân sách),TODO
+SRC-P056,paragraph,"C_GPU = số giờ người dùng / (số phiên độc lập đã benchmark × hệ số sử dụng) × đơn giá GPU/giờ. Ví dụ 100 người × 5 giờ, 1 phiên/GPU, hiệu suất 75%, giá giả định 19.000đ/giờ: khoảng 12,67 triệu đồng/tháng riêng GPU. Cần cộng lưu trữ, mạng, thuế, phiên nhàn rỗi, dịch vụ phụ trợ. Không coi đây là báo giá nhà cung cấp hiện hành.",TODO
+SRC-P057,paragraph,KẾ HOẠCH TRIỂN KHAI,TODO
+SRC-P058,paragraph,"08. Giá thị trường, BOM và dự toán",TODO
+SRC-P059,paragraph,"Nguồn dữ liệu ưu tiên: hợp tác 3–5 nhà cung cấp, file Excel được phép dùng, API chính hãng, catalogue có quyền sử dụng. Không thu thập trái điều khoản hoặc đưa giá ước tính vào hệ thống như giá đã xác minh.",TODO
+SRC-T10-R01,table row,Bước | Tiêu chí xử lý,TODO
+SRC-T10-R02,table row,"Chuẩn hóa | SKU chính xác, đơn vị m/cuộn/cái, quy đổi, kích thước, mã hàng, thuế, khu vực, thời hạn.",TODO
+SRC-T10-R03,table row,Kiểm duyệt | Dữ liệu sai hoặc trùng bị tách ra; giá thiếu nguồn hoặc quá hạn được gắn cờ; không mặc định bằng 0.,TODO
+SRC-T10-R04,table row,"Bóc tách | Từ thiết bị instance, chiều dài tuyến và quy tắc phụ kiện được khai báo; không suy ra lượng dây chỉ từ diện tích.",TODO
+SRC-T10-R05,table row,"Dự toán | Chi phí vật tư = tổng số lượng × giá; nhân công theo hạng mục hoặc m²; vận chuyển, thuế, dự phòng tách dòng.",TODO
+SRC-T10-R06,table row,"Snapshot | Ghi revision công trình, nguồn và ngày giá, chính sách làm tròn; đổi giá tạo dự toán mới.",TODO
+SRC-T10-R07,table row,"Xuất hồ sơ | Excel/PDF có định dạng dễ đọc, tổng khớp với API, ghi thiếu dữ liệu, giả định và phạm vi không bao gồm.",TODO
+SRC-P060,paragraph,Ví dụ minh họa 100 m² – không phải báo giá thị trường hiện hành,TODO
+SRC-T11-R01,table row,Khoản mục | Giá trị giả định (đ),TODO
+SRC-T11-R02,table row,Vật tư | 21.990.000,TODO
+SRC-T11-R03,table row,Nhân công | 12.000.000,TODO
+SRC-T11-R04,table row,Dự phòng 5% trên 33.990.000 | 1.699.500,TODO
+SRC-T11-R05,table row,Tổng (chưa cộng thuế chưa nằm trong đơn giá) | 35.689.500,TODO
+SRC-P061,paragraph,Nghiệm thu: tối thiểu 3 BOM mẫu có tính tay đối chứng; 100% dòng có số lượng/đơn vị/nguồn giá hoặc cờ thiếu; tổng khớp đến 1 đồng theo chính sách làm tròn. Hệ thống không được tự chọn vật tư rẻ hơn khi không đáp ứng tiêu chí kỹ thuật đã xác minh.,TODO
+SRC-P062,paragraph,KẾ HOẠCH TRIỂN KHAI,TODO
+SRC-P063,paragraph,"09. Bảo mật, pháp lý và kiểm định",TODO
+SRC-T12-R01,table row,Nhóm | Yêu cầu bắt buộc,TODO
+SRC-T12-R02,table row,Xác thực | Mật khẩu băm an toàn hoặc provider; HTTPS; giới hạn đăng nhập; MFA cho admin; token hết hạn.,TODO
+SRC-T12-R03,table row,"Cách ly dữ liệu | Kiểm tra quyền theo tenant và project ở backend; kiểm thử truy cập ID của tenant khác, file riêng tư và job khác.",TODO
+SRC-T12-R04,table row,"Tải tệp | Giới hạn dung lượng, MIME và schema; chống path traversal, tải file độc hại; không chạy nội dung upload.",TODO
+SRC-T12-R05,table row,"Secrets | Lưu trong secret manager/env, không Git; rotation, quyền tối thiểu; log không chứa token hoặc dữ liệu nhạy cảm.",TODO
+SRC-T12-R06,table row,"Thanh toán | Webhook có xác minh chữ ký, chống replay, idempotency; đối soát, hoàn tiền và điều kiện sử dụng rõ ràng.",TODO
+SRC-T12-R07,table row,"Sao lưu | Backup database hằng ngày, object versioning phù hợp; thử restore; RPO ≤24h, RTO ≤4h mục tiêu MVP.",TODO
+SRC-T12-R08,table row,"Kỹ thuật điện | Dữ liệu đã duyệt, quy tắc có nguồn, ghi phạm vi; không xuất chứng chỉ hoặc cam kết an toàn công trình.",TODO
+SRC-T12-R09,table row,"Bản quyền | Danh mục license asset, code, datasheet, ảnh, tên thương hiệu; rà soát quyền thương mại và engine trước phát hành.",TODO
+SRC-T12-R10,table row,"Dữ liệu cá nhân | Chính sách riêng tư, tối thiểu hóa dữ liệu, xóa/xuất dữ liệu theo quyền và quy định áp dụng; đánh giá pháp lý trước bán.",TODO
+SRC-P064,paragraph,Nguyên tắc chặn phát hành,TODO
+SRC-P065,paragraph,"Chặn ngay khi phát hiện lỗi sai kết quả kỹ thuật trọng yếu, lỗi phân quyền, mất dữ liệu, giá hoặc tổng tiền sai, thiếu quyền tài nguyên, hoặc Cloud có thể tự phát sinh phí ngoài giới hạn. Các chức năng chưa được xác minh phải tắt bằng feature flag và gắn nhãn thử nghiệm.",TODO
+SRC-P066,paragraph,KẾ HOẠCH TRIỂN KHAI,TODO
+SRC-P067,paragraph,10. Kế hoạch phát triển 18 tháng và nhân lực,TODO
+SRC-T13-R01,table row,Giai đoạn | Sản phẩm bàn giao | Cổng nghiệm thu,TODO
+SRC-T13-R02,table row,"T1–2 / P0 | Schema, solver tham chiếu, 10–30 model logic, prototype 1 phòng. | G0: test vàng, review phạm vi.",TODO
+SRC-T13-R03,table row,"T3–4 / P1 | Nhà 3D, 2D editor, kéo thả, mạng điện, mô phỏng. | G1a: luồng thiết kế–chạy.",TODO
+SRC-T13-R04,table row,"T5–6 / P1 | Cảnh báo đào tạo, mô hình nhiệt giới hạn, test chuyên môn. | G1b: giới hạn mô hình rõ.",TODO
+SRC-T13-R05,table row,"T7–8 / P1 | BOM, import giá, dự toán, xuất báo cáo. | G1: MVP E2E đầy đủ.",TODO
+SRC-T13-R06,table row,"T9–10 / P2 | Worker, cache, object storage, pilot, 100 SKU và 5 nhà mẫu. | G2: tải, backup, UAT.",TODO
+SRC-T13-R07,table row,"T11–12 / P3 | Tài khoản, thanh toán, 300 SKU, 10 nhà mẫu, hỗ trợ. | G3: phát hành thương mại giới hạn.",TODO
+SRC-T13-R08,table row,"T13–14 / P4 | Cloud GPU thử nghiệm, streaming, quota. | G4a: chi phí, latency, cô lập.",TODO
+SRC-T13-R09,table row,"T15–16 / P4 | AI, phòng thực hành, quản lý lớp. | G4b: nội dung/AI đã duyệt.",TODO
+SRC-T13-R10,table row,"T17–18 / P4 | Pilot Solar, IoT, Marketplace. | G4c: từng module qua cổng riêng.",TODO
+SRC-P068,paragraph,Nhân lực và nhịp làm việc,TODO
+SRC-P069,paragraph,"Bạn phụ trách kiến trúc, web/backend, Cloud và quản lý sản phẩm; kỹ sư điện duyệt mô hình/quy tắc; 3D artist xây asset; QA kiểm thử độc lập; phụ trách kinh doanh lấy nguồn giá và khách thử nghiệm. Sprint 2 tuần: lập kế hoạch, phát triển, demo, review kết quả, cập nhật backlog và rủi ro.",TODO
+SRC-P070,paragraph,"18 tháng là định hướng cho bản giới hạn, không phải cam kết hoàn thành 340+ tính năng. Khi làm một mình, ưu tiên một luồng E2E có thể bán; chỉ nâng phạm vi khi có nhân lực và dữ liệu.",TODO
+SRC-P071,paragraph,KẾ HOẠCH TRIỂN KHAI,TODO
+SRC-P072,paragraph,"11. Ngân sách, doanh thu và kiểm chứng thị trường",TODO
+SRC-T14-R01,table row,Hạng mục | Ngân sách giả định,TODO
+SRC-T14-R02,table row,"Prototype tự làm | 1–5 triệu; giới hạn asset miễn phí hợp lệ, VPS nhỏ.",TODO
+SRC-T14-R03,table row,"Beta | 15–60 triệu; đồ họa, chuyên môn, kiểm thử và marketing; chưa đủ lương đội ngũ.",TODO
+SRC-T14-R04,table row,"Thương mại nhỏ | 50–200 triệu; cần tách dự toán nhân sự, kiểm định, pháp lý.",TODO
+SRC-T14-R05,table row,"Hạ tầng Hybrid ban đầu | 0,3–1,3 triệu/tháng; chưa gồm GPU/AI, vượt quota và thuế.",TODO
+SRC-T14-R06,table row,"GPU | Thuê theo giờ có quota, chi phí thực đo trước khi niêm yết.",TODO
+SRC-T14-R07,table row,Giá thuê bao thử nghiệm | Student 79k; Technician 149k; Pro 299k; Business 999k/tháng; GPU 49k/giờ chỉ là giả thuyết.,TODO
+SRC-P073,paragraph,Kế hoạch xác thực nhu cầu,TODO
+SRC-P074,paragraph,"• Phỏng vấn ít nhất 10 người thuộc nhóm mục tiêu, thu thập 5 quy trình thiết kế/báo giá thực tế đã ẩn thông tin; xác định 3 vấn đề lặp lại.",TODO
+SRC-P075,paragraph,"• Mời tối thiểu 5 người làm trọn luồng MVP; ghi thời gian, tỷ lệ hoàn thành, lỗi và mức sẵn sàng trả phí. Mục tiêu ≥4/5 hoàn thành tác vụ không cần người hỗ trợ.",TODO
+SRC-P076,paragraph,• Thử bán ít nhất 3 gói/đơn hàng pilot thực sự; không dùng lượt đăng ký miễn phí làm bằng chứng doanh thu.,TODO
+SRC-P077,paragraph,"• Theo dõi conversion, retention, chi phí hỗ trợ, CAC, ARPU, gross margin; với Cloud GPU đo cost/session và lợi nhuận gộp mỗi giờ trước khi mở bán.",TODO
+SRC-P078,paragraph,Điều kiện tiếp tục đầu tư,TODO
+SRC-P079,paragraph,"Chỉ mở rộng asset và GPU khi có nhu cầu được xác thực, số liệu sử dụng, dự toán chi phí được duyệt và không có lỗi chặn phát hành. Nếu khách chỉ cần dự toán, tập trung BOM và báo giá trước; nếu họ cần đào tạo, ưu tiên lab và bài tập.",TODO
+SRC-P080,paragraph,KẾ HOẠCH TRIỂN KHAI,TODO
+SRC-P081,paragraph,12. Quy tắc Definition of Done (DoD),TODO
+SRC-P082,paragraph,"Không tính hoàn thành vì đã viết code, có giao diện hoặc chạy demo. Một đầu mục chỉ được đánh dấu PASS khi tất cả tiêu chí sau đạt và có bằng chứng gắn với phiên bản build.",TODO
+SRC-T15-R01,table row,ID | Điều kiện hoàn thành | Bằng chứng,TODO
+SRC-T15-R02,table row,"D01 | Yêu cầu và phạm vi được ghi rõ, có acceptance criteria và trường hợp lỗi. | Issue/PR, tài liệu yêu cầu",TODO
+SRC-T15-R03,table row,"D02 | Chức năng hoạt động từ giao diện/API thật, không dùng mock làm kết quả sản xuất. | Video hoặc log E2E",TODO
+SRC-T15-R04,table row,"D03 | Unit, integration và test hồi quy liên quan PASS; test dữ liệu thiếu/sai. | CI report, test ID",TODO
+SRC-T15-R05,table row,"D04 | Kết quả kỹ thuật, tiền và dữ liệu đối chiếu với nguồn tham chiếu; không vượt phạm vi xác minh. | Golden tests, review chuyên môn",TODO
+SRC-T15-R06,table row,"D05 | Đạt mục tiêu hiệu năng tương ứng; không lỗi nghiêm trọng, mất dữ liệu hay lộ quyền. | Benchmark, security test",TODO
+SRC-T15-R07,table row,"D06 | Có thông báo lỗi, trạng thái loading/empty/offline; truy cập và thao tác cơ bản hợp lý. | UAT checklist",TODO
+SRC-T15-R08,table row,"D07 | Tài liệu sử dụng, API/schema, license, migration và rollback được cập nhật. | README, ADR, migration log",TODO
+SRC-T15-R09,table row,"D08 | Code review, version/tag, người nghiệm thu ký xác nhận; release note ghi giới hạn. | PR, tag, biên bản",TODO
+SRC-P083,paragraph,Trạng thái checklist,TODO
+SRC-P084,paragraph,TODO: chưa thực hiện; DOING: đang làm; BLOCKED: có trở ngại; READY: chờ kiểm thử; PASS: đủ DoD và bằng chứng; FAIL: kiểm thử không đạt; N/A: không áp dụng có phê duyệt và lý do. READY không phải PASS. N/A không dùng để bỏ qua yêu cầu bắt buộc.,TODO
+SRC-P085,paragraph,Tiến độ phiên bản = số đầu mục PASS / số đầu mục bắt buộc đã chốt × 100%. Đầu mục có nhiều test chỉ PASS nếu mọi test bắt buộc đều PASS. Các bảng dưới đây dùng nhóm ID để nghiệm thu theo cụm; tất cả đầu mục trong nhóm phải được đối chiếu riêng trước khi đánh PASS.,TODO
+SRC-P086,paragraph,MA TRẬN NGHIỆM THU  /  MỌI TRẠNG THÁI BAN ĐẦU: TODO,TODO
+SRC-P087,paragraph,13. Checklist phân hệ 01–02,TODO
+SRC-P088,paragraph,01. Home Designer  |  001–015  |  P1/P2,TODO
+SRC-T16-R01,table row,ID | Tiêu chí PASS (tất cả điều kiện) | Bằng chứng cần nộp | TT,TODO
+SRC-T16-R02,table row,"001–005 | Tạo, sửa, lưu nhà/phòng/tầng; 2D→3D; kích thước không âm, đơn vị nhất quán. | Test 1 nhà, 2 tầng; sai số kích thước theo schema. | TODO",TODO
+SRC-T16-R03,table row,"006–010 | Tường/sàn/trần, cửa, nội thất, nhà mẫu và vật liệu hiển thị đúng, không mất dữ liệu. | Ảnh 2D/3D + round-trip. | TODO",TODO
+SRC-T16-R04,table row,"011–015 | Nhập mặt bằng có kiểm tra định dạng; đo, sao chép, lưu mẫu; hỗ trợ loại công trình công bố. | File mẫu hợp lệ/lỗi, test sao chép. | TODO",TODO
+SRC-P089,paragraph,02. Photorealistic 3D  |  016–035  |  P1/P4,TODO
+SRC-T17-R01,table row,ID | Tiêu chí PASS (tất cả điều kiện) | Bằng chứng cần nộp | TT,TODO
+SRC-T17-R02,table row,"016–021 | Dựng hình thiết bị, PBR, ánh sáng, bóng và phản chiếu; ngày/đêm đúng cấu hình. | Ảnh đối chiếu asset; review artist. | TODO",TODO
+SRC-T17-R03,table row,"022–028 | Camera, di chuyển, zoom, xuyên tường, mặt cắt, tháo rời; không xuyên sai geometry. | Video camera path, test thao tác. | TODO",TODO
+SRC-T17-R04,table row,"029–032 | Sơ đồ, heatmap, hiệu ứng và âm thanh khớp trạng thái solver; thiếu dữ liệu có nhãn. | Test đồng bộ UI–result. | TODO",TODO
+SRC-T17-R05,table row,"033–035 | Low/Medium/High/Ultra, ảnh và video xuất đúng; không khóa giao diện. | Benchmark mục 06; file xuất. | TODO",TODO
+SRC-P090,paragraph,Người thực hiện: __________________  Người nghiệm thu: __________________  Ngày: __________,TODO
+SRC-P091,paragraph,Ghi chú / link bằng chứng / lỗi còn mở: ____________________________________________________,TODO
+SRC-P092,paragraph,MA TRẬN NGHIỆM THU  /  MỌI TRẠNG THÁI BAN ĐẦU: TODO,TODO
+SRC-P093,paragraph,14. Checklist phân hệ 03–04,TODO
+SRC-P094,paragraph,03. Device Library  |  036–062  |  P1/P4,TODO
+SRC-T18-R01,table row,ID | Tiêu chí PASS (tất cả điều kiện) | Bằng chứng cần nộp | TT,TODO
+SRC-T18-R02,table row,"036–040 | Nguồn, bảo vệ, cầu chì, dây/cáp, ống có SKU, rating, port, đơn vị và nguồn. | Duyệt catalogue và schema. | TODO",TODO
+SRC-T18-R03,table row,"041–049 | Công tắc, ổ cắm, đèn và gia dụng có kích thước, model tải, thông số/giới hạn. | 10 mẫu đối chiếu datasheet. | TODO",TODO
+SRC-T18-R04,table row,"050–056 | Động cơ, tủ, đo lường, tiếp địa, Solar, lưu trữ, dự phòng có hành vi đã duyệt. | Test từng nhóm khi mở bán. | TODO",TODO
+SRC-T18-R05,table row,"057–062 | Smart Home, cảm biến, điều khiển, sạc, phụ kiện, mẫu tùy chỉnh; validate dữ liệu. | Test CRUD/port; dữ liệu chưa duyệt có nhãn. | TODO",TODO
+SRC-P095,paragraph,04. Electrical Designer  |  063–085  |  P1/P3,TODO
+SRC-T19-R01,table row,ID | Tiêu chí PASS (tất cả điều kiện) | Bằng chứng cần nộp | TT,TODO
+SRC-T19-R02,table row,"063–070 | Kéo thả, tọa độ, sơ đồ nguyên lý/đơn tuyến/đấu nối; tuyến dây và chiều dài nhất quán. | 3 dự án fixture; đối chiếu đo hình học. | TODO",TODO
+SRC-T19-R03,table row,"071–079 | Vai trò dây, vật liệu/tiết diện, tủ, nhánh, nguồn một/ba pha, tiếp địa đúng schema. | Test graph, kiểm tra thiếu thông số. | TODO",TODO
+SRC-T19-R04,table row,"080–085 | Chiếu sáng, ổ cắm, dự phòng, kết nối hợp lệ/thiếu; đồng bộ 2D–3D không sai ID. | Round-trip; test nối/hủy nối/undo. | TODO",TODO
+SRC-P096,paragraph,Người thực hiện: __________________  Người nghiệm thu: __________________  Ngày: __________,TODO
+SRC-P097,paragraph,Ghi chú / link bằng chứng / lỗi còn mở: ____________________________________________________,TODO
+SRC-P098,paragraph,MA TRẬN NGHIỆM THU  /  MỌI TRẠNG THÁI BAN ĐẦU: TODO,TODO
+SRC-P099,paragraph,15. Checklist phân hệ 05–06,TODO
+SRC-P100,paragraph,05. Electrical Engine  |  086–110  |  P0/P4,TODO
+SRC-T20-R01,table row,ID | Tiêu chí PASS (tất cả điều kiện) | Bằng chứng cần nộp | TT,TODO
+SRC-T20-R02,table row,"086–095 | AC/DC theo phạm vi, U/I/P/Q/S/PF, tổng tải và đồng thời; không dùng giả thiết ẩn. | Golden test, dung sai mục 05. | TODO",TODO
+SRC-T20-R03,table row,"096–104 | Điện trở, sụt áp, tổn hao, dòng khởi động, tải thời gian, mất nguồn, ba pha, sóng hài. | Test tham chiếu riêng từng tính năng; tắt phần chưa duyệt. | TODO",TODO
+SRC-T20-R04,table row,"105–110 | Dung lượng nguồn, kiểm tra dây/bảo vệ, monitor và lịch sử; lưu phiên bản kết quả. | Review kỹ sư, replay có hash. | TODO",TODO
+SRC-P101,paragraph,06. Device Controller  |  111–125  |  P1/P2,TODO
+SRC-T21-R01,table row,ID | Tiêu chí PASS (tất cả điều kiện) | Bằng chứng cần nộp | TT,TODO
+SRC-T21-R02,table row,"111–114 | Bật/tắt công tắc, đèn, bảo vệ và cắm/rút ảo; sự kiện ảnh hưởng graph đúng. | E2E và log trạng thái. | TODO",TODO
+SRC-T21-R03,table row,"115–119 | Điều hòa, quạt, bếp, bơm, dimmer theo model thiết bị; giá trị ngoài dải bị từ chối. | Test biên, test mỗi nhóm. | TODO",TODO
+SRC-T21-R04,table row,"120–125 | Lịch, nhiều thiết bị, standby, chu trình, pause/resume, tăng tốc thời gian; không lệch solver. | Replay với seed/config cố định. | TODO",TODO
+SRC-P102,paragraph,Người thực hiện: __________________  Người nghiệm thu: __________________  Ngày: __________,TODO
+SRC-P103,paragraph,Ghi chú / link bằng chứng / lỗi còn mở: ____________________________________________________,TODO
+SRC-P104,paragraph,MA TRẬN NGHIỆM THU  /  MỌI TRẠNG THÁI BAN ĐẦU: TODO,TODO
+SRC-P105,paragraph,16. Checklist phân hệ 07–08,TODO
+SRC-P106,paragraph,07. Safety Engine  |  126–150  |  P1/P4,TODO
+SRC-T22-R01,table row,ID | Tiêu chí PASS (tất cả điều kiện) | Bằng chứng cần nộp | TT,TODO
+SRC-T22-R02,table row,"126–137 | Kịch bản sự cố ảo: quá tải, ngắn mạch, rò, nhiệt, cách điện, mối nối, hồ quang, điện áp, mất pha, đất, lỗi bảo vệ. | Bộ fixture chuyên gia duyệt; không dùng cho tạo sự cố thật. | TODO",TODO
+SRC-T22-R03,table row,"138–140 | MCB, RCCB/RCBO, phối hợp bảo vệ; dùng đặc tính đã xác minh; thiếu dữ liệu → UNKNOWN. | Datasheet + test tham chiếu. | TODO",TODO
+SRC-T22-R04,table row,"141–147 | Phát hiện bất thường, mức cảnh báo, vị trí, giải thích, nội dung kiểm tra, lịch sử. | Test đúng/sai/thiếu; không dự đoán % cháy. | TODO",TODO
+SRC-T22-R05,table row,"148–150 | Bài tập an toàn, quy tắc có nguồn/phiên bản, báo cáo ghi giới hạn. | Biên bản duyệt kỹ sư + PDF. | TODO",TODO
+SRC-P107,paragraph,08. Thermal Engine  |  151–162  |  P2/P4,TODO
+SRC-T23-R01,table row,ID | Tiêu chí PASS (tất cả điều kiện) | Bằng chứng cần nộp | TT,TODO
+SRC-T23-R02,table row,"151–154 | Nhiệt độ dây/thiết bị, tổn hao nhiệt, biến thiên theo thời gian; ghi giả thiết và đơn vị. | Reference test do kỹ sư duyệt. | TODO",TODO
+SRC-T23-R03,table row,"155–158 | Môi trường, lắp đặt, tản nhiệt, điểm nóng; thiếu tham số không tạo số giả. | Test sensitivity, UNKNOWN. | TODO",TODO
+SRC-T23-R04,table row,"159–162 | Heatmap, biểu đồ, cảnh báo giới hạn, so sánh thiết kế; dữ liệu khớp solver. | Ảnh + dữ liệu export + đối chiếu. | TODO",TODO
+SRC-P108,paragraph,Người thực hiện: __________________  Người nghiệm thu: __________________  Ngày: __________,TODO
+SRC-P109,paragraph,Ghi chú / link bằng chứng / lỗi còn mở: ____________________________________________________,TODO
+SRC-P110,paragraph,MA TRẬN NGHIỆM THU  /  MỌI TRẠNG THÁI BAN ĐẦU: TODO,TODO
+SRC-P111,paragraph,17. Checklist phân hệ 09–10,TODO
+SRC-P112,paragraph,09. Energy Engine  |  163–176  |  P2/P3,TODO
+SRC-T24-R01,table row,ID | Tiêu chí PASS (tất cả điều kiện) | Bằng chứng cần nộp | TT,TODO
+SRC-T24-R02,table row,163–167 | Điện năng thiết bị/phòng/tầng/nhà theo thời gian; tổng phân cấp khớp. | Fixture 24 giờ và nhiều thiết bị. | TODO,TODO
+SRC-T24-R03,table row,"168–170 | Biểu giá theo phiên bản, vùng, bậc thang/tùy chỉnh; thuế và đơn vị rõ. | Đối chiếu 3 hóa đơn giả định. | TODO",TODO
+SRC-T24-R04,table row,"171–176 | So sánh, dự báo, tải lớn, lịch dùng, tiết kiệm, báo cáo; ghi giả thiết. | Replay kịch bản và PDF. | TODO",TODO
+SRC-P113,paragraph,10. Market Engine  |  177–196  |  P1/P3,TODO
+SRC-T25-R01,table row,ID | Tiêu chí PASS (tất cả điều kiện) | Bằng chứng cần nộp | TT,TODO
+SRC-T25-R02,table row,"177–183 | Danh mục SKU/nhà cung cấp; API, Excel, catalogue và nguồn cho phép; validate và chống trùng. | Import 100 dòng đúng/sai/trùng. | TODO",TODO
+SRC-T25-R03,table row,"184–187 | Lịch cập nhật, lịch sử, so sánh giá và lọc vùng; giữ snapshot cũ. | Test update/rollback/source. | TODO",TODO
+SRC-T25-R04,table row,"188–193 | Giá lẻ/sỉ, chiết khấu, thuế, vận chuyển và tồn kho; không trộn đơn vị. | Fixture nhiều nhà cung cấp. | TODO",TODO
+SRC-T25-R05,table row,"194–196 | Tương đương kỹ thuật có duyệt; datasheet, nguồn và ngày giá hiển thị; thiếu giá được cảnh báo. | Review SKU, test giá cũ/thiếu. | TODO",TODO
+SRC-P114,paragraph,Người thực hiện: __________________  Người nghiệm thu: __________________  Ngày: __________,TODO
+SRC-P115,paragraph,Ghi chú / link bằng chứng / lỗi còn mở: ____________________________________________________,TODO
+SRC-P116,paragraph,MA TRẬN NGHIỆM THU  /  MỌI TRẠNG THÁI BAN ĐẦU: TODO,TODO
+SRC-P117,paragraph,18. Checklist phân hệ 11–12,TODO
+SRC-P118,paragraph,11. Cost Engine  |  197–222  |  P1/P3,TODO
+SRC-T26-R01,table row,ID | Tiêu chí PASS (tất cả điều kiện) | Bằng chứng cần nộp | TT,TODO
+SRC-T26-R02,table row,"197–203 | BOM thiết bị, dây, ống, phụ kiện; nhóm phòng/tầng/công trình; không đếm đôi. | 3 BOM mẫu tính tay. | TODO",TODO
+SRC-T26-R03,table row,"204–211 | Vật tư, nhân công, vận chuyển, dự phòng, phát sinh, thuế, tổng tiền đúng. | Sai lệch ≤1đ theo làm tròn. | TODO",TODO
+SRC-T26-R04,table row,"212–218 | So sánh phương án/phân khúc, tối ưu ngân sách có ràng buộc, cảnh báo, báo giá/mua hàng. | Test ràng buộc và dữ liệu thiếu. | TODO",TODO
+SRC-T26-R05,table row,"219–222 | Excel, PDF, Word theo phạm vi; lưu phiên bản báo giá độc lập, tổng khớp API. | 3 file xuất + test snapshot. | TODO",TODO
+SRC-P119,paragraph,12. AI Assistant  |  223–237  |  P4,TODO
+SRC-T27-R01,table row,ID | Tiêu chí PASS (tất cả điều kiện) | Bằng chứng cần nộp | TT,TODO
+SRC-T27-R02,table row,"223–228 | Hỏi đáp, gợi ý, giải thích solver/cảnh báo và đọc datasheet có nguồn; từ chối xác nhận an toàn. | 30 câu test, review kỹ sư. | TODO",TODO
+SRC-T27-R03,table row,"229–235 | Báo cáo, tiết kiệm, chi phí, đọc mặt bằng, bố trí, tìm thiết bị; thay đổi thiết kế cần xác nhận. | Test hallucination/nguồn/giới hạn. | TODO",TODO
+SRC-T27-R04,table row,"236–237 | Giọng nói và hướng dẫn dùng; quyền riêng tư, quota; không tự gửi dữ liệu bí mật. | UAT, security và chi phí. | TODO",TODO
+SRC-P120,paragraph,Người thực hiện: __________________  Người nghiệm thu: __________________  Ngày: __________,TODO
+SRC-P121,paragraph,Ghi chú / link bằng chứng / lỗi còn mở: ____________________________________________________,TODO
+SRC-P122,paragraph,MA TRẬN NGHIỆM THU  /  MỌI TRẠNG THÁI BAN ĐẦU: TODO,TODO
+SRC-P123,paragraph,19. Checklist phân hệ 13–14,TODO
+SRC-P124,paragraph,13. Smart Home & IoT  |  238–252  |  P4,TODO
+SRC-T28-R01,table row,ID | Tiêu chí PASS (tất cả điều kiện) | Bằng chứng cần nộp | TT,TODO
+SRC-T28-R02,table row,"238–244 | Thiết kế, cảm biến, công tắc ảo, If–Then, kịch bản, voice, lịch; chạy sandbox. | Test trigger, conflict, lịch. | TODO",TODO
+SRC-T28-R03,table row,"245–250 | ESP32/STM32, MQTT, Home Assistant, dữ liệu thật được cấp quyền và digital sync. | Lab điện áp thấp, auth, ACK; không điều khiển tải nguy hiểm. | TODO",TODO
+SRC-T28-R04,table row,"251–252 | Mất kết nối, trạng thái stale, digital twin; không tự lệnh lại khi reconnect. | Test disconnect/reconnect, fail-safe. | TODO",TODO
+SRC-P125,paragraph,14. Solar Energy  |  253–268  |  P4,TODO
+SRC-T29-R01,table row,ID | Tiêu chí PASS (tất cả điều kiện) | Bằng chứng cần nộp | TT,TODO
+SRC-T29-R02,table row,"253–257 | Thiết kế mái, bố trí pin, nắng, bóng che, sản lượng với nguồn thời tiết/giả thiết. | Test địa điểm/mái mẫu, review. | TODO",TODO
+SRC-T29-R03,table row,"258–263 | Inverter, lưu trữ, sạc/xả, hòa lưới/độc lập/Hybrid theo mô hình duyệt. | Test cân bằng năng lượng và giới hạn. | TODO",TODO
+SRC-T29-R04,table row,"264–268 | Cân bằng, chi phí, hoàn vốn, so sánh và báo cáo; giá/biểu giá có phiên bản. | Đối chiếu 3 kịch bản, PDF. | TODO",TODO
+SRC-P126,paragraph,Người thực hiện: __________________  Người nghiệm thu: __________________  Ngày: __________,TODO
+SRC-P127,paragraph,Ghi chú / link bằng chứng / lỗi còn mở: ____________________________________________________,TODO
+SRC-P128,paragraph,MA TRẬN NGHIỆM THU  /  MỌI TRẠNG THÁI BAN ĐẦU: TODO,TODO
+SRC-P129,paragraph,20. Checklist phân hệ 15–16,TODO
+SRC-P130,paragraph,15. Virtual Laboratory  |  269–286  |  P4,TODO
+SRC-T30-R01,table row,ID | Tiêu chí PASS (tất cả điều kiện) | Bằng chứng cần nộp | TT,TODO
+SRC-T30-R02,table row,"269–277 | Lab ảo: đấu nối, thiết kế, phụ tải, sơ đồ, tìm lỗi, dự toán, tủ và Solar theo mục tiêu học. | Giảng viên duyệt từng bài. | TODO",TODO
+SRC-T30-R03,table row,"278–282 | Độ khó, auto judge, giải thích lỗi, điểm và tiến độ; test đáp án hợp lệ khác nhau. | 10 bài chấm đối chiếu. | TODO",TODO
+SRC-T30-R04,table row,"283–286 | Lớp, tạo đề, thi và game kỹ sư; phân quyền, lưu bài và kết quả. | UAT lớp pilot, kiểm tra gian lận cơ bản. | TODO",TODO
+SRC-P131,paragraph,16. Project Management  |  287–304  |  P1/P4,TODO
+SRC-T31-R01,table row,ID | Tiêu chí PASS (tất cả điều kiện) | Bằng chứng cần nộp | TT,TODO
+SRC-T31-R02,table row,"287–294 | Nhiều dự án, khách/nhà thầu/nhân viên, quyền, chia sẻ, cộng tác và bình luận. | Test tenant, conflict và quyền. | TODO",TODO
+SRC-T31-R03,table row,"295–297 | Lịch sử, restore phiên bản, backup; kết quả gắn revision. | Restore drill + test revision. | TODO",TODO
+SRC-T31-R04,table row,"298–304 | Tiến độ, vật tư, chi phí thực, đối chiếu, hồ sơ nghiệm thu, bảo trì, bảo hành. | UAT công trình mẫu; không giả lập chứng nhận. | TODO",TODO
+SRC-P132,paragraph,Người thực hiện: __________________  Người nghiệm thu: __________________  Ngày: __________,TODO
+SRC-P133,paragraph,Ghi chú / link bằng chứng / lỗi còn mở: ____________________________________________________,TODO
+SRC-P134,paragraph,MA TRẬN NGHIỆM THU  /  MỌI TRẠNG THÁI BAN ĐẦU: TODO,TODO
+SRC-P135,paragraph,21. Checklist phân hệ 17–18,TODO
+SRC-P136,paragraph,17. Marketplace  |  305–318  |  P4,TODO
+SRC-T32-R01,table row,ID | Tiêu chí PASS (tất cả điều kiện) | Bằng chứng cần nộp | TT,TODO
+SRC-T32-R02,table row,"305–309 | Gian hàng, đăng SKU/asset/mẫu và giỏ hàng; kiểm duyệt quyền, nguồn và tồn kho. | UAT nhà cung cấp, license. | TODO",TODO
+SRC-T32-R03,table row,"310–315 | Yêu cầu báo giá, nhiều nhà cung cấp, so sánh, kết nối nhà thầu, đánh giá. | Test luồng RFQ và chống đánh giá giả. | TODO",TODO
+SRC-T32-R04,table row,"316–318 | Đơn hàng, hoa hồng, quảng bá có ghi nhãn; đối soát và xử lý khiếu nại. | Test tiền và chính sách, audit. | TODO",TODO
+SRC-P137,paragraph,18. Administration  |  319–340  |  P1/P3,TODO
+SRC-T33-R01,table row,ID | Tiêu chí PASS (tất cả điều kiện) | Bằng chứng cần nộp | TT,TODO
+SRC-T33-R02,table row,"319–327 | Đăng ký/đăng nhập, MFA, hồ sơ, gói, thanh toán, license, hạn, thiết bị. | Test quyền, expiry, webhook replay. | TODO",TODO
+SRC-T33-R03,table row,"328–334 | Admin, thống kê người dùng/doanh thu, tài nguyên, giá, thông báo, phản hồi. | Đối chiếu số liệu, admin role. | TODO",TODO
+SRC-T33-R04,table row,"335–340 | Cập nhật, đa ngôn ngữ, offline có giới hạn, đồng bộ, audit, bảo mật và backup. | Test nâng version, restore, security. | TODO",TODO
+SRC-P138,paragraph,Người thực hiện: __________________  Người nghiệm thu: __________________  Ngày: __________,TODO
+SRC-P139,paragraph,Ghi chú / link bằng chứng / lỗi còn mở: ____________________________________________________,TODO
+SRC-P140,paragraph,MA TRẬN NGHIỆM THU  /  MỌI TRẠNG THÁI BAN ĐẦU: TODO,TODO
+SRC-P141,paragraph,22. Checklist phân hệ 19–20,TODO
+SRC-P142,paragraph,19. Cloud Computing  |  C01–C06  |  P2/P3,TODO
+SRC-T34-R01,table row,ID | Tiêu chí PASS (tất cả điều kiện) | Bằng chứng cần nộp | TT,TODO
+SRC-T34-R02,table row,"C01–C02 | API tạo job, worker xử lý bất biến; kết quả gắn đúng project/revision; retry không nhân đôi. | Integration test kill/retry/cancel. | TODO",TODO
+SRC-T34-R03,table row,"C03–C04 | Queue, cache, CDN, storage; tải theo nhu cầu, private assets có auth; invalidation đúng. | Load test, test ACL và cache. | TODO",TODO
+SRC-T34-R04,table row,"C05–C06 | Scale worker và giới hạn tài nguyên; quota theo tenant; trạng thái khi Cloud lỗi. | k6, chaos test, log quota. | TODO",TODO
+SRC-P143,paragraph,20. Cloud Rendering  |  C07–C12  |  P4,TODO
+SRC-T35-R01,table row,ID | Tiêu chí PASS (tất cả điều kiện) | Bằng chứng cần nộp | TT,TODO
+SRC-T35-R02,table row,C07–C08 | Unreal mở đúng schema và asset; streaming WebRTC hoạt động; kiểm tra hình ảnh/trạng thái. | Video + test round-trip. | TODO,TODO
+SRC-T35-R03,table row,"C09–C10 | Mỗi phiên cô lập, login/session token, input đúng quyền; latency theo mục 07. | Test hai phiên, network benchmark. | TODO",TODO
+SRC-T35-R04,table row,"C11–C12 | Giá và xác nhận trước khi chạy, đo giờ, auto stop/reconnect, quota và fallback. | Đối soát 10 phiên; test mất mạng. | TODO",TODO
+SRC-P144,paragraph,Người thực hiện: __________________  Người nghiệm thu: __________________  Ngày: __________,TODO
+SRC-P145,paragraph,Ghi chú / link bằng chứng / lỗi còn mở: ____________________________________________________,TODO
+SRC-P146,paragraph,MA TRẬN NGHIỆM THU  /  MỌI TRẠNG THÁI BAN ĐẦU: TODO,TODO
+SRC-P147,paragraph,23. Checklist phân hệ 21–22,TODO
+SRC-P148,paragraph,21. Performance Engine  |  C13–C18  |  P1/P4,TODO
+SRC-T36-R01,table row,ID | Tiêu chí PASS (tất cả điều kiện) | Bằng chứng cần nộp | TT,TODO
+SRC-T36-R02,table row,"C13–C14 | LOD, instancing, culling, compression; asset đạt budget; tải tiến dần. | Bundle report, camera benchmark. | TODO",TODO
+SRC-T36-R03,table row,"C15–C16 | Tách worker/renderer, adaptive resolution; FPS không đổi kết quả kỹ thuật. | So sánh result hash Low/High. | TODO",TODO
+SRC-T36-R04,table row,C17–C18 | Phát hiện khả năng máy và mạng; điều chỉnh có quyền người dùng; không tự bật GPU trả phí. | Test cấu hình thấp/mạng yếu; UX. | TODO,TODO
+SRC-P149,paragraph,22. Validation & Infrastructure  |  C19–C26  |  P0/P4,TODO
+SRC-T37-R01,table row,ID | Tiêu chí PASS (tất cả điều kiện) | Bằng chứng cần nộp | TT,TODO
+SRC-T37-R02,table row,"C19–C20 | Bộ test vàng, reviewer kỹ thuật, quy tắc có nguồn và version; report giới hạn. | Sign-off + CI reference tests. | TODO",TODO
+SRC-T37-R03,table row,"C21–C22 | CI/CD, migration, rollback và giám sát; lỗi có correlation ID. | Staging deployment, rollback drill. | TODO",TODO
+SRC-T37-R04,table row,"C23–C24 | Security, backup/restore, audit và RPO/RTO; kiểm tra license/data retention. | Security report, restore log. | TODO",TODO
+SRC-T37-R05,table row,"C25–C26 | SLO, alert CPU/GPU/queue, budget hard cap, cost/session; incident runbook. | Alert drill, báo cáo chi phí. | TODO",TODO
+SRC-P150,paragraph,Người thực hiện: __________________  Người nghiệm thu: __________________  Ngày: __________,TODO
+SRC-P151,paragraph,Ghi chú / link bằng chứng / lỗi còn mở: ____________________________________________________,TODO
+SRC-P152,paragraph,RELEASE GATES,TODO
+SRC-P153,paragraph,24. Cổng nghiệm thu và quyết định phát hành,TODO
+SRC-T38-R01,table row,Cổng | Chỉ được PASS khi | Trạng thái,TODO
+SRC-T38-R02,table row,G0 – Prototype | Schema version hóa; ≥10 test vàng được duyệt PASS; 1 phòng có thể lưu và chạy; không mock kết quả solver. | TODO,TODO
+SRC-T38-R03,table row,"G1a – Design | Nhà mẫu 100 m², 30 mẫu thiết bị; bố trí/kết nối, save/load, 2D/3D, điều khiển ảo E2E PASS. | TODO",TODO
+SRC-T38-R04,table row,G1b – Simulation | Mô phỏng tải cơ bản và cảnh báo đào tạo có test đúng/sai/thiếu; review kỹ sư; nhãn giới hạn. | TODO,TODO
+SRC-T38-R05,table row,"G1 – MVP | G1a/G1b PASS; 3 BOM mẫu, import giá, PDF/Excel; 18 đầu mục MVP đạt; không lỗi chặn. | TODO",TODO
+SRC-T38-R06,table row,"G2 – Beta | 100 SKU có nguồn, 5 nhà mẫu; tải 50 user, backup/restore, UAT ≥4/5; bảo mật tenant PASS. | TODO",TODO
+SRC-T38-R07,table row,"G3 – v1.0 | 300 SKU, 10 nhà mẫu; billing, quyền, support; 3 pilot trả tiền; rollback và tài liệu PASS. | TODO",TODO
+SRC-T38-R08,table row,"G4a – GPU | Benchmark FPS/latency/cost, 10 phiên đối soát, quota, cô lập, reconnect và stop PASS. | TODO",TODO
+SRC-T38-R09,table row,G4b/c – Expansion | AI/Lab/Solar/IoT/Marketplace có nghiệm thu riêng; chỉ phát hành module đủ dữ liệu và review. | TODO,TODO
+SRC-P154,paragraph,Điều kiện bắt buộc trước mỗi release,TODO
+SRC-P155,paragraph,"• 100% tiêu chí bắt buộc của scope phiên bản PASS, không còn lỗi P0/P1; lỗi nhẹ có người chịu trách nhiệm và kế hoạch xử lý.",TODO
+SRC-P156,paragraph,"• Có bản build/tag cố định, CI xanh, tài liệu sử dụng, release note và hướng dẫn rollback; xác nhận người phụ trách sản phẩm và QA, kỹ sư điện đối với kết quả kỹ thuật.",TODO
+SRC-P157,paragraph,• Mỗi nhóm ID phải tách ra thành issue con khi triển khai; không đánh PASS chung nếu còn đầu mục con chưa đạt. Các đầu mục P4 không làm giảm tiến độ MVP khi nằm ngoài scope đã chốt.,TODO
+SRC-P158,paragraph,END-TO-END ACCEPTANCE,TODO
+SRC-P159,paragraph,25. Kịch bản kiểm thử tích hợp và MVP,TODO
+SRC-T39-R01,table row,Test ID | Thao tác / dữ liệu | Kết quả PASS,TODO
+SRC-T39-R02,table row,"E01 | Tạo nhà 100 m², 4–6 phòng; thêm, sửa, xóa thiết bị, nối dây. | 2D/3D và graph nhất quán; lưu/mở lại đúng.",TODO
+SRC-T39-R03,table row,"E02 | Bật/tắt tải ảo, đổi trạng thái; chạy test tham chiếu. | U/I/P đúng dung sai, trạng thái khớp; dữ liệu thiếu báo UNKNOWN.",TODO
+SRC-T39-R04,table row,E03 | Chạy kịch bản sự cố ảo đã duyệt. | Cảnh báo đúng fixture; vị trí/giới hạn rõ; không xác suất cháy.,TODO
+SRC-T39-R05,table row,"E04 | Bóc tách vật tư, nhập bảng giá hợp lệ và lỗi. | BOM đúng số lượng, giá thiếu được gắn cờ; không tính thiếu thành 0.",TODO
+SRC-T39-R06,table row,"E05 | Xuất Excel/PDF và cập nhật giá. | Tổng khớp, nguồn/ngày rõ; báo giá cũ không thay đổi.",TODO
+SRC-T39-R07,table row,"E06 | Reload, mất mạng khi lưu, chạy lại job. | Không mất dữ liệu đã lưu; có retry/idempotency và trạng thái rõ.",TODO
+SRC-T39-R08,table row,E07 | User B thử truy cập project/job/file của user A. | Bị từ chối; log không rò dữ liệu.,TODO
+SRC-T39-R09,table row,"E08 | Benchmark cảnh chuẩn, 10 lần mở/đóng, 50 user beta. | Đạt mục tiêu mục 06–07 hoặc chặn release tương ứng.",TODO
+SRC-T39-R10,table row,"E09 | Backup và restore staging, deploy rollback. | Dữ liệu kiểm tra khớp; RPO/RTO được đo.",TODO
+SRC-T39-R11,table row,E10 | Pilot người dùng thật tự làm thiết kế→dự toán. | ≥4/5 hoàn thành; lỗi nghiêm trọng bằng 0.,TODO
+SRC-P160,paragraph,18 đầu mục bắt buộc của MVP,TODO
+SRC-P161,paragraph,□ Nhà mẫu  □ 30 mẫu thiết bị  □ Kéo thả  □ Dây 2D  □ Đồng bộ 2D/3D  □ Bật/tắt ảo  □ Tính U/I/P  □ Phụ tải  □ Cảnh báo quá tải đào tạo  □ Hiển thị cảnh báo  □ BOM  □ Import giá và dự toán  □ Lưu/mở  □ PDF/Excel  □ VPS triển khai  □ Lazy loading  □ Benchmark  □ Kiểm chứng solver.,TODO
+SRC-P162,paragraph,Chưa có kết quả thực tế: tất cả các mục và test trên đều ở trạng thái TODO.,TODO
+SRC-P163,paragraph,HỒ SƠ NGHIỆM THU,TODO
+SRC-P164,paragraph,"26. Hồ sơ bàn giao, theo dõi và nguồn tham khảo",TODO
+SRC-P165,paragraph,Mẫu ghi nhận nghiệm thu (sao chép cho từng issue),TODO
+SRC-T40-R01,table row,Trường | Nội dung điền,TODO
+SRC-T40-R02,table row,Feature ID / phiên bản | ____________________________,TODO
+SRC-T40-R03,table row,Người thực hiện / người duyệt | ____________________________,TODO
+SRC-T40-R04,table row,Build / commit / môi trường | ____________________________,TODO
+SRC-T40-R05,table row,Test ID / dữ liệu kiểm thử | ____________________________,TODO
+SRC-T40-R06,table row,Kết quả kỳ vọng / thực tế | ____________________________,TODO
+SRC-T40-R07,table row,Link CI / video / log / báo cáo | ____________________________,TODO
+SRC-T40-R08,table row,Trạng thái / lỗi còn mở | TODO / _____________________,TODO
+SRC-T40-R09,table row,Ngày duyệt / chữ ký | ____________________________,TODO
+SRC-P166,paragraph,Nguồn kỹ thuật tham khảo (kiểm tra 29/11/2026),TODO
+SRC-P167,paragraph,[1] ngspice – Documentation: https://ngspice.sourceforge.io/docs.html,TODO
+SRC-P168,paragraph,"[2] CSDL tiêu chuẩn xây dựng – QCVN 12:2014/BXD, ghi nhận còn hiệu lực: https://tieuchuanxaydung.vsqi.gov.vn/quychuan/view?sohieu=QCVN+12%3A2014%2FBXD. Cần kiểm tra lại hiệu lực và các phần TCVN phù hợp trước phát hành.",TODO
+SRC-P169,paragraph,[3] Three.js – GLTFLoader: https://threejs.org/docs/pages/GLTFLoader.html ; KTX2Loader: https://threejs.org/docs/pages/KTX2Loader.html,TODO
+SRC-P170,paragraph,[4] Epic Games – Pixel Streaming hosting/networking: https://dev.epicgames.com/documentation/en-us/unreal-engine/hosting-and-networking-guide-for-pixel-streaming-in-unreal-engine,TODO
+SRC-P171,paragraph,[5] Cloudflare R2 – Pricing: https://developers.cloudflare.com/r2/pricing/,TODO
+SRC-P172,paragraph,"Phạm vi kiểm chứng tài liệu: đã đối chiếu nguồn kỹ thuật trên; chưa xác minh bảng giá vật tư theo SKU, báo giá GPU hiện hành, mô hình vật lý hay benchmark. Các số liệu chi phí và dung lượng là giả định. Không phải hồ sơ thiết kế điện thi công.",TODO

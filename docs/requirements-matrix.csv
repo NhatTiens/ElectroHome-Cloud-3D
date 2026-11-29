@@ -1,0 +1,367 @@
+id,module,original_group,source_locator,group_acceptance,evidence_required,status
+001,01. Home Designer  |  001–015  |  P1/P2,001–005,SRC-T16-R02,"Tạo, sửa, lưu nhà/phòng/tầng; 2D→3D; kích thước không âm, đơn vị nhất quán.","Test 1 nhà, 2 tầng; sai số kích thước theo schema.",TODO
+002,01. Home Designer  |  001–015  |  P1/P2,001–005,SRC-T16-R02,"Tạo, sửa, lưu nhà/phòng/tầng; 2D→3D; kích thước không âm, đơn vị nhất quán.","Test 1 nhà, 2 tầng; sai số kích thước theo schema.",TODO
+003,01. Home Designer  |  001–015  |  P1/P2,001–005,SRC-T16-R02,"Tạo, sửa, lưu nhà/phòng/tầng; 2D→3D; kích thước không âm, đơn vị nhất quán.","Test 1 nhà, 2 tầng; sai số kích thước theo schema.",TODO
+004,01. Home Designer  |  001–015  |  P1/P2,001–005,SRC-T16-R02,"Tạo, sửa, lưu nhà/phòng/tầng; 2D→3D; kích thước không âm, đơn vị nhất quán.","Test 1 nhà, 2 tầng; sai số kích thước theo schema.",TODO
+005,01. Home Designer  |  001–015  |  P1/P2,001–005,SRC-T16-R02,"Tạo, sửa, lưu nhà/phòng/tầng; 2D→3D; kích thước không âm, đơn vị nhất quán.","Test 1 nhà, 2 tầng; sai số kích thước theo schema.",TODO
+006,01. Home Designer  |  001–015  |  P1/P2,006–010,SRC-T16-R03,"Tường/sàn/trần, cửa, nội thất, nhà mẫu và vật liệu hiển thị đúng, không mất dữ liệu.",Ảnh 2D/3D + round-trip.,TODO
+007,01. Home Designer  |  001–015  |  P1/P2,006–010,SRC-T16-R03,"Tường/sàn/trần, cửa, nội thất, nhà mẫu và vật liệu hiển thị đúng, không mất dữ liệu.",Ảnh 2D/3D + round-trip.,TODO
+008,01. Home Designer  |  001–015  |  P1/P2,006–010,SRC-T16-R03,"Tường/sàn/trần, cửa, nội thất, nhà mẫu và vật liệu hiển thị đúng, không mất dữ liệu.",Ảnh 2D/3D + round-trip.,TODO
+009,01. Home Designer  |  001–015  |  P1/P2,006–010,SRC-T16-R03,"Tường/sàn/trần, cửa, nội thất, nhà mẫu và vật liệu hiển thị đúng, không mất dữ liệu.",Ảnh 2D/3D + round-trip.,TODO
+010,01. Home Designer  |  001–015  |  P1/P2,006–010,SRC-T16-R03,"Tường/sàn/trần, cửa, nội thất, nhà mẫu và vật liệu hiển thị đúng, không mất dữ liệu.",Ảnh 2D/3D + round-trip.,TODO
+011,01. Home Designer  |  001–015  |  P1/P2,011–015,SRC-T16-R04,"Nhập mặt bằng có kiểm tra định dạng; đo, sao chép, lưu mẫu; hỗ trợ loại công trình công bố.","File mẫu hợp lệ/lỗi, test sao chép.",TODO
+012,01. Home Designer  |  001–015  |  P1/P2,011–015,SRC-T16-R04,"Nhập mặt bằng có kiểm tra định dạng; đo, sao chép, lưu mẫu; hỗ trợ loại công trình công bố.","File mẫu hợp lệ/lỗi, test sao chép.",TODO
+013,01. Home Designer  |  001–015  |  P1/P2,011–015,SRC-T16-R04,"Nhập mặt bằng có kiểm tra định dạng; đo, sao chép, lưu mẫu; hỗ trợ loại công trình công bố.","File mẫu hợp lệ/lỗi, test sao chép.",TODO
+014,01. Home Designer  |  001–015  |  P1/P2,011–015,SRC-T16-R04,"Nhập mặt bằng có kiểm tra định dạng; đo, sao chép, lưu mẫu; hỗ trợ loại công trình công bố.","File mẫu hợp lệ/lỗi, test sao chép.",TODO
+015,01. Home Designer  |  001–015  |  P1/P2,011–015,SRC-T16-R04,"Nhập mặt bằng có kiểm tra định dạng; đo, sao chép, lưu mẫu; hỗ trợ loại công trình công bố.","File mẫu hợp lệ/lỗi, test sao chép.",TODO
+016,02. Photorealistic 3D  |  016–035  |  P1/P4,016–021,SRC-T17-R02,"Dựng hình thiết bị, PBR, ánh sáng, bóng và phản chiếu; ngày/đêm đúng cấu hình.",Ảnh đối chiếu asset; review artist.,TODO
+017,02. Photorealistic 3D  |  016–035  |  P1/P4,016–021,SRC-T17-R02,"Dựng hình thiết bị, PBR, ánh sáng, bóng và phản chiếu; ngày/đêm đúng cấu hình.",Ảnh đối chiếu asset; review artist.,TODO
+018,02. Photorealistic 3D  |  016–035  |  P1/P4,016–021,SRC-T17-R02,"Dựng hình thiết bị, PBR, ánh sáng, bóng và phản chiếu; ngày/đêm đúng cấu hình.",Ảnh đối chiếu asset; review artist.,TODO
+019,02. Photorealistic 3D  |  016–035  |  P1/P4,016–021,SRC-T17-R02,"Dựng hình thiết bị, PBR, ánh sáng, bóng và phản chiếu; ngày/đêm đúng cấu hình.",Ảnh đối chiếu asset; review artist.,TODO
+020,02. Photorealistic 3D  |  016–035  |  P1/P4,016–021,SRC-T17-R02,"Dựng hình thiết bị, PBR, ánh sáng, bóng và phản chiếu; ngày/đêm đúng cấu hình.",Ảnh đối chiếu asset; review artist.,TODO
+021,02. Photorealistic 3D  |  016–035  |  P1/P4,016–021,SRC-T17-R02,"Dựng hình thiết bị, PBR, ánh sáng, bóng và phản chiếu; ngày/đêm đúng cấu hình.",Ảnh đối chiếu asset; review artist.,TODO
+022,02. Photorealistic 3D  |  016–035  |  P1/P4,022–028,SRC-T17-R03,"Camera, di chuyển, zoom, xuyên tường, mặt cắt, tháo rời; không xuyên sai geometry.","Video camera path, test thao tác.",TODO
+023,02. Photorealistic 3D  |  016–035  |  P1/P4,022–028,SRC-T17-R03,"Camera, di chuyển, zoom, xuyên tường, mặt cắt, tháo rời; không xuyên sai geometry.","Video camera path, test thao tác.",TODO
+024,02. Photorealistic 3D  |  016–035  |  P1/P4,022–028,SRC-T17-R03,"Camera, di chuyển, zoom, xuyên tường, mặt cắt, tháo rời; không xuyên sai geometry.","Video camera path, test thao tác.",TODO
+025,02. Photorealistic 3D  |  016–035  |  P1/P4,022–028,SRC-T17-R03,"Camera, di chuyển, zoom, xuyên tường, mặt cắt, tháo rời; không xuyên sai geometry.","Video camera path, test thao tác.",TODO
+026,02. Photorealistic 3D  |  016–035  |  P1/P4,022–028,SRC-T17-R03,"Camera, di chuyển, zoom, xuyên tường, mặt cắt, tháo rời; không xuyên sai geometry.","Video camera path, test thao tác.",TODO
+027,02. Photorealistic 3D  |  016–035  |  P1/P4,022–028,SRC-T17-R03,"Camera, di chuyển, zoom, xuyên tường, mặt cắt, tháo rời; không xuyên sai geometry.","Video camera path, test thao tác.",TODO
+028,02. Photorealistic 3D  |  016–035  |  P1/P4,022–028,SRC-T17-R03,"Camera, di chuyển, zoom, xuyên tường, mặt cắt, tháo rời; không xuyên sai geometry.","Video camera path, test thao tác.",TODO
+029,02. Photorealistic 3D  |  016–035  |  P1/P4,029–032,SRC-T17-R04,"Sơ đồ, heatmap, hiệu ứng và âm thanh khớp trạng thái solver; thiếu dữ liệu có nhãn.",Test đồng bộ UI–result.,TODO
+030,02. Photorealistic 3D  |  016–035  |  P1/P4,029–032,SRC-T17-R04,"Sơ đồ, heatmap, hiệu ứng và âm thanh khớp trạng thái solver; thiếu dữ liệu có nhãn.",Test đồng bộ UI–result.,TODO
+031,02. Photorealistic 3D  |  016–035  |  P1/P4,029–032,SRC-T17-R04,"Sơ đồ, heatmap, hiệu ứng và âm thanh khớp trạng thái solver; thiếu dữ liệu có nhãn.",Test đồng bộ UI–result.,TODO
+032,02. Photorealistic 3D  |  016–035  |  P1/P4,029–032,SRC-T17-R04,"Sơ đồ, heatmap, hiệu ứng và âm thanh khớp trạng thái solver; thiếu dữ liệu có nhãn.",Test đồng bộ UI–result.,TODO
+033,02. Photorealistic 3D  |  016–035  |  P1/P4,033–035,SRC-T17-R05,"Low/Medium/High/Ultra, ảnh và video xuất đúng; không khóa giao diện.",Benchmark mục 06; file xuất.,TODO
+034,02. Photorealistic 3D  |  016–035  |  P1/P4,033–035,SRC-T17-R05,"Low/Medium/High/Ultra, ảnh và video xuất đúng; không khóa giao diện.",Benchmark mục 06; file xuất.,TODO
+035,02. Photorealistic 3D  |  016–035  |  P1/P4,033–035,SRC-T17-R05,"Low/Medium/High/Ultra, ảnh và video xuất đúng; không khóa giao diện.",Benchmark mục 06; file xuất.,TODO
+036,03. Device Library  |  036–062  |  P1/P4,036–040,SRC-T18-R02,"Nguồn, bảo vệ, cầu chì, dây/cáp, ống có SKU, rating, port, đơn vị và nguồn.",Duyệt catalogue và schema.,TODO
+037,03. Device Library  |  036–062  |  P1/P4,036–040,SRC-T18-R02,"Nguồn, bảo vệ, cầu chì, dây/cáp, ống có SKU, rating, port, đơn vị và nguồn.",Duyệt catalogue và schema.,TODO
+038,03. Device Library  |  036–062  |  P1/P4,036–040,SRC-T18-R02,"Nguồn, bảo vệ, cầu chì, dây/cáp, ống có SKU, rating, port, đơn vị và nguồn.",Duyệt catalogue và schema.,TODO
+039,03. Device Library  |  036–062  |  P1/P4,036–040,SRC-T18-R02,"Nguồn, bảo vệ, cầu chì, dây/cáp, ống có SKU, rating, port, đơn vị và nguồn.",Duyệt catalogue và schema.,TODO
+040,03. Device Library  |  036–062  |  P1/P4,036–040,SRC-T18-R02,"Nguồn, bảo vệ, cầu chì, dây/cáp, ống có SKU, rating, port, đơn vị và nguồn.",Duyệt catalogue và schema.,TODO
+041,03. Device Library  |  036–062  |  P1/P4,041–049,SRC-T18-R03,"Công tắc, ổ cắm, đèn và gia dụng có kích thước, model tải, thông số/giới hạn.",10 mẫu đối chiếu datasheet.,TODO
+042,03. Device Library  |  036–062  |  P1/P4,041–049,SRC-T18-R03,"Công tắc, ổ cắm, đèn và gia dụng có kích thước, model tải, thông số/giới hạn.",10 mẫu đối chiếu datasheet.,TODO
+043,03. Device Library  |  036–062  |  P1/P4,041–049,SRC-T18-R03,"Công tắc, ổ cắm, đèn và gia dụng có kích thước, model tải, thông số/giới hạn.",10 mẫu đối chiếu datasheet.,TODO
+044,03. Device Library  |  036–062  |  P1/P4,041–049,SRC-T18-R03,"Công tắc, ổ cắm, đèn và gia dụng có kích thước, model tải, thông số/giới hạn.",10 mẫu đối chiếu datasheet.,TODO
+045,03. Device Library  |  036–062  |  P1/P4,041–049,SRC-T18-R03,"Công tắc, ổ cắm, đèn và gia dụng có kích thước, model tải, thông số/giới hạn.",10 mẫu đối chiếu datasheet.,TODO
+046,03. Device Library  |  036–062  |  P1/P4,041–049,SRC-T18-R03,"Công tắc, ổ cắm, đèn và gia dụng có kích thước, model tải, thông số/giới hạn.",10 mẫu đối chiếu datasheet.,TODO
+047,03. Device Library  |  036–062  |  P1/P4,041–049,SRC-T18-R03,"Công tắc, ổ cắm, đèn và gia dụng có kích thước, model tải, thông số/giới hạn.",10 mẫu đối chiếu datasheet.,TODO
+048,03. Device Library  |  036–062  |  P1/P4,041–049,SRC-T18-R03,"Công tắc, ổ cắm, đèn và gia dụng có kích thước, model tải, thông số/giới hạn.",10 mẫu đối chiếu datasheet.,TODO
+049,03. Device Library  |  036–062  |  P1/P4,041–049,SRC-T18-R03,"Công tắc, ổ cắm, đèn và gia dụng có kích thước, model tải, thông số/giới hạn.",10 mẫu đối chiếu datasheet.,TODO
+050,03. Device Library  |  036–062  |  P1/P4,050–056,SRC-T18-R04,"Động cơ, tủ, đo lường, tiếp địa, Solar, lưu trữ, dự phòng có hành vi đã duyệt.",Test từng nhóm khi mở bán.,TODO
+051,03. Device Library  |  036–062  |  P1/P4,050–056,SRC-T18-R04,"Động cơ, tủ, đo lường, tiếp địa, Solar, lưu trữ, dự phòng có hành vi đã duyệt.",Test từng nhóm khi mở bán.,TODO
+052,03. Device Library  |  036–062  |  P1/P4,050–056,SRC-T18-R04,"Động cơ, tủ, đo lường, tiếp địa, Solar, lưu trữ, dự phòng có hành vi đã duyệt.",Test từng nhóm khi mở bán.,TODO
+053,03. Device Library  |  036–062  |  P1/P4,050–056,SRC-T18-R04,"Động cơ, tủ, đo lường, tiếp địa, Solar, lưu trữ, dự phòng có hành vi đã duyệt.",Test từng nhóm khi mở bán.,TODO
+054,03. Device Library  |  036–062  |  P1/P4,050–056,SRC-T18-R04,"Động cơ, tủ, đo lường, tiếp địa, Solar, lưu trữ, dự phòng có hành vi đã duyệt.",Test từng nhóm khi mở bán.,TODO
+055,03. Device Library  |  036–062  |  P1/P4,050–056,SRC-T18-R04,"Động cơ, tủ, đo lường, tiếp địa, Solar, lưu trữ, dự phòng có hành vi đã duyệt.",Test từng nhóm khi mở bán.,TODO
+056,03. Device Library  |  036–062  |  P1/P4,050–056,SRC-T18-R04,"Động cơ, tủ, đo lường, tiếp địa, Solar, lưu trữ, dự phòng có hành vi đã duyệt.",Test từng nhóm khi mở bán.,TODO
+057,03. Device Library  |  036–062  |  P1/P4,057–062,SRC-T18-R05,"Smart Home, cảm biến, điều khiển, sạc, phụ kiện, mẫu tùy chỉnh; validate dữ liệu.",Test CRUD/port; dữ liệu chưa duyệt có nhãn.,TODO
+058,03. Device Library  |  036–062  |  P1/P4,057–062,SRC-T18-R05,"Smart Home, cảm biến, điều khiển, sạc, phụ kiện, mẫu tùy chỉnh; validate dữ liệu.",Test CRUD/port; dữ liệu chưa duyệt có nhãn.,TODO
+059,03. Device Library  |  036–062  |  P1/P4,057–062,SRC-T18-R05,"Smart Home, cảm biến, điều khiển, sạc, phụ kiện, mẫu tùy chỉnh; validate dữ liệu.",Test CRUD/port; dữ liệu chưa duyệt có nhãn.,TODO
+060,03. Device Library  |  036–062  |  P1/P4,057–062,SRC-T18-R05,"Smart Home, cảm biến, điều khiển, sạc, phụ kiện, mẫu tùy chỉnh; validate dữ liệu.",Test CRUD/port; dữ liệu chưa duyệt có nhãn.,TODO
+061,03. Device Library  |  036–062  |  P1/P4,057–062,SRC-T18-R05,"Smart Home, cảm biến, điều khiển, sạc, phụ kiện, mẫu tùy chỉnh; validate dữ liệu.",Test CRUD/port; dữ liệu chưa duyệt có nhãn.,TODO
+062,03. Device Library  |  036–062  |  P1/P4,057–062,SRC-T18-R05,"Smart Home, cảm biến, điều khiển, sạc, phụ kiện, mẫu tùy chỉnh; validate dữ liệu.",Test CRUD/port; dữ liệu chưa duyệt có nhãn.,TODO
+063,04. Electrical Designer  |  063–085  |  P1/P3,063–070,SRC-T19-R02,"Kéo thả, tọa độ, sơ đồ nguyên lý/đơn tuyến/đấu nối; tuyến dây và chiều dài nhất quán.",3 dự án fixture; đối chiếu đo hình học.,TODO
+064,04. Electrical Designer  |  063–085  |  P1/P3,063–070,SRC-T19-R02,"Kéo thả, tọa độ, sơ đồ nguyên lý/đơn tuyến/đấu nối; tuyến dây và chiều dài nhất quán.",3 dự án fixture; đối chiếu đo hình học.,TODO
+065,04. Electrical Designer  |  063–085  |  P1/P3,063–070,SRC-T19-R02,"Kéo thả, tọa độ, sơ đồ nguyên lý/đơn tuyến/đấu nối; tuyến dây và chiều dài nhất quán.",3 dự án fixture; đối chiếu đo hình học.,TODO
+066,04. Electrical Designer  |  063–085  |  P1/P3,063–070,SRC-T19-R02,"Kéo thả, tọa độ, sơ đồ nguyên lý/đơn tuyến/đấu nối; tuyến dây và chiều dài nhất quán.",3 dự án fixture; đối chiếu đo hình học.,TODO
+067,04. Electrical Designer  |  063–085  |  P1/P3,063–070,SRC-T19-R02,"Kéo thả, tọa độ, sơ đồ nguyên lý/đơn tuyến/đấu nối; tuyến dây và chiều dài nhất quán.",3 dự án fixture; đối chiếu đo hình học.,TODO
+068,04. Electrical Designer  |  063–085  |  P1/P3,063–070,SRC-T19-R02,"Kéo thả, tọa độ, sơ đồ nguyên lý/đơn tuyến/đấu nối; tuyến dây và chiều dài nhất quán.",3 dự án fixture; đối chiếu đo hình học.,TODO
+069,04. Electrical Designer  |  063–085  |  P1/P3,063–070,SRC-T19-R02,"Kéo thả, tọa độ, sơ đồ nguyên lý/đơn tuyến/đấu nối; tuyến dây và chiều dài nhất quán.",3 dự án fixture; đối chiếu đo hình học.,TODO
+070,04. Electrical Designer  |  063–085  |  P1/P3,063–070,SRC-T19-R02,"Kéo thả, tọa độ, sơ đồ nguyên lý/đơn tuyến/đấu nối; tuyến dây và chiều dài nhất quán.",3 dự án fixture; đối chiếu đo hình học.,TODO
+071,04. Electrical Designer  |  063–085  |  P1/P3,071–079,SRC-T19-R03,"Vai trò dây, vật liệu/tiết diện, tủ, nhánh, nguồn một/ba pha, tiếp địa đúng schema.","Test graph, kiểm tra thiếu thông số.",TODO
+072,04. Electrical Designer  |  063–085  |  P1/P3,071–079,SRC-T19-R03,"Vai trò dây, vật liệu/tiết diện, tủ, nhánh, nguồn một/ba pha, tiếp địa đúng schema.","Test graph, kiểm tra thiếu thông số.",TODO
+073,04. Electrical Designer  |  063–085  |  P1/P3,071–079,SRC-T19-R03,"Vai trò dây, vật liệu/tiết diện, tủ, nhánh, nguồn một/ba pha, tiếp địa đúng schema.","Test graph, kiểm tra thiếu thông số.",TODO
+074,04. Electrical Designer  |  063–085  |  P1/P3,071–079,SRC-T19-R03,"Vai trò dây, vật liệu/tiết diện, tủ, nhánh, nguồn một/ba pha, tiếp địa đúng schema.","Test graph, kiểm tra thiếu thông số.",TODO
+075,04. Electrical Designer  |  063–085  |  P1/P3,071–079,SRC-T19-R03,"Vai trò dây, vật liệu/tiết diện, tủ, nhánh, nguồn một/ba pha, tiếp địa đúng schema.","Test graph, kiểm tra thiếu thông số.",TODO
+076,04. Electrical Designer  |  063–085  |  P1/P3,071–079,SRC-T19-R03,"Vai trò dây, vật liệu/tiết diện, tủ, nhánh, nguồn một/ba pha, tiếp địa đúng schema.","Test graph, kiểm tra thiếu thông số.",TODO
+077,04. Electrical Designer  |  063–085  |  P1/P3,071–079,SRC-T19-R03,"Vai trò dây, vật liệu/tiết diện, tủ, nhánh, nguồn một/ba pha, tiếp địa đúng schema.","Test graph, kiểm tra thiếu thông số.",TODO
+078,04. Electrical Designer  |  063–085  |  P1/P3,071–079,SRC-T19-R03,"Vai trò dây, vật liệu/tiết diện, tủ, nhánh, nguồn một/ba pha, tiếp địa đúng schema.","Test graph, kiểm tra thiếu thông số.",TODO
+079,04. Electrical Designer  |  063–085  |  P1/P3,071–079,SRC-T19-R03,"Vai trò dây, vật liệu/tiết diện, tủ, nhánh, nguồn một/ba pha, tiếp địa đúng schema.","Test graph, kiểm tra thiếu thông số.",TODO
+080,04. Electrical Designer  |  063–085  |  P1/P3,080–085,SRC-T19-R04,"Chiếu sáng, ổ cắm, dự phòng, kết nối hợp lệ/thiếu; đồng bộ 2D–3D không sai ID.",Round-trip; test nối/hủy nối/undo.,TODO
+081,04. Electrical Designer  |  063–085  |  P1/P3,080–085,SRC-T19-R04,"Chiếu sáng, ổ cắm, dự phòng, kết nối hợp lệ/thiếu; đồng bộ 2D–3D không sai ID.",Round-trip; test nối/hủy nối/undo.,TODO
+082,04. Electrical Designer  |  063–085  |  P1/P3,080–085,SRC-T19-R04,"Chiếu sáng, ổ cắm, dự phòng, kết nối hợp lệ/thiếu; đồng bộ 2D–3D không sai ID.",Round-trip; test nối/hủy nối/undo.,TODO
+083,04. Electrical Designer  |  063–085  |  P1/P3,080–085,SRC-T19-R04,"Chiếu sáng, ổ cắm, dự phòng, kết nối hợp lệ/thiếu; đồng bộ 2D–3D không sai ID.",Round-trip; test nối/hủy nối/undo.,TODO
+084,04. Electrical Designer  |  063–085  |  P1/P3,080–085,SRC-T19-R04,"Chiếu sáng, ổ cắm, dự phòng, kết nối hợp lệ/thiếu; đồng bộ 2D–3D không sai ID.",Round-trip; test nối/hủy nối/undo.,TODO
+085,04. Electrical Designer  |  063–085  |  P1/P3,080–085,SRC-T19-R04,"Chiếu sáng, ổ cắm, dự phòng, kết nối hợp lệ/thiếu; đồng bộ 2D–3D không sai ID.",Round-trip; test nối/hủy nối/undo.,TODO
+086,05. Electrical Engine  |  086–110  |  P0/P4,086–095,SRC-T20-R02,"AC/DC theo phạm vi, U/I/P/Q/S/PF, tổng tải và đồng thời; không dùng giả thiết ẩn.","Golden test, dung sai mục 05.",TODO
+087,05. Electrical Engine  |  086–110  |  P0/P4,086–095,SRC-T20-R02,"AC/DC theo phạm vi, U/I/P/Q/S/PF, tổng tải và đồng thời; không dùng giả thiết ẩn.","Golden test, dung sai mục 05.",TODO
+088,05. Electrical Engine  |  086–110  |  P0/P4,086–095,SRC-T20-R02,"AC/DC theo phạm vi, U/I/P/Q/S/PF, tổng tải và đồng thời; không dùng giả thiết ẩn.","Golden test, dung sai mục 05.",TODO
+089,05. Electrical Engine  |  086–110  |  P0/P4,086–095,SRC-T20-R02,"AC/DC theo phạm vi, U/I/P/Q/S/PF, tổng tải và đồng thời; không dùng giả thiết ẩn.","Golden test, dung sai mục 05.",TODO
+090,05. Electrical Engine  |  086–110  |  P0/P4,086–095,SRC-T20-R02,"AC/DC theo phạm vi, U/I/P/Q/S/PF, tổng tải và đồng thời; không dùng giả thiết ẩn.","Golden test, dung sai mục 05.",TODO
+091,05. Electrical Engine  |  086–110  |  P0/P4,086–095,SRC-T20-R02,"AC/DC theo phạm vi, U/I/P/Q/S/PF, tổng tải và đồng thời; không dùng giả thiết ẩn.","Golden test, dung sai mục 05.",TODO
+092,05. Electrical Engine  |  086–110  |  P0/P4,086–095,SRC-T20-R02,"AC/DC theo phạm vi, U/I/P/Q/S/PF, tổng tải và đồng thời; không dùng giả thiết ẩn.","Golden test, dung sai mục 05.",TODO
+093,05. Electrical Engine  |  086–110  |  P0/P4,086–095,SRC-T20-R02,"AC/DC theo phạm vi, U/I/P/Q/S/PF, tổng tải và đồng thời; không dùng giả thiết ẩn.","Golden test, dung sai mục 05.",TODO
+094,05. Electrical Engine  |  086–110  |  P0/P4,086–095,SRC-T20-R02,"AC/DC theo phạm vi, U/I/P/Q/S/PF, tổng tải và đồng thời; không dùng giả thiết ẩn.","Golden test, dung sai mục 05.",TODO
+095,05. Electrical Engine  |  086–110  |  P0/P4,086–095,SRC-T20-R02,"AC/DC theo phạm vi, U/I/P/Q/S/PF, tổng tải và đồng thời; không dùng giả thiết ẩn.","Golden test, dung sai mục 05.",TODO
+096,05. Electrical Engine  |  086–110  |  P0/P4,096–104,SRC-T20-R03,"Điện trở, sụt áp, tổn hao, dòng khởi động, tải thời gian, mất nguồn, ba pha, sóng hài.",Test tham chiếu riêng từng tính năng; tắt phần chưa duyệt.,TODO
+097,05. Electrical Engine  |  086–110  |  P0/P4,096–104,SRC-T20-R03,"Điện trở, sụt áp, tổn hao, dòng khởi động, tải thời gian, mất nguồn, ba pha, sóng hài.",Test tham chiếu riêng từng tính năng; tắt phần chưa duyệt.,TODO
+098,05. Electrical Engine  |  086–110  |  P0/P4,096–104,SRC-T20-R03,"Điện trở, sụt áp, tổn hao, dòng khởi động, tải thời gian, mất nguồn, ba pha, sóng hài.",Test tham chiếu riêng từng tính năng; tắt phần chưa duyệt.,TODO
+099,05. Electrical Engine  |  086–110  |  P0/P4,096–104,SRC-T20-R03,"Điện trở, sụt áp, tổn hao, dòng khởi động, tải thời gian, mất nguồn, ba pha, sóng hài.",Test tham chiếu riêng từng tính năng; tắt phần chưa duyệt.,TODO
+100,05. Electrical Engine  |  086–110  |  P0/P4,096–104,SRC-T20-R03,"Điện trở, sụt áp, tổn hao, dòng khởi động, tải thời gian, mất nguồn, ba pha, sóng hài.",Test tham chiếu riêng từng tính năng; tắt phần chưa duyệt.,TODO
+101,05. Electrical Engine  |  086–110  |  P0/P4,096–104,SRC-T20-R03,"Điện trở, sụt áp, tổn hao, dòng khởi động, tải thời gian, mất nguồn, ba pha, sóng hài.",Test tham chiếu riêng từng tính năng; tắt phần chưa duyệt.,TODO
+102,05. Electrical Engine  |  086–110  |  P0/P4,096–104,SRC-T20-R03,"Điện trở, sụt áp, tổn hao, dòng khởi động, tải thời gian, mất nguồn, ba pha, sóng hài.",Test tham chiếu riêng từng tính năng; tắt phần chưa duyệt.,TODO
+103,05. Electrical Engine  |  086–110  |  P0/P4,096–104,SRC-T20-R03,"Điện trở, sụt áp, tổn hao, dòng khởi động, tải thời gian, mất nguồn, ba pha, sóng hài.",Test tham chiếu riêng từng tính năng; tắt phần chưa duyệt.,TODO
+104,05. Electrical Engine  |  086–110  |  P0/P4,096–104,SRC-T20-R03,"Điện trở, sụt áp, tổn hao, dòng khởi động, tải thời gian, mất nguồn, ba pha, sóng hài.",Test tham chiếu riêng từng tính năng; tắt phần chưa duyệt.,TODO
+105,05. Electrical Engine  |  086–110  |  P0/P4,105–110,SRC-T20-R04,"Dung lượng nguồn, kiểm tra dây/bảo vệ, monitor và lịch sử; lưu phiên bản kết quả.","Review kỹ sư, replay có hash.",TODO
+106,05. Electrical Engine  |  086–110  |  P0/P4,105–110,SRC-T20-R04,"Dung lượng nguồn, kiểm tra dây/bảo vệ, monitor và lịch sử; lưu phiên bản kết quả.","Review kỹ sư, replay có hash.",TODO
+107,05. Electrical Engine  |  086–110  |  P0/P4,105–110,SRC-T20-R04,"Dung lượng nguồn, kiểm tra dây/bảo vệ, monitor và lịch sử; lưu phiên bản kết quả.","Review kỹ sư, replay có hash.",TODO
+108,05. Electrical Engine  |  086–110  |  P0/P4,105–110,SRC-T20-R04,"Dung lượng nguồn, kiểm tra dây/bảo vệ, monitor và lịch sử; lưu phiên bản kết quả.","Review kỹ sư, replay có hash.",TODO
+109,05. Electrical Engine  |  086–110  |  P0/P4,105–110,SRC-T20-R04,"Dung lượng nguồn, kiểm tra dây/bảo vệ, monitor và lịch sử; lưu phiên bản kết quả.","Review kỹ sư, replay có hash.",TODO
+110,05. Electrical Engine  |  086–110  |  P0/P4,105–110,SRC-T20-R04,"Dung lượng nguồn, kiểm tra dây/bảo vệ, monitor và lịch sử; lưu phiên bản kết quả.","Review kỹ sư, replay có hash.",TODO
+111,06. Device Controller  |  111–125  |  P1/P2,111–114,SRC-T21-R02,"Bật/tắt công tắc, đèn, bảo vệ và cắm/rút ảo; sự kiện ảnh hưởng graph đúng.",E2E và log trạng thái.,TODO
+112,06. Device Controller  |  111–125  |  P1/P2,111–114,SRC-T21-R02,"Bật/tắt công tắc, đèn, bảo vệ và cắm/rút ảo; sự kiện ảnh hưởng graph đúng.",E2E và log trạng thái.,TODO
+113,06. Device Controller  |  111–125  |  P1/P2,111–114,SRC-T21-R02,"Bật/tắt công tắc, đèn, bảo vệ và cắm/rút ảo; sự kiện ảnh hưởng graph đúng.",E2E và log trạng thái.,TODO
+114,06. Device Controller  |  111–125  |  P1/P2,111–114,SRC-T21-R02,"Bật/tắt công tắc, đèn, bảo vệ và cắm/rút ảo; sự kiện ảnh hưởng graph đúng.",E2E và log trạng thái.,TODO
+115,06. Device Controller  |  111–125  |  P1/P2,115–119,SRC-T21-R03,"Điều hòa, quạt, bếp, bơm, dimmer theo model thiết bị; giá trị ngoài dải bị từ chối.","Test biên, test mỗi nhóm.",TODO
+116,06. Device Controller  |  111–125  |  P1/P2,115–119,SRC-T21-R03,"Điều hòa, quạt, bếp, bơm, dimmer theo model thiết bị; giá trị ngoài dải bị từ chối.","Test biên, test mỗi nhóm.",TODO
+117,06. Device Controller  |  111–125  |  P1/P2,115–119,SRC-T21-R03,"Điều hòa, quạt, bếp, bơm, dimmer theo model thiết bị; giá trị ngoài dải bị từ chối.","Test biên, test mỗi nhóm.",TODO
+118,06. Device Controller  |  111–125  |  P1/P2,115–119,SRC-T21-R03,"Điều hòa, quạt, bếp, bơm, dimmer theo model thiết bị; giá trị ngoài dải bị từ chối.","Test biên, test mỗi nhóm.",TODO
+119,06. Device Controller  |  111–125  |  P1/P2,115–119,SRC-T21-R03,"Điều hòa, quạt, bếp, bơm, dimmer theo model thiết bị; giá trị ngoài dải bị từ chối.","Test biên, test mỗi nhóm.",TODO
+120,06. Device Controller  |  111–125  |  P1/P2,120–125,SRC-T21-R04,"Lịch, nhiều thiết bị, standby, chu trình, pause/resume, tăng tốc thời gian; không lệch solver.",Replay với seed/config cố định.,TODO
+121,06. Device Controller  |  111–125  |  P1/P2,120–125,SRC-T21-R04,"Lịch, nhiều thiết bị, standby, chu trình, pause/resume, tăng tốc thời gian; không lệch solver.",Replay với seed/config cố định.,TODO
+122,06. Device Controller  |  111–125  |  P1/P2,120–125,SRC-T21-R04,"Lịch, nhiều thiết bị, standby, chu trình, pause/resume, tăng tốc thời gian; không lệch solver.",Replay với seed/config cố định.,TODO
+123,06. Device Controller  |  111–125  |  P1/P2,120–125,SRC-T21-R04,"Lịch, nhiều thiết bị, standby, chu trình, pause/resume, tăng tốc thời gian; không lệch solver.",Replay với seed/config cố định.,TODO
+124,06. Device Controller  |  111–125  |  P1/P2,120–125,SRC-T21-R04,"Lịch, nhiều thiết bị, standby, chu trình, pause/resume, tăng tốc thời gian; không lệch solver.",Replay với seed/config cố định.,TODO
+125,06. Device Controller  |  111–125  |  P1/P2,120–125,SRC-T21-R04,"Lịch, nhiều thiết bị, standby, chu trình, pause/resume, tăng tốc thời gian; không lệch solver.",Replay với seed/config cố định.,TODO
+126,07. Safety Engine  |  126–150  |  P1/P4,126–137,SRC-T22-R02,"Kịch bản sự cố ảo: quá tải, ngắn mạch, rò, nhiệt, cách điện, mối nối, hồ quang, điện áp, mất pha, đất, lỗi bảo vệ.",Bộ fixture chuyên gia duyệt; không dùng cho tạo sự cố thật.,TODO
+127,07. Safety Engine  |  126–150  |  P1/P4,126–137,SRC-T22-R02,"Kịch bản sự cố ảo: quá tải, ngắn mạch, rò, nhiệt, cách điện, mối nối, hồ quang, điện áp, mất pha, đất, lỗi bảo vệ.",Bộ fixture chuyên gia duyệt; không dùng cho tạo sự cố thật.,TODO
+128,07. Safety Engine  |  126–150  |  P1/P4,126–137,SRC-T22-R02,"Kịch bản sự cố ảo: quá tải, ngắn mạch, rò, nhiệt, cách điện, mối nối, hồ quang, điện áp, mất pha, đất, lỗi bảo vệ.",Bộ fixture chuyên gia duyệt; không dùng cho tạo sự cố thật.,TODO
+129,07. Safety Engine  |  126–150  |  P1/P4,126–137,SRC-T22-R02,"Kịch bản sự cố ảo: quá tải, ngắn mạch, rò, nhiệt, cách điện, mối nối, hồ quang, điện áp, mất pha, đất, lỗi bảo vệ.",Bộ fixture chuyên gia duyệt; không dùng cho tạo sự cố thật.,TODO
+130,07. Safety Engine  |  126–150  |  P1/P4,126–137,SRC-T22-R02,"Kịch bản sự cố ảo: quá tải, ngắn mạch, rò, nhiệt, cách điện, mối nối, hồ quang, điện áp, mất pha, đất, lỗi bảo vệ.",Bộ fixture chuyên gia duyệt; không dùng cho tạo sự cố thật.,TODO
+131,07. Safety Engine  |  126–150  |  P1/P4,126–137,SRC-T22-R02,"Kịch bản sự cố ảo: quá tải, ngắn mạch, rò, nhiệt, cách điện, mối nối, hồ quang, điện áp, mất pha, đất, lỗi bảo vệ.",Bộ fixture chuyên gia duyệt; không dùng cho tạo sự cố thật.,TODO
+132,07. Safety Engine  |  126–150  |  P1/P4,126–137,SRC-T22-R02,"Kịch bản sự cố ảo: quá tải, ngắn mạch, rò, nhiệt, cách điện, mối nối, hồ quang, điện áp, mất pha, đất, lỗi bảo vệ.",Bộ fixture chuyên gia duyệt; không dùng cho tạo sự cố thật.,TODO
+133,07. Safety Engine  |  126–150  |  P1/P4,126–137,SRC-T22-R02,"Kịch bản sự cố ảo: quá tải, ngắn mạch, rò, nhiệt, cách điện, mối nối, hồ quang, điện áp, mất pha, đất, lỗi bảo vệ.",Bộ fixture chuyên gia duyệt; không dùng cho tạo sự cố thật.,TODO
+134,07. Safety Engine  |  126–150  |  P1/P4,126–137,SRC-T22-R02,"Kịch bản sự cố ảo: quá tải, ngắn mạch, rò, nhiệt, cách điện, mối nối, hồ quang, điện áp, mất pha, đất, lỗi bảo vệ.",Bộ fixture chuyên gia duyệt; không dùng cho tạo sự cố thật.,TODO
+135,07. Safety Engine  |  126–150  |  P1/P4,126–137,SRC-T22-R02,"Kịch bản sự cố ảo: quá tải, ngắn mạch, rò, nhiệt, cách điện, mối nối, hồ quang, điện áp, mất pha, đất, lỗi bảo vệ.",Bộ fixture chuyên gia duyệt; không dùng cho tạo sự cố thật.,TODO
+136,07. Safety Engine  |  126–150  |  P1/P4,126–137,SRC-T22-R02,"Kịch bản sự cố ảo: quá tải, ngắn mạch, rò, nhiệt, cách điện, mối nối, hồ quang, điện áp, mất pha, đất, lỗi bảo vệ.",Bộ fixture chuyên gia duyệt; không dùng cho tạo sự cố thật.,TODO
+137,07. Safety Engine  |  126–150  |  P1/P4,126–137,SRC-T22-R02,"Kịch bản sự cố ảo: quá tải, ngắn mạch, rò, nhiệt, cách điện, mối nối, hồ quang, điện áp, mất pha, đất, lỗi bảo vệ.",Bộ fixture chuyên gia duyệt; không dùng cho tạo sự cố thật.,TODO
+138,07. Safety Engine  |  126–150  |  P1/P4,138–140,SRC-T22-R03,"MCB, RCCB/RCBO, phối hợp bảo vệ; dùng đặc tính đã xác minh; thiếu dữ liệu → UNKNOWN.",Datasheet + test tham chiếu.,TODO
+139,07. Safety Engine  |  126–150  |  P1/P4,138–140,SRC-T22-R03,"MCB, RCCB/RCBO, phối hợp bảo vệ; dùng đặc tính đã xác minh; thiếu dữ liệu → UNKNOWN.",Datasheet + test tham chiếu.,TODO
+140,07. Safety Engine  |  126–150  |  P1/P4,138–140,SRC-T22-R03,"MCB, RCCB/RCBO, phối hợp bảo vệ; dùng đặc tính đã xác minh; thiếu dữ liệu → UNKNOWN.",Datasheet + test tham chiếu.,TODO
+141,07. Safety Engine  |  126–150  |  P1/P4,141–147,SRC-T22-R04,"Phát hiện bất thường, mức cảnh báo, vị trí, giải thích, nội dung kiểm tra, lịch sử.",Test đúng/sai/thiếu; không dự đoán % cháy.,TODO
+142,07. Safety Engine  |  126–150  |  P1/P4,141–147,SRC-T22-R04,"Phát hiện bất thường, mức cảnh báo, vị trí, giải thích, nội dung kiểm tra, lịch sử.",Test đúng/sai/thiếu; không dự đoán % cháy.,TODO
+143,07. Safety Engine  |  126–150  |  P1/P4,141–147,SRC-T22-R04,"Phát hiện bất thường, mức cảnh báo, vị trí, giải thích, nội dung kiểm tra, lịch sử.",Test đúng/sai/thiếu; không dự đoán % cháy.,TODO
+144,07. Safety Engine  |  126–150  |  P1/P4,141–147,SRC-T22-R04,"Phát hiện bất thường, mức cảnh báo, vị trí, giải thích, nội dung kiểm tra, lịch sử.",Test đúng/sai/thiếu; không dự đoán % cháy.,TODO
+145,07. Safety Engine  |  126–150  |  P1/P4,141–147,SRC-T22-R04,"Phát hiện bất thường, mức cảnh báo, vị trí, giải thích, nội dung kiểm tra, lịch sử.",Test đúng/sai/thiếu; không dự đoán % cháy.,TODO
+146,07. Safety Engine  |  126–150  |  P1/P4,141–147,SRC-T22-R04,"Phát hiện bất thường, mức cảnh báo, vị trí, giải thích, nội dung kiểm tra, lịch sử.",Test đúng/sai/thiếu; không dự đoán % cháy.,TODO
+147,07. Safety Engine  |  126–150  |  P1/P4,141–147,SRC-T22-R04,"Phát hiện bất thường, mức cảnh báo, vị trí, giải thích, nội dung kiểm tra, lịch sử.",Test đúng/sai/thiếu; không dự đoán % cháy.,TODO
+148,07. Safety Engine  |  126–150  |  P1/P4,148–150,SRC-T22-R05,"Bài tập an toàn, quy tắc có nguồn/phiên bản, báo cáo ghi giới hạn.",Biên bản duyệt kỹ sư + PDF.,TODO
+149,07. Safety Engine  |  126–150  |  P1/P4,148–150,SRC-T22-R05,"Bài tập an toàn, quy tắc có nguồn/phiên bản, báo cáo ghi giới hạn.",Biên bản duyệt kỹ sư + PDF.,TODO
+150,07. Safety Engine  |  126–150  |  P1/P4,148–150,SRC-T22-R05,"Bài tập an toàn, quy tắc có nguồn/phiên bản, báo cáo ghi giới hạn.",Biên bản duyệt kỹ sư + PDF.,TODO
+151,08. Thermal Engine  |  151–162  |  P2/P4,151–154,SRC-T23-R02,"Nhiệt độ dây/thiết bị, tổn hao nhiệt, biến thiên theo thời gian; ghi giả thiết và đơn vị.",Reference test do kỹ sư duyệt.,TODO
+152,08. Thermal Engine  |  151–162  |  P2/P4,151–154,SRC-T23-R02,"Nhiệt độ dây/thiết bị, tổn hao nhiệt, biến thiên theo thời gian; ghi giả thiết và đơn vị.",Reference test do kỹ sư duyệt.,TODO
+153,08. Thermal Engine  |  151–162  |  P2/P4,151–154,SRC-T23-R02,"Nhiệt độ dây/thiết bị, tổn hao nhiệt, biến thiên theo thời gian; ghi giả thiết và đơn vị.",Reference test do kỹ sư duyệt.,TODO
+154,08. Thermal Engine  |  151–162  |  P2/P4,151–154,SRC-T23-R02,"Nhiệt độ dây/thiết bị, tổn hao nhiệt, biến thiên theo thời gian; ghi giả thiết và đơn vị.",Reference test do kỹ sư duyệt.,TODO
+155,08. Thermal Engine  |  151–162  |  P2/P4,155–158,SRC-T23-R03,"Môi trường, lắp đặt, tản nhiệt, điểm nóng; thiếu tham số không tạo số giả.","Test sensitivity, UNKNOWN.",TODO
+156,08. Thermal Engine  |  151–162  |  P2/P4,155–158,SRC-T23-R03,"Môi trường, lắp đặt, tản nhiệt, điểm nóng; thiếu tham số không tạo số giả.","Test sensitivity, UNKNOWN.",TODO
+157,08. Thermal Engine  |  151–162  |  P2/P4,155–158,SRC-T23-R03,"Môi trường, lắp đặt, tản nhiệt, điểm nóng; thiếu tham số không tạo số giả.","Test sensitivity, UNKNOWN.",TODO
+158,08. Thermal Engine  |  151–162  |  P2/P4,155–158,SRC-T23-R03,"Môi trường, lắp đặt, tản nhiệt, điểm nóng; thiếu tham số không tạo số giả.","Test sensitivity, UNKNOWN.",TODO
+159,08. Thermal Engine  |  151–162  |  P2/P4,159–162,SRC-T23-R04,"Heatmap, biểu đồ, cảnh báo giới hạn, so sánh thiết kế; dữ liệu khớp solver.",Ảnh + dữ liệu export + đối chiếu.,TODO
+160,08. Thermal Engine  |  151–162  |  P2/P4,159–162,SRC-T23-R04,"Heatmap, biểu đồ, cảnh báo giới hạn, so sánh thiết kế; dữ liệu khớp solver.",Ảnh + dữ liệu export + đối chiếu.,TODO
+161,08. Thermal Engine  |  151–162  |  P2/P4,159–162,SRC-T23-R04,"Heatmap, biểu đồ, cảnh báo giới hạn, so sánh thiết kế; dữ liệu khớp solver.",Ảnh + dữ liệu export + đối chiếu.,TODO
+162,08. Thermal Engine  |  151–162  |  P2/P4,159–162,SRC-T23-R04,"Heatmap, biểu đồ, cảnh báo giới hạn, so sánh thiết kế; dữ liệu khớp solver.",Ảnh + dữ liệu export + đối chiếu.,TODO
+163,09. Energy Engine  |  163–176  |  P2/P3,163–167,SRC-T24-R02,Điện năng thiết bị/phòng/tầng/nhà theo thời gian; tổng phân cấp khớp.,Fixture 24 giờ và nhiều thiết bị.,TODO
+164,09. Energy Engine  |  163–176  |  P2/P3,163–167,SRC-T24-R02,Điện năng thiết bị/phòng/tầng/nhà theo thời gian; tổng phân cấp khớp.,Fixture 24 giờ và nhiều thiết bị.,TODO
+165,09. Energy Engine  |  163–176  |  P2/P3,163–167,SRC-T24-R02,Điện năng thiết bị/phòng/tầng/nhà theo thời gian; tổng phân cấp khớp.,Fixture 24 giờ và nhiều thiết bị.,TODO
+166,09. Energy Engine  |  163–176  |  P2/P3,163–167,SRC-T24-R02,Điện năng thiết bị/phòng/tầng/nhà theo thời gian; tổng phân cấp khớp.,Fixture 24 giờ và nhiều thiết bị.,TODO
+167,09. Energy Engine  |  163–176  |  P2/P3,163–167,SRC-T24-R02,Điện năng thiết bị/phòng/tầng/nhà theo thời gian; tổng phân cấp khớp.,Fixture 24 giờ và nhiều thiết bị.,TODO
+168,09. Energy Engine  |  163–176  |  P2/P3,168–170,SRC-T24-R03,"Biểu giá theo phiên bản, vùng, bậc thang/tùy chỉnh; thuế và đơn vị rõ.",Đối chiếu 3 hóa đơn giả định.,TODO
+169,09. Energy Engine  |  163–176  |  P2/P3,168–170,SRC-T24-R03,"Biểu giá theo phiên bản, vùng, bậc thang/tùy chỉnh; thuế và đơn vị rõ.",Đối chiếu 3 hóa đơn giả định.,TODO
+170,09. Energy Engine  |  163–176  |  P2/P3,168–170,SRC-T24-R03,"Biểu giá theo phiên bản, vùng, bậc thang/tùy chỉnh; thuế và đơn vị rõ.",Đối chiếu 3 hóa đơn giả định.,TODO
+171,09. Energy Engine  |  163–176  |  P2/P3,171–176,SRC-T24-R04,"So sánh, dự báo, tải lớn, lịch dùng, tiết kiệm, báo cáo; ghi giả thiết.",Replay kịch bản và PDF.,TODO
+172,09. Energy Engine  |  163–176  |  P2/P3,171–176,SRC-T24-R04,"So sánh, dự báo, tải lớn, lịch dùng, tiết kiệm, báo cáo; ghi giả thiết.",Replay kịch bản và PDF.,TODO
+173,09. Energy Engine  |  163–176  |  P2/P3,171–176,SRC-T24-R04,"So sánh, dự báo, tải lớn, lịch dùng, tiết kiệm, báo cáo; ghi giả thiết.",Replay kịch bản và PDF.,TODO
+174,09. Energy Engine  |  163–176  |  P2/P3,171–176,SRC-T24-R04,"So sánh, dự báo, tải lớn, lịch dùng, tiết kiệm, báo cáo; ghi giả thiết.",Replay kịch bản và PDF.,TODO
+175,09. Energy Engine  |  163–176  |  P2/P3,171–176,SRC-T24-R04,"So sánh, dự báo, tải lớn, lịch dùng, tiết kiệm, báo cáo; ghi giả thiết.",Replay kịch bản và PDF.,TODO
+176,09. Energy Engine  |  163–176  |  P2/P3,171–176,SRC-T24-R04,"So sánh, dự báo, tải lớn, lịch dùng, tiết kiệm, báo cáo; ghi giả thiết.",Replay kịch bản và PDF.,TODO
+177,10. Market Engine  |  177–196  |  P1/P3,177–183,SRC-T25-R02,"Danh mục SKU/nhà cung cấp; API, Excel, catalogue và nguồn cho phép; validate và chống trùng.",Import 100 dòng đúng/sai/trùng.,TODO
+178,10. Market Engine  |  177–196  |  P1/P3,177–183,SRC-T25-R02,"Danh mục SKU/nhà cung cấp; API, Excel, catalogue và nguồn cho phép; validate và chống trùng.",Import 100 dòng đúng/sai/trùng.,TODO
+179,10. Market Engine  |  177–196  |  P1/P3,177–183,SRC-T25-R02,"Danh mục SKU/nhà cung cấp; API, Excel, catalogue và nguồn cho phép; validate và chống trùng.",Import 100 dòng đúng/sai/trùng.,TODO
+180,10. Market Engine  |  177–196  |  P1/P3,177–183,SRC-T25-R02,"Danh mục SKU/nhà cung cấp; API, Excel, catalogue và nguồn cho phép; validate và chống trùng.",Import 100 dòng đúng/sai/trùng.,TODO
+181,10. Market Engine  |  177–196  |  P1/P3,177–183,SRC-T25-R02,"Danh mục SKU/nhà cung cấp; API, Excel, catalogue và nguồn cho phép; validate và chống trùng.",Import 100 dòng đúng/sai/trùng.,TODO
+182,10. Market Engine  |  177–196  |  P1/P3,177–183,SRC-T25-R02,"Danh mục SKU/nhà cung cấp; API, Excel, catalogue và nguồn cho phép; validate và chống trùng.",Import 100 dòng đúng/sai/trùng.,TODO
+183,10. Market Engine  |  177–196  |  P1/P3,177–183,SRC-T25-R02,"Danh mục SKU/nhà cung cấp; API, Excel, catalogue và nguồn cho phép; validate và chống trùng.",Import 100 dòng đúng/sai/trùng.,TODO
+184,10. Market Engine  |  177–196  |  P1/P3,184–187,SRC-T25-R03,"Lịch cập nhật, lịch sử, so sánh giá và lọc vùng; giữ snapshot cũ.",Test update/rollback/source.,TODO
+185,10. Market Engine  |  177–196  |  P1/P3,184–187,SRC-T25-R03,"Lịch cập nhật, lịch sử, so sánh giá và lọc vùng; giữ snapshot cũ.",Test update/rollback/source.,TODO
+186,10. Market Engine  |  177–196  |  P1/P3,184–187,SRC-T25-R03,"Lịch cập nhật, lịch sử, so sánh giá và lọc vùng; giữ snapshot cũ.",Test update/rollback/source.,TODO
+187,10. Market Engine  |  177–196  |  P1/P3,184–187,SRC-T25-R03,"Lịch cập nhật, lịch sử, so sánh giá và lọc vùng; giữ snapshot cũ.",Test update/rollback/source.,TODO
+188,10. Market Engine  |  177–196  |  P1/P3,188–193,SRC-T25-R04,"Giá lẻ/sỉ, chiết khấu, thuế, vận chuyển và tồn kho; không trộn đơn vị.",Fixture nhiều nhà cung cấp.,TODO
+189,10. Market Engine  |  177–196  |  P1/P3,188–193,SRC-T25-R04,"Giá lẻ/sỉ, chiết khấu, thuế, vận chuyển và tồn kho; không trộn đơn vị.",Fixture nhiều nhà cung cấp.,TODO
+190,10. Market Engine  |  177–196  |  P1/P3,188–193,SRC-T25-R04,"Giá lẻ/sỉ, chiết khấu, thuế, vận chuyển và tồn kho; không trộn đơn vị.",Fixture nhiều nhà cung cấp.,TODO
+191,10. Market Engine  |  177–196  |  P1/P3,188–193,SRC-T25-R04,"Giá lẻ/sỉ, chiết khấu, thuế, vận chuyển và tồn kho; không trộn đơn vị.",Fixture nhiều nhà cung cấp.,TODO
+192,10. Market Engine  |  177–196  |  P1/P3,188–193,SRC-T25-R04,"Giá lẻ/sỉ, chiết khấu, thuế, vận chuyển và tồn kho; không trộn đơn vị.",Fixture nhiều nhà cung cấp.,TODO
+193,10. Market Engine  |  177–196  |  P1/P3,188–193,SRC-T25-R04,"Giá lẻ/sỉ, chiết khấu, thuế, vận chuyển và tồn kho; không trộn đơn vị.",Fixture nhiều nhà cung cấp.,TODO
+194,10. Market Engine  |  177–196  |  P1/P3,194–196,SRC-T25-R05,"Tương đương kỹ thuật có duyệt; datasheet, nguồn và ngày giá hiển thị; thiếu giá được cảnh báo.","Review SKU, test giá cũ/thiếu.",TODO
+195,10. Market Engine  |  177–196  |  P1/P3,194–196,SRC-T25-R05,"Tương đương kỹ thuật có duyệt; datasheet, nguồn và ngày giá hiển thị; thiếu giá được cảnh báo.","Review SKU, test giá cũ/thiếu.",TODO
+196,10. Market Engine  |  177–196  |  P1/P3,194–196,SRC-T25-R05,"Tương đương kỹ thuật có duyệt; datasheet, nguồn và ngày giá hiển thị; thiếu giá được cảnh báo.","Review SKU, test giá cũ/thiếu.",TODO
+197,11. Cost Engine  |  197–222  |  P1/P3,197–203,SRC-T26-R02,"BOM thiết bị, dây, ống, phụ kiện; nhóm phòng/tầng/công trình; không đếm đôi.",3 BOM mẫu tính tay.,TODO
+198,11. Cost Engine  |  197–222  |  P1/P3,197–203,SRC-T26-R02,"BOM thiết bị, dây, ống, phụ kiện; nhóm phòng/tầng/công trình; không đếm đôi.",3 BOM mẫu tính tay.,TODO
+199,11. Cost Engine  |  197–222  |  P1/P3,197–203,SRC-T26-R02,"BOM thiết bị, dây, ống, phụ kiện; nhóm phòng/tầng/công trình; không đếm đôi.",3 BOM mẫu tính tay.,TODO
+200,11. Cost Engine  |  197–222  |  P1/P3,197–203,SRC-T26-R02,"BOM thiết bị, dây, ống, phụ kiện; nhóm phòng/tầng/công trình; không đếm đôi.",3 BOM mẫu tính tay.,TODO
+201,11. Cost Engine  |  197–222  |  P1/P3,197–203,SRC-T26-R02,"BOM thiết bị, dây, ống, phụ kiện; nhóm phòng/tầng/công trình; không đếm đôi.",3 BOM mẫu tính tay.,TODO
+202,11. Cost Engine  |  197–222  |  P1/P3,197–203,SRC-T26-R02,"BOM thiết bị, dây, ống, phụ kiện; nhóm phòng/tầng/công trình; không đếm đôi.",3 BOM mẫu tính tay.,TODO
+203,11. Cost Engine  |  197–222  |  P1/P3,197–203,SRC-T26-R02,"BOM thiết bị, dây, ống, phụ kiện; nhóm phòng/tầng/công trình; không đếm đôi.",3 BOM mẫu tính tay.,TODO
+204,11. Cost Engine  |  197–222  |  P1/P3,204–211,SRC-T26-R03,"Vật tư, nhân công, vận chuyển, dự phòng, phát sinh, thuế, tổng tiền đúng.",Sai lệch ≤1đ theo làm tròn.,TODO
+205,11. Cost Engine  |  197–222  |  P1/P3,204–211,SRC-T26-R03,"Vật tư, nhân công, vận chuyển, dự phòng, phát sinh, thuế, tổng tiền đúng.",Sai lệch ≤1đ theo làm tròn.,TODO
+206,11. Cost Engine  |  197–222  |  P1/P3,204–211,SRC-T26-R03,"Vật tư, nhân công, vận chuyển, dự phòng, phát sinh, thuế, tổng tiền đúng.",Sai lệch ≤1đ theo làm tròn.,TODO
+207,11. Cost Engine  |  197–222  |  P1/P3,204–211,SRC-T26-R03,"Vật tư, nhân công, vận chuyển, dự phòng, phát sinh, thuế, tổng tiền đúng.",Sai lệch ≤1đ theo làm tròn.,TODO
+208,11. Cost Engine  |  197–222  |  P1/P3,204–211,SRC-T26-R03,"Vật tư, nhân công, vận chuyển, dự phòng, phát sinh, thuế, tổng tiền đúng.",Sai lệch ≤1đ theo làm tròn.,TODO
+209,11. Cost Engine  |  197–222  |  P1/P3,204–211,SRC-T26-R03,"Vật tư, nhân công, vận chuyển, dự phòng, phát sinh, thuế, tổng tiền đúng.",Sai lệch ≤1đ theo làm tròn.,TODO
+210,11. Cost Engine  |  197–222  |  P1/P3,204–211,SRC-T26-R03,"Vật tư, nhân công, vận chuyển, dự phòng, phát sinh, thuế, tổng tiền đúng.",Sai lệch ≤1đ theo làm tròn.,TODO
+211,11. Cost Engine  |  197–222  |  P1/P3,204–211,SRC-T26-R03,"Vật tư, nhân công, vận chuyển, dự phòng, phát sinh, thuế, tổng tiền đúng.",Sai lệch ≤1đ theo làm tròn.,TODO
+212,11. Cost Engine  |  197–222  |  P1/P3,212–218,SRC-T26-R04,"So sánh phương án/phân khúc, tối ưu ngân sách có ràng buộc, cảnh báo, báo giá/mua hàng.",Test ràng buộc và dữ liệu thiếu.,TODO
+213,11. Cost Engine  |  197–222  |  P1/P3,212–218,SRC-T26-R04,"So sánh phương án/phân khúc, tối ưu ngân sách có ràng buộc, cảnh báo, báo giá/mua hàng.",Test ràng buộc và dữ liệu thiếu.,TODO
+214,11. Cost Engine  |  197–222  |  P1/P3,212–218,SRC-T26-R04,"So sánh phương án/phân khúc, tối ưu ngân sách có ràng buộc, cảnh báo, báo giá/mua hàng.",Test ràng buộc và dữ liệu thiếu.,TODO
+215,11. Cost Engine  |  197–222  |  P1/P3,212–218,SRC-T26-R04,"So sánh phương án/phân khúc, tối ưu ngân sách có ràng buộc, cảnh báo, báo giá/mua hàng.",Test ràng buộc và dữ liệu thiếu.,TODO
+216,11. Cost Engine  |  197–222  |  P1/P3,212–218,SRC-T26-R04,"So sánh phương án/phân khúc, tối ưu ngân sách có ràng buộc, cảnh báo, báo giá/mua hàng.",Test ràng buộc và dữ liệu thiếu.,TODO
+217,11. Cost Engine  |  197–222  |  P1/P3,212–218,SRC-T26-R04,"So sánh phương án/phân khúc, tối ưu ngân sách có ràng buộc, cảnh báo, báo giá/mua hàng.",Test ràng buộc và dữ liệu thiếu.,TODO
+218,11. Cost Engine  |  197–222  |  P1/P3,212–218,SRC-T26-R04,"So sánh phương án/phân khúc, tối ưu ngân sách có ràng buộc, cảnh báo, báo giá/mua hàng.",Test ràng buộc và dữ liệu thiếu.,TODO
+219,11. Cost Engine  |  197–222  |  P1/P3,219–222,SRC-T26-R05,"Excel, PDF, Word theo phạm vi; lưu phiên bản báo giá độc lập, tổng khớp API.",3 file xuất + test snapshot.,TODO
+220,11. Cost Engine  |  197–222  |  P1/P3,219–222,SRC-T26-R05,"Excel, PDF, Word theo phạm vi; lưu phiên bản báo giá độc lập, tổng khớp API.",3 file xuất + test snapshot.,TODO
+221,11. Cost Engine  |  197–222  |  P1/P3,219–222,SRC-T26-R05,"Excel, PDF, Word theo phạm vi; lưu phiên bản báo giá độc lập, tổng khớp API.",3 file xuất + test snapshot.,TODO
+222,11. Cost Engine  |  197–222  |  P1/P3,219–222,SRC-T26-R05,"Excel, PDF, Word theo phạm vi; lưu phiên bản báo giá độc lập, tổng khớp API.",3 file xuất + test snapshot.,TODO
+223,12. AI Assistant  |  223–237  |  P4,223–228,SRC-T27-R02,"Hỏi đáp, gợi ý, giải thích solver/cảnh báo và đọc datasheet có nguồn; từ chối xác nhận an toàn.","30 câu test, review kỹ sư.",TODO
+224,12. AI Assistant  |  223–237  |  P4,223–228,SRC-T27-R02,"Hỏi đáp, gợi ý, giải thích solver/cảnh báo và đọc datasheet có nguồn; từ chối xác nhận an toàn.","30 câu test, review kỹ sư.",TODO
+225,12. AI Assistant  |  223–237  |  P4,223–228,SRC-T27-R02,"Hỏi đáp, gợi ý, giải thích solver/cảnh báo và đọc datasheet có nguồn; từ chối xác nhận an toàn.","30 câu test, review kỹ sư.",TODO
+226,12. AI Assistant  |  223–237  |  P4,223–228,SRC-T27-R02,"Hỏi đáp, gợi ý, giải thích solver/cảnh báo và đọc datasheet có nguồn; từ chối xác nhận an toàn.","30 câu test, review kỹ sư.",TODO
+227,12. AI Assistant  |  223–237  |  P4,223–228,SRC-T27-R02,"Hỏi đáp, gợi ý, giải thích solver/cảnh báo và đọc datasheet có nguồn; từ chối xác nhận an toàn.","30 câu test, review kỹ sư.",TODO
+228,12. AI Assistant  |  223–237  |  P4,223–228,SRC-T27-R02,"Hỏi đáp, gợi ý, giải thích solver/cảnh báo và đọc datasheet có nguồn; từ chối xác nhận an toàn.","30 câu test, review kỹ sư.",TODO
+229,12. AI Assistant  |  223–237  |  P4,229–235,SRC-T27-R03,"Báo cáo, tiết kiệm, chi phí, đọc mặt bằng, bố trí, tìm thiết bị; thay đổi thiết kế cần xác nhận.",Test hallucination/nguồn/giới hạn.,TODO
+230,12. AI Assistant  |  223–237  |  P4,229–235,SRC-T27-R03,"Báo cáo, tiết kiệm, chi phí, đọc mặt bằng, bố trí, tìm thiết bị; thay đổi thiết kế cần xác nhận.",Test hallucination/nguồn/giới hạn.,TODO
+231,12. AI Assistant  |  223–237  |  P4,229–235,SRC-T27-R03,"Báo cáo, tiết kiệm, chi phí, đọc mặt bằng, bố trí, tìm thiết bị; thay đổi thiết kế cần xác nhận.",Test hallucination/nguồn/giới hạn.,TODO
+232,12. AI Assistant  |  223–237  |  P4,229–235,SRC-T27-R03,"Báo cáo, tiết kiệm, chi phí, đọc mặt bằng, bố trí, tìm thiết bị; thay đổi thiết kế cần xác nhận.",Test hallucination/nguồn/giới hạn.,TODO
+233,12. AI Assistant  |  223–237  |  P4,229–235,SRC-T27-R03,"Báo cáo, tiết kiệm, chi phí, đọc mặt bằng, bố trí, tìm thiết bị; thay đổi thiết kế cần xác nhận.",Test hallucination/nguồn/giới hạn.,TODO
+234,12. AI Assistant  |  223–237  |  P4,229–235,SRC-T27-R03,"Báo cáo, tiết kiệm, chi phí, đọc mặt bằng, bố trí, tìm thiết bị; thay đổi thiết kế cần xác nhận.",Test hallucination/nguồn/giới hạn.,TODO
+235,12. AI Assistant  |  223–237  |  P4,229–235,SRC-T27-R03,"Báo cáo, tiết kiệm, chi phí, đọc mặt bằng, bố trí, tìm thiết bị; thay đổi thiết kế cần xác nhận.",Test hallucination/nguồn/giới hạn.,TODO
+236,12. AI Assistant  |  223–237  |  P4,236–237,SRC-T27-R04,"Giọng nói và hướng dẫn dùng; quyền riêng tư, quota; không tự gửi dữ liệu bí mật.","UAT, security và chi phí.",TODO
+237,12. AI Assistant  |  223–237  |  P4,236–237,SRC-T27-R04,"Giọng nói và hướng dẫn dùng; quyền riêng tư, quota; không tự gửi dữ liệu bí mật.","UAT, security và chi phí.",TODO
+238,13. Smart Home & IoT  |  238–252  |  P4,238–244,SRC-T28-R02,"Thiết kế, cảm biến, công tắc ảo, If–Then, kịch bản, voice, lịch; chạy sandbox.","Test trigger, conflict, lịch.",TODO
+239,13. Smart Home & IoT  |  238–252  |  P4,238–244,SRC-T28-R02,"Thiết kế, cảm biến, công tắc ảo, If–Then, kịch bản, voice, lịch; chạy sandbox.","Test trigger, conflict, lịch.",TODO
+240,13. Smart Home & IoT  |  238–252  |  P4,238–244,SRC-T28-R02,"Thiết kế, cảm biến, công tắc ảo, If–Then, kịch bản, voice, lịch; chạy sandbox.","Test trigger, conflict, lịch.",TODO
+241,13. Smart Home & IoT  |  238–252  |  P4,238–244,SRC-T28-R02,"Thiết kế, cảm biến, công tắc ảo, If–Then, kịch bản, voice, lịch; chạy sandbox.","Test trigger, conflict, lịch.",TODO
+242,13. Smart Home & IoT  |  238–252  |  P4,238–244,SRC-T28-R02,"Thiết kế, cảm biến, công tắc ảo, If–Then, kịch bản, voice, lịch; chạy sandbox.","Test trigger, conflict, lịch.",TODO
+243,13. Smart Home & IoT  |  238–252  |  P4,238–244,SRC-T28-R02,"Thiết kế, cảm biến, công tắc ảo, If–Then, kịch bản, voice, lịch; chạy sandbox.","Test trigger, conflict, lịch.",TODO
+244,13. Smart Home & IoT  |  238–252  |  P4,238–244,SRC-T28-R02,"Thiết kế, cảm biến, công tắc ảo, If–Then, kịch bản, voice, lịch; chạy sandbox.","Test trigger, conflict, lịch.",TODO
+245,13. Smart Home & IoT  |  238–252  |  P4,245–250,SRC-T28-R03,"ESP32/STM32, MQTT, Home Assistant, dữ liệu thật được cấp quyền và digital sync.","Lab điện áp thấp, auth, ACK; không điều khiển tải nguy hiểm.",TODO
+246,13. Smart Home & IoT  |  238–252  |  P4,245–250,SRC-T28-R03,"ESP32/STM32, MQTT, Home Assistant, dữ liệu thật được cấp quyền và digital sync.","Lab điện áp thấp, auth, ACK; không điều khiển tải nguy hiểm.",TODO
+247,13. Smart Home & IoT  |  238–252  |  P4,245–250,SRC-T28-R03,"ESP32/STM32, MQTT, Home Assistant, dữ liệu thật được cấp quyền và digital sync.","Lab điện áp thấp, auth, ACK; không điều khiển tải nguy hiểm.",TODO
+248,13. Smart Home & IoT  |  238–252  |  P4,245–250,SRC-T28-R03,"ESP32/STM32, MQTT, Home Assistant, dữ liệu thật được cấp quyền và digital sync.","Lab điện áp thấp, auth, ACK; không điều khiển tải nguy hiểm.",TODO
+249,13. Smart Home & IoT  |  238–252  |  P4,245–250,SRC-T28-R03,"ESP32/STM32, MQTT, Home Assistant, dữ liệu thật được cấp quyền và digital sync.","Lab điện áp thấp, auth, ACK; không điều khiển tải nguy hiểm.",TODO
+250,13. Smart Home & IoT  |  238–252  |  P4,245–250,SRC-T28-R03,"ESP32/STM32, MQTT, Home Assistant, dữ liệu thật được cấp quyền và digital sync.","Lab điện áp thấp, auth, ACK; không điều khiển tải nguy hiểm.",TODO
+251,13. Smart Home & IoT  |  238–252  |  P4,251–252,SRC-T28-R04,"Mất kết nối, trạng thái stale, digital twin; không tự lệnh lại khi reconnect.","Test disconnect/reconnect, fail-safe.",TODO
+252,13. Smart Home & IoT  |  238–252  |  P4,251–252,SRC-T28-R04,"Mất kết nối, trạng thái stale, digital twin; không tự lệnh lại khi reconnect.","Test disconnect/reconnect, fail-safe.",TODO
+253,14. Solar Energy  |  253–268  |  P4,253–257,SRC-T29-R02,"Thiết kế mái, bố trí pin, nắng, bóng che, sản lượng với nguồn thời tiết/giả thiết.","Test địa điểm/mái mẫu, review.",TODO
+254,14. Solar Energy  |  253–268  |  P4,253–257,SRC-T29-R02,"Thiết kế mái, bố trí pin, nắng, bóng che, sản lượng với nguồn thời tiết/giả thiết.","Test địa điểm/mái mẫu, review.",TODO
+255,14. Solar Energy  |  253–268  |  P4,253–257,SRC-T29-R02,"Thiết kế mái, bố trí pin, nắng, bóng che, sản lượng với nguồn thời tiết/giả thiết.","Test địa điểm/mái mẫu, review.",TODO
+256,14. Solar Energy  |  253–268  |  P4,253–257,SRC-T29-R02,"Thiết kế mái, bố trí pin, nắng, bóng che, sản lượng với nguồn thời tiết/giả thiết.","Test địa điểm/mái mẫu, review.",TODO
+257,14. Solar Energy  |  253–268  |  P4,253–257,SRC-T29-R02,"Thiết kế mái, bố trí pin, nắng, bóng che, sản lượng với nguồn thời tiết/giả thiết.","Test địa điểm/mái mẫu, review.",TODO
+258,14. Solar Energy  |  253–268  |  P4,258–263,SRC-T29-R03,"Inverter, lưu trữ, sạc/xả, hòa lưới/độc lập/Hybrid theo mô hình duyệt.",Test cân bằng năng lượng và giới hạn.,TODO
+259,14. Solar Energy  |  253–268  |  P4,258–263,SRC-T29-R03,"Inverter, lưu trữ, sạc/xả, hòa lưới/độc lập/Hybrid theo mô hình duyệt.",Test cân bằng năng lượng và giới hạn.,TODO
+260,14. Solar Energy  |  253–268  |  P4,258–263,SRC-T29-R03,"Inverter, lưu trữ, sạc/xả, hòa lưới/độc lập/Hybrid theo mô hình duyệt.",Test cân bằng năng lượng và giới hạn.,TODO
+261,14. Solar Energy  |  253–268  |  P4,258–263,SRC-T29-R03,"Inverter, lưu trữ, sạc/xả, hòa lưới/độc lập/Hybrid theo mô hình duyệt.",Test cân bằng năng lượng và giới hạn.,TODO
+262,14. Solar Energy  |  253–268  |  P4,258–263,SRC-T29-R03,"Inverter, lưu trữ, sạc/xả, hòa lưới/độc lập/Hybrid theo mô hình duyệt.",Test cân bằng năng lượng và giới hạn.,TODO
+263,14. Solar Energy  |  253–268  |  P4,258–263,SRC-T29-R03,"Inverter, lưu trữ, sạc/xả, hòa lưới/độc lập/Hybrid theo mô hình duyệt.",Test cân bằng năng lượng và giới hạn.,TODO
+264,14. Solar Energy  |  253–268  |  P4,264–268,SRC-T29-R04,"Cân bằng, chi phí, hoàn vốn, so sánh và báo cáo; giá/biểu giá có phiên bản.","Đối chiếu 3 kịch bản, PDF.",TODO
+265,14. Solar Energy  |  253–268  |  P4,264–268,SRC-T29-R04,"Cân bằng, chi phí, hoàn vốn, so sánh và báo cáo; giá/biểu giá có phiên bản.","Đối chiếu 3 kịch bản, PDF.",TODO
+266,14. Solar Energy  |  253–268  |  P4,264–268,SRC-T29-R04,"Cân bằng, chi phí, hoàn vốn, so sánh và báo cáo; giá/biểu giá có phiên bản.","Đối chiếu 3 kịch bản, PDF.",TODO
+267,14. Solar Energy  |  253–268  |  P4,264–268,SRC-T29-R04,"Cân bằng, chi phí, hoàn vốn, so sánh và báo cáo; giá/biểu giá có phiên bản.","Đối chiếu 3 kịch bản, PDF.",TODO
+268,14. Solar Energy  |  253–268  |  P4,264–268,SRC-T29-R04,"Cân bằng, chi phí, hoàn vốn, so sánh và báo cáo; giá/biểu giá có phiên bản.","Đối chiếu 3 kịch bản, PDF.",TODO
+269,15. Virtual Laboratory  |  269–286  |  P4,269–277,SRC-T30-R02,"Lab ảo: đấu nối, thiết kế, phụ tải, sơ đồ, tìm lỗi, dự toán, tủ và Solar theo mục tiêu học.",Giảng viên duyệt từng bài.,TODO
+270,15. Virtual Laboratory  |  269–286  |  P4,269–277,SRC-T30-R02,"Lab ảo: đấu nối, thiết kế, phụ tải, sơ đồ, tìm lỗi, dự toán, tủ và Solar theo mục tiêu học.",Giảng viên duyệt từng bài.,TODO
+271,15. Virtual Laboratory  |  269–286  |  P4,269–277,SRC-T30-R02,"Lab ảo: đấu nối, thiết kế, phụ tải, sơ đồ, tìm lỗi, dự toán, tủ và Solar theo mục tiêu học.",Giảng viên duyệt từng bài.,TODO
+272,15. Virtual Laboratory  |  269–286  |  P4,269–277,SRC-T30-R02,"Lab ảo: đấu nối, thiết kế, phụ tải, sơ đồ, tìm lỗi, dự toán, tủ và Solar theo mục tiêu học.",Giảng viên duyệt từng bài.,TODO
+273,15. Virtual Laboratory  |  269–286  |  P4,269–277,SRC-T30-R02,"Lab ảo: đấu nối, thiết kế, phụ tải, sơ đồ, tìm lỗi, dự toán, tủ và Solar theo mục tiêu học.",Giảng viên duyệt từng bài.,TODO
+274,15. Virtual Laboratory  |  269–286  |  P4,269–277,SRC-T30-R02,"Lab ảo: đấu nối, thiết kế, phụ tải, sơ đồ, tìm lỗi, dự toán, tủ và Solar theo mục tiêu học.",Giảng viên duyệt từng bài.,TODO
+275,15. Virtual Laboratory  |  269–286  |  P4,269–277,SRC-T30-R02,"Lab ảo: đấu nối, thiết kế, phụ tải, sơ đồ, tìm lỗi, dự toán, tủ và Solar theo mục tiêu học.",Giảng viên duyệt từng bài.,TODO
+276,15. Virtual Laboratory  |  269–286  |  P4,269–277,SRC-T30-R02,"Lab ảo: đấu nối, thiết kế, phụ tải, sơ đồ, tìm lỗi, dự toán, tủ và Solar theo mục tiêu học.",Giảng viên duyệt từng bài.,TODO
+277,15. Virtual Laboratory  |  269–286  |  P4,269–277,SRC-T30-R02,"Lab ảo: đấu nối, thiết kế, phụ tải, sơ đồ, tìm lỗi, dự toán, tủ và Solar theo mục tiêu học.",Giảng viên duyệt từng bài.,TODO
+278,15. Virtual Laboratory  |  269–286  |  P4,278–282,SRC-T30-R03,"Độ khó, auto judge, giải thích lỗi, điểm và tiến độ; test đáp án hợp lệ khác nhau.",10 bài chấm đối chiếu.,TODO
+279,15. Virtual Laboratory  |  269–286  |  P4,278–282,SRC-T30-R03,"Độ khó, auto judge, giải thích lỗi, điểm và tiến độ; test đáp án hợp lệ khác nhau.",10 bài chấm đối chiếu.,TODO
+280,15. Virtual Laboratory  |  269–286  |  P4,278–282,SRC-T30-R03,"Độ khó, auto judge, giải thích lỗi, điểm và tiến độ; test đáp án hợp lệ khác nhau.",10 bài chấm đối chiếu.,TODO
+281,15. Virtual Laboratory  |  269–286  |  P4,278–282,SRC-T30-R03,"Độ khó, auto judge, giải thích lỗi, điểm và tiến độ; test đáp án hợp lệ khác nhau.",10 bài chấm đối chiếu.,TODO
+282,15. Virtual Laboratory  |  269–286  |  P4,278–282,SRC-T30-R03,"Độ khó, auto judge, giải thích lỗi, điểm và tiến độ; test đáp án hợp lệ khác nhau.",10 bài chấm đối chiếu.,TODO
+283,15. Virtual Laboratory  |  269–286  |  P4,283–286,SRC-T30-R04,"Lớp, tạo đề, thi và game kỹ sư; phân quyền, lưu bài và kết quả.","UAT lớp pilot, kiểm tra gian lận cơ bản.",TODO
+284,15. Virtual Laboratory  |  269–286  |  P4,283–286,SRC-T30-R04,"Lớp, tạo đề, thi và game kỹ sư; phân quyền, lưu bài và kết quả.","UAT lớp pilot, kiểm tra gian lận cơ bản.",TODO
+285,15. Virtual Laboratory  |  269–286  |  P4,283–286,SRC-T30-R04,"Lớp, tạo đề, thi và game kỹ sư; phân quyền, lưu bài và kết quả.","UAT lớp pilot, kiểm tra gian lận cơ bản.",TODO
+286,15. Virtual Laboratory  |  269–286  |  P4,283–286,SRC-T30-R04,"Lớp, tạo đề, thi và game kỹ sư; phân quyền, lưu bài và kết quả.","UAT lớp pilot, kiểm tra gian lận cơ bản.",TODO
+287,16. Project Management  |  287–304  |  P1/P4,287–294,SRC-T31-R02,"Nhiều dự án, khách/nhà thầu/nhân viên, quyền, chia sẻ, cộng tác và bình luận.","Test tenant, conflict và quyền.",TODO
+288,16. Project Management  |  287–304  |  P1/P4,287–294,SRC-T31-R02,"Nhiều dự án, khách/nhà thầu/nhân viên, quyền, chia sẻ, cộng tác và bình luận.","Test tenant, conflict và quyền.",TODO
+289,16. Project Management  |  287–304  |  P1/P4,287–294,SRC-T31-R02,"Nhiều dự án, khách/nhà thầu/nhân viên, quyền, chia sẻ, cộng tác và bình luận.","Test tenant, conflict và quyền.",TODO
+290,16. Project Management  |  287–304  |  P1/P4,287–294,SRC-T31-R02,"Nhiều dự án, khách/nhà thầu/nhân viên, quyền, chia sẻ, cộng tác và bình luận.","Test tenant, conflict và quyền.",TODO
+291,16. Project Management  |  287–304  |  P1/P4,287–294,SRC-T31-R02,"Nhiều dự án, khách/nhà thầu/nhân viên, quyền, chia sẻ, cộng tác và bình luận.","Test tenant, conflict và quyền.",TODO
+292,16. Project Management  |  287–304  |  P1/P4,287–294,SRC-T31-R02,"Nhiều dự án, khách/nhà thầu/nhân viên, quyền, chia sẻ, cộng tác và bình luận.","Test tenant, conflict và quyền.",TODO
+293,16. Project Management  |  287–304  |  P1/P4,287–294,SRC-T31-R02,"Nhiều dự án, khách/nhà thầu/nhân viên, quyền, chia sẻ, cộng tác và bình luận.","Test tenant, conflict và quyền.",TODO
+294,16. Project Management  |  287–304  |  P1/P4,287–294,SRC-T31-R02,"Nhiều dự án, khách/nhà thầu/nhân viên, quyền, chia sẻ, cộng tác và bình luận.","Test tenant, conflict và quyền.",TODO
+295,16. Project Management  |  287–304  |  P1/P4,295–297,SRC-T31-R03,"Lịch sử, restore phiên bản, backup; kết quả gắn revision.",Restore drill + test revision.,TODO
+296,16. Project Management  |  287–304  |  P1/P4,295–297,SRC-T31-R03,"Lịch sử, restore phiên bản, backup; kết quả gắn revision.",Restore drill + test revision.,TODO
+297,16. Project Management  |  287–304  |  P1/P4,295–297,SRC-T31-R03,"Lịch sử, restore phiên bản, backup; kết quả gắn revision.",Restore drill + test revision.,TODO
+298,16. Project Management  |  287–304  |  P1/P4,298–304,SRC-T31-R04,"Tiến độ, vật tư, chi phí thực, đối chiếu, hồ sơ nghiệm thu, bảo trì, bảo hành.",UAT công trình mẫu; không giả lập chứng nhận.,TODO
+299,16. Project Management  |  287–304  |  P1/P4,298–304,SRC-T31-R04,"Tiến độ, vật tư, chi phí thực, đối chiếu, hồ sơ nghiệm thu, bảo trì, bảo hành.",UAT công trình mẫu; không giả lập chứng nhận.,TODO
+300,16. Project Management  |  287–304  |  P1/P4,298–304,SRC-T31-R04,"Tiến độ, vật tư, chi phí thực, đối chiếu, hồ sơ nghiệm thu, bảo trì, bảo hành.",UAT công trình mẫu; không giả lập chứng nhận.,TODO
+301,16. Project Management  |  287–304  |  P1/P4,298–304,SRC-T31-R04,"Tiến độ, vật tư, chi phí thực, đối chiếu, hồ sơ nghiệm thu, bảo trì, bảo hành.",UAT công trình mẫu; không giả lập chứng nhận.,TODO
+302,16. Project Management  |  287–304  |  P1/P4,298–304,SRC-T31-R04,"Tiến độ, vật tư, chi phí thực, đối chiếu, hồ sơ nghiệm thu, bảo trì, bảo hành.",UAT công trình mẫu; không giả lập chứng nhận.,TODO
+303,16. Project Management  |  287–304  |  P1/P4,298–304,SRC-T31-R04,"Tiến độ, vật tư, chi phí thực, đối chiếu, hồ sơ nghiệm thu, bảo trì, bảo hành.",UAT công trình mẫu; không giả lập chứng nhận.,TODO
+304,16. Project Management  |  287–304  |  P1/P4,298–304,SRC-T31-R04,"Tiến độ, vật tư, chi phí thực, đối chiếu, hồ sơ nghiệm thu, bảo trì, bảo hành.",UAT công trình mẫu; không giả lập chứng nhận.,TODO
+305,17. Marketplace  |  305–318  |  P4,305–309,SRC-T32-R02,"Gian hàng, đăng SKU/asset/mẫu và giỏ hàng; kiểm duyệt quyền, nguồn và tồn kho.","UAT nhà cung cấp, license.",TODO
+306,17. Marketplace  |  305–318  |  P4,305–309,SRC-T32-R02,"Gian hàng, đăng SKU/asset/mẫu và giỏ hàng; kiểm duyệt quyền, nguồn và tồn kho.","UAT nhà cung cấp, license.",TODO
+307,17. Marketplace  |  305–318  |  P4,305–309,SRC-T32-R02,"Gian hàng, đăng SKU/asset/mẫu và giỏ hàng; kiểm duyệt quyền, nguồn và tồn kho.","UAT nhà cung cấp, license.",TODO
+308,17. Marketplace  |  305–318  |  P4,305–309,SRC-T32-R02,"Gian hàng, đăng SKU/asset/mẫu và giỏ hàng; kiểm duyệt quyền, nguồn và tồn kho.","UAT nhà cung cấp, license.",TODO
+309,17. Marketplace  |  305–318  |  P4,305–309,SRC-T32-R02,"Gian hàng, đăng SKU/asset/mẫu và giỏ hàng; kiểm duyệt quyền, nguồn và tồn kho.","UAT nhà cung cấp, license.",TODO
+310,17. Marketplace  |  305–318  |  P4,310–315,SRC-T32-R03,"Yêu cầu báo giá, nhiều nhà cung cấp, so sánh, kết nối nhà thầu, đánh giá.",Test luồng RFQ và chống đánh giá giả.,TODO
+311,17. Marketplace  |  305–318  |  P4,310–315,SRC-T32-R03,"Yêu cầu báo giá, nhiều nhà cung cấp, so sánh, kết nối nhà thầu, đánh giá.",Test luồng RFQ và chống đánh giá giả.,TODO
+312,17. Marketplace  |  305–318  |  P4,310–315,SRC-T32-R03,"Yêu cầu báo giá, nhiều nhà cung cấp, so sánh, kết nối nhà thầu, đánh giá.",Test luồng RFQ và chống đánh giá giả.,TODO
+313,17. Marketplace  |  305–318  |  P4,310–315,SRC-T32-R03,"Yêu cầu báo giá, nhiều nhà cung cấp, so sánh, kết nối nhà thầu, đánh giá.",Test luồng RFQ và chống đánh giá giả.,TODO
+314,17. Marketplace  |  305–318  |  P4,310–315,SRC-T32-R03,"Yêu cầu báo giá, nhiều nhà cung cấp, so sánh, kết nối nhà thầu, đánh giá.",Test luồng RFQ và chống đánh giá giả.,TODO
+315,17. Marketplace  |  305–318  |  P4,310–315,SRC-T32-R03,"Yêu cầu báo giá, nhiều nhà cung cấp, so sánh, kết nối nhà thầu, đánh giá.",Test luồng RFQ và chống đánh giá giả.,TODO
+316,17. Marketplace  |  305–318  |  P4,316–318,SRC-T32-R04,"Đơn hàng, hoa hồng, quảng bá có ghi nhãn; đối soát và xử lý khiếu nại.","Test tiền và chính sách, audit.",TODO
+317,17. Marketplace  |  305–318  |  P4,316–318,SRC-T32-R04,"Đơn hàng, hoa hồng, quảng bá có ghi nhãn; đối soát và xử lý khiếu nại.","Test tiền và chính sách, audit.",TODO
+318,17. Marketplace  |  305–318  |  P4,316–318,SRC-T32-R04,"Đơn hàng, hoa hồng, quảng bá có ghi nhãn; đối soát và xử lý khiếu nại.","Test tiền và chính sách, audit.",TODO
+319,18. Administration  |  319–340  |  P1/P3,319–327,SRC-T33-R02,"Đăng ký/đăng nhập, MFA, hồ sơ, gói, thanh toán, license, hạn, thiết bị.","Test quyền, expiry, webhook replay.",TODO
+320,18. Administration  |  319–340  |  P1/P3,319–327,SRC-T33-R02,"Đăng ký/đăng nhập, MFA, hồ sơ, gói, thanh toán, license, hạn, thiết bị.","Test quyền, expiry, webhook replay.",TODO
+321,18. Administration  |  319–340  |  P1/P3,319–327,SRC-T33-R02,"Đăng ký/đăng nhập, MFA, hồ sơ, gói, thanh toán, license, hạn, thiết bị.","Test quyền, expiry, webhook replay.",TODO
+322,18. Administration  |  319–340  |  P1/P3,319–327,SRC-T33-R02,"Đăng ký/đăng nhập, MFA, hồ sơ, gói, thanh toán, license, hạn, thiết bị.","Test quyền, expiry, webhook replay.",TODO
+323,18. Administration  |  319–340  |  P1/P3,319–327,SRC-T33-R02,"Đăng ký/đăng nhập, MFA, hồ sơ, gói, thanh toán, license, hạn, thiết bị.","Test quyền, expiry, webhook replay.",TODO
+324,18. Administration  |  319–340  |  P1/P3,319–327,SRC-T33-R02,"Đăng ký/đăng nhập, MFA, hồ sơ, gói, thanh toán, license, hạn, thiết bị.","Test quyền, expiry, webhook replay.",TODO
+325,18. Administration  |  319–340  |  P1/P3,319–327,SRC-T33-R02,"Đăng ký/đăng nhập, MFA, hồ sơ, gói, thanh toán, license, hạn, thiết bị.","Test quyền, expiry, webhook replay.",TODO
+326,18. Administration  |  319–340  |  P1/P3,319–327,SRC-T33-R02,"Đăng ký/đăng nhập, MFA, hồ sơ, gói, thanh toán, license, hạn, thiết bị.","Test quyền, expiry, webhook replay.",TODO
+327,18. Administration  |  319–340  |  P1/P3,319–327,SRC-T33-R02,"Đăng ký/đăng nhập, MFA, hồ sơ, gói, thanh toán, license, hạn, thiết bị.","Test quyền, expiry, webhook replay.",TODO
+328,18. Administration  |  319–340  |  P1/P3,328–334,SRC-T33-R03,"Admin, thống kê người dùng/doanh thu, tài nguyên, giá, thông báo, phản hồi.","Đối chiếu số liệu, admin role.",TODO
+329,18. Administration  |  319–340  |  P1/P3,328–334,SRC-T33-R03,"Admin, thống kê người dùng/doanh thu, tài nguyên, giá, thông báo, phản hồi.","Đối chiếu số liệu, admin role.",TODO
+330,18. Administration  |  319–340  |  P1/P3,328–334,SRC-T33-R03,"Admin, thống kê người dùng/doanh thu, tài nguyên, giá, thông báo, phản hồi.","Đối chiếu số liệu, admin role.",TODO
+331,18. Administration  |  319–340  |  P1/P3,328–334,SRC-T33-R03,"Admin, thống kê người dùng/doanh thu, tài nguyên, giá, thông báo, phản hồi.","Đối chiếu số liệu, admin role.",TODO
+332,18. Administration  |  319–340  |  P1/P3,328–334,SRC-T33-R03,"Admin, thống kê người dùng/doanh thu, tài nguyên, giá, thông báo, phản hồi.","Đối chiếu số liệu, admin role.",TODO
+333,18. Administration  |  319–340  |  P1/P3,328–334,SRC-T33-R03,"Admin, thống kê người dùng/doanh thu, tài nguyên, giá, thông báo, phản hồi.","Đối chiếu số liệu, admin role.",TODO
+334,18. Administration  |  319–340  |  P1/P3,328–334,SRC-T33-R03,"Admin, thống kê người dùng/doanh thu, tài nguyên, giá, thông báo, phản hồi.","Đối chiếu số liệu, admin role.",TODO
+335,18. Administration  |  319–340  |  P1/P3,335–340,SRC-T33-R04,"Cập nhật, đa ngôn ngữ, offline có giới hạn, đồng bộ, audit, bảo mật và backup.","Test nâng version, restore, security.",TODO
+336,18. Administration  |  319–340  |  P1/P3,335–340,SRC-T33-R04,"Cập nhật, đa ngôn ngữ, offline có giới hạn, đồng bộ, audit, bảo mật và backup.","Test nâng version, restore, security.",TODO
+337,18. Administration  |  319–340  |  P1/P3,335–340,SRC-T33-R04,"Cập nhật, đa ngôn ngữ, offline có giới hạn, đồng bộ, audit, bảo mật và backup.","Test nâng version, restore, security.",TODO
+338,18. Administration  |  319–340  |  P1/P3,335–340,SRC-T33-R04,"Cập nhật, đa ngôn ngữ, offline có giới hạn, đồng bộ, audit, bảo mật và backup.","Test nâng version, restore, security.",TODO
+339,18. Administration  |  319–340  |  P1/P3,335–340,SRC-T33-R04,"Cập nhật, đa ngôn ngữ, offline có giới hạn, đồng bộ, audit, bảo mật và backup.","Test nâng version, restore, security.",TODO
+340,18. Administration  |  319–340  |  P1/P3,335–340,SRC-T33-R04,"Cập nhật, đa ngôn ngữ, offline có giới hạn, đồng bộ, audit, bảo mật và backup.","Test nâng version, restore, security.",TODO
+C01,19. Cloud Computing  |  C01–C06  |  P2/P3,C01–C02,SRC-T34-R02,"API tạo job, worker xử lý bất biến; kết quả gắn đúng project/revision; retry không nhân đôi.",Integration test kill/retry/cancel.,TODO
+C02,19. Cloud Computing  |  C01–C06  |  P2/P3,C01–C02,SRC-T34-R02,"API tạo job, worker xử lý bất biến; kết quả gắn đúng project/revision; retry không nhân đôi.",Integration test kill/retry/cancel.,TODO
+C03,19. Cloud Computing  |  C01–C06  |  P2/P3,C03–C04,SRC-T34-R03,"Queue, cache, CDN, storage; tải theo nhu cầu, private assets có auth; invalidation đúng.","Load test, test ACL và cache.",TODO
+C04,19. Cloud Computing  |  C01–C06  |  P2/P3,C03–C04,SRC-T34-R03,"Queue, cache, CDN, storage; tải theo nhu cầu, private assets có auth; invalidation đúng.","Load test, test ACL và cache.",TODO
+C05,19. Cloud Computing  |  C01–C06  |  P2/P3,C05–C06,SRC-T34-R04,Scale worker và giới hạn tài nguyên; quota theo tenant; trạng thái khi Cloud lỗi.,"k6, chaos test, log quota.",TODO
+C06,19. Cloud Computing  |  C01–C06  |  P2/P3,C05–C06,SRC-T34-R04,Scale worker và giới hạn tài nguyên; quota theo tenant; trạng thái khi Cloud lỗi.,"k6, chaos test, log quota.",TODO
+C07,20. Cloud Rendering  |  C07–C12  |  P4,C07–C08,SRC-T35-R02,Unreal mở đúng schema và asset; streaming WebRTC hoạt động; kiểm tra hình ảnh/trạng thái.,Video + test round-trip.,TODO
+C08,20. Cloud Rendering  |  C07–C12  |  P4,C07–C08,SRC-T35-R02,Unreal mở đúng schema và asset; streaming WebRTC hoạt động; kiểm tra hình ảnh/trạng thái.,Video + test round-trip.,TODO
+C09,20. Cloud Rendering  |  C07–C12  |  P4,C09–C10,SRC-T35-R03,"Mỗi phiên cô lập, login/session token, input đúng quyền; latency theo mục 07.","Test hai phiên, network benchmark.",TODO
+C10,20. Cloud Rendering  |  C07–C12  |  P4,C09–C10,SRC-T35-R03,"Mỗi phiên cô lập, login/session token, input đúng quyền; latency theo mục 07.","Test hai phiên, network benchmark.",TODO
+C11,20. Cloud Rendering  |  C07–C12  |  P4,C11–C12,SRC-T35-R04,"Giá và xác nhận trước khi chạy, đo giờ, auto stop/reconnect, quota và fallback.",Đối soát 10 phiên; test mất mạng.,TODO
+C12,20. Cloud Rendering  |  C07–C12  |  P4,C11–C12,SRC-T35-R04,"Giá và xác nhận trước khi chạy, đo giờ, auto stop/reconnect, quota và fallback.",Đối soát 10 phiên; test mất mạng.,TODO
+C13,21. Performance Engine  |  C13–C18  |  P1/P4,C13–C14,SRC-T36-R02,"LOD, instancing, culling, compression; asset đạt budget; tải tiến dần.","Bundle report, camera benchmark.",TODO
+C14,21. Performance Engine  |  C13–C18  |  P1/P4,C13–C14,SRC-T36-R02,"LOD, instancing, culling, compression; asset đạt budget; tải tiến dần.","Bundle report, camera benchmark.",TODO
+C15,21. Performance Engine  |  C13–C18  |  P1/P4,C15–C16,SRC-T36-R03,"Tách worker/renderer, adaptive resolution; FPS không đổi kết quả kỹ thuật.",So sánh result hash Low/High.,TODO
+C16,21. Performance Engine  |  C13–C18  |  P1/P4,C15–C16,SRC-T36-R03,"Tách worker/renderer, adaptive resolution; FPS không đổi kết quả kỹ thuật.",So sánh result hash Low/High.,TODO
+C17,21. Performance Engine  |  C13–C18  |  P1/P4,C17–C18,SRC-T36-R04,Phát hiện khả năng máy và mạng; điều chỉnh có quyền người dùng; không tự bật GPU trả phí.,Test cấu hình thấp/mạng yếu; UX.,TODO
+C18,21. Performance Engine  |  C13–C18  |  P1/P4,C17–C18,SRC-T36-R04,Phát hiện khả năng máy và mạng; điều chỉnh có quyền người dùng; không tự bật GPU trả phí.,Test cấu hình thấp/mạng yếu; UX.,TODO
+C19,22. Validation & Infrastructure  |  C19–C26  |  P0/P4,C19–C20,SRC-T37-R02,"Bộ test vàng, reviewer kỹ thuật, quy tắc có nguồn và version; report giới hạn.",Sign-off + CI reference tests.,TODO
+C20,22. Validation & Infrastructure  |  C19–C26  |  P0/P4,C19–C20,SRC-T37-R02,"Bộ test vàng, reviewer kỹ thuật, quy tắc có nguồn và version; report giới hạn.",Sign-off + CI reference tests.,TODO
+C21,22. Validation & Infrastructure  |  C19–C26  |  P0/P4,C21–C22,SRC-T37-R03,"CI/CD, migration, rollback và giám sát; lỗi có correlation ID.","Staging deployment, rollback drill.",TODO
+C22,22. Validation & Infrastructure  |  C19–C26  |  P0/P4,C21–C22,SRC-T37-R03,"CI/CD, migration, rollback và giám sát; lỗi có correlation ID.","Staging deployment, rollback drill.",TODO
+C23,22. Validation & Infrastructure  |  C19–C26  |  P0/P4,C23–C24,SRC-T37-R04,"Security, backup/restore, audit và RPO/RTO; kiểm tra license/data retention.","Security report, restore log.",TODO
+C24,22. Validation & Infrastructure  |  C19–C26  |  P0/P4,C23–C24,SRC-T37-R04,"Security, backup/restore, audit và RPO/RTO; kiểm tra license/data retention.","Security report, restore log.",TODO
+C25,22. Validation & Infrastructure  |  C19–C26  |  P0/P4,C25–C26,SRC-T37-R05,"SLO, alert CPU/GPU/queue, budget hard cap, cost/session; incident runbook.","Alert drill, báo cáo chi phí.",TODO
+C26,22. Validation & Infrastructure  |  C19–C26  |  P0/P4,C25–C26,SRC-T37-R05,"SLO, alert CPU/GPU/queue, budget hard cap, cost/session; incident runbook.","Alert drill, báo cáo chi phí.",TODO
