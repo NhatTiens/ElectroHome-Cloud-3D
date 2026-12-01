@@ -1,7 +1,7 @@
-# Handover — 01D final acceptance candidate
-1. Read AGENTS.md, PROJECT_STATE.md, TASKS.md, HANDOVER.md, CHECKLIST.md, KNOWN_ISSUES.md, DECISIONS.md. Inspect actual Windows workspace; preserve local changes. Official DOCX and 366 feature IDs remain untouched by this patch.
-2. Latest supplied Windows run `verify-20261129T182331424613Z`: 40 PASS, 0 FAIL/BLOCKED, 2 NOT_RUN. Evidence reviewed from verification-evidence-final.zip and verified-dependencies.zip; see docs/acceptance/01D-evidence-review.md for hashes and limitations. No independent re-execution of Windows in 01D.
-3. Current verified environment Python 3.13.0, Node 22.16.0, npm 10.9.2, Docker Desktop 4.78.0 / Engine 29.5.3, Compose v5.1.4. Use `py -3.13 scripts/verify_initialization.py` if source/locks change or re-verification required. Keep existing .env and DB volume; no `down -v`.
-4. Dependencies pinned: see actual manifests and locks; Vite 6.4.6, Vitest 5.1.2, FastAPI 0.165.0, Starlette 1.10.0. Both audits passed at run time. Backend 6 tests (one deprecation warning), frontend 4, verifier 3, E2E 1. B09 tracked; no test suppression.
-5. Actual repo per Owner: master, no commits, no remote. Review staged files and sensitive evidence before first commit. No .env, logs/ZIPs, secrets or unlicensed source in remote. Owner must authorize first commit/push; private repository proposed, default main. Check actual GitHub Actions for exact commit and obtain explicit Owner acceptance. Do not infer approval from uploaded ZIPs.
-6. No electrical solver, graphics, AI, cloud GPU, IoT or marketplace changes. Master Prompt 02 NOT_STARTED; Gate G0 TODO.
+# Handover — accepted initialization, Master Prompt 02 prepared
+1. Read AGENTS.md, PROJECT_STATE.md, TASKS.md, HANDOVER.md, CHECKLIST.md, KNOWN_ISSUES.md, DECISIONS.md, REQUIREMENTS.md, ROADMAP.md and official DOCX + SOURCE.md. Inspect actual workspace/Git before editing.
+2. Owner accepted G0.0–G0.1. Windows run 40/42 local PASS, remote CI 3/3 at 16f3021, explicit Owner acceptance: 42/42 aggregate. Original logs remain immutable. Evidence summary: docs/acceptance/01D-final-acceptance.md.
+3. Exact dependency snapshot in docs/acceptance/01D-evidence-review.md. Preserve verified locks, .env and DB volume. Python 3.13, Node 22, no stack changes without decision. Both audits passed at that time.
+4. Final docs commit and CI, v0.1.0 tag pending. Owner performs Git mutations. Verify full SHA and no unreviewed app changes; record CI warnings B11 and maintain B08–B10. No independent QA claim.
+5. Next prompt: docs/prompts/MASTER_PROMPT_02.md. Proposed G0.2–G0.3 scope, schema/device/graph data only. No numeric solver, full 2D/3D or production auth yet. Product G0 and all 366 IDs TODO. Golden tests and one-room run are later requirements, not accepted now.
+6. Keep branch main stable; new phase branch after tag. No force push, DB deletion or paid cloud. If blockers arise, report evidence and preserve acceptance criteria.

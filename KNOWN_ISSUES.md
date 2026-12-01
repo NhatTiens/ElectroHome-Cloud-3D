@@ -29,3 +29,9 @@
 | B10 | OPEN / traceability | Original verifier does not emit source/lock hashes at execution. Uploaded hashes establish review snapshot, not proof of exact run inputs; capture commit and actual CI for release. |
 
 Evidence: `docs/evidence/verify-20261129T182331424613Z` and docs/acceptance/01D-evidence-review.md. Sandbox limitations remain distinct from Windows results. GitHub Actions and Owner sign-off NOT_RUN.
+
+## 01D final — current status supersedes historical entries
+- B05 CLOSED for observed private remote and CI run 46296794333; final docs commit CI still pending.
+- B08 OPEN, limited secret scan PASS (77 precommit text files; .env ignored); no exhaustive binary/password/history review evidenced. Keep private, inspect Git contents before tag and record reviewer.
+- B09 OPEN, TestClient deprecation; no suppression. B10 OPEN, original Windows verifier lacks source hash; CI screenshot ties CI to abbreviated commit 16f3021, not proof of original Windows inputs. Record full SHA locally.
+- B11 OPEN, three CI annotations/warnings shown; actual texts not supplied. Owner/next agent to review and triage before tag, fix blockers if any. B04/B06 unchanged. Owner acceptance recorded; no tag yet.

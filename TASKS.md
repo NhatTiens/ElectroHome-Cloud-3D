@@ -1,13 +1,15 @@
-# Tasks — only G0.0–G0.1 (01D)
-| Task | Status | Evidence / next action |
+# Tasks — 01D final / next scope
+| Task | Status | Evidence |
 |---|---|---|
-| 01 Audit | PASS | Windows platform/version logs; B01–B03 resolved on Windows |
-| 02 Documentation | READY | Docs patch prepared; apply, review original grouped requirements and decisions |
-| 03 Structure | PASS | Baseline structure and Owner git status |
-| 04 Frontend | PASS | Windows clean install, lint, types, 4 unit tests, build, audit, E2E |
-| 05 Backend | PASS | Windows hashed locks, manifest checks, lint, 6 unit tests, real DB/migration, audit |
-| 06 Docker | PASS | Build, compose up and 3 healthy containers |
-| 07 Testing/CI | READY | All 40 local steps PASS; actual remote CI and staged secret review outstanding |
-| 08 Verify | READY | Evidence ZIPs reviewed; apply docs, CI and explicit owner sign-off pending |
+| 01 Audit | PASS | Windows environment |
+| 02 Documentation | PASS (prepared) | Source extraction, final docs patch; apply locally |
+| 03 Structure | PASS | GitHub tree |
+| 04 Frontend | PASS | Windows + CI |
+| 05 Backend | PASS | Windows + CI |
+| 06 Docker | PASS | 3 healthy containers + smoke |
+| 07 Tests/CI | PASS | 40 local and remote CI |
+| 08 Verify | PASS | Evidence review and Owner acceptance |
+| 01D closeout | READY | Apply patch, review staged docs, commit, check CI, tag |
+| 02 | NOT_STARTED | docs/prompts/MASTER_PROMPT_02.md; schema/device model/graph contract only |
 
-After acceptance only: Owner may issue Master Prompt 02 for next G0 subphase (schema requirements and versioned project schema). Do not implement solver/3D until explicitly approved.
+No product feature IDs marked PASS. Do not begin numeric solver before subsequent approval.

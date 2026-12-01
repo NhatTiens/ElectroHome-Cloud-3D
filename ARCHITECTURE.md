@@ -3,3 +3,6 @@ Modular monolith: browser React/TS/Vite/Tailwind → same-origin /api, /health, 
 
 ## Verified initialization baseline (01D)
 Windows host Python 3.13.0, Node 22.16.0, npm 10.9.2; React 19.0.0, TypeScript 5.8.2, Vite 6.4.6, Tailwind 3.4.17. FastAPI 0.165.0, Starlette 1.10.0, SQLAlchemy 2.0.50, Alembic 1.18.4, psycopg 3.2.9. PostgreSQL image postgres:17.5-alpine. Docker Desktop Linux containers, Compose v5.1.4. Local verification passed on supplied Windows evidence; not production deployment. See ADR-008 and uploaded lock hashes in docs/acceptance/01D-evidence-review.md.
+
+## Next phase boundary
+Initialization accepted, no new application architecture implemented. Master Prompt 02 proposes versioned schema/device/graph contract; no solver or renderer yet. Final tag pending.

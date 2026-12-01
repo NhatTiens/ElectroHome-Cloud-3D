@@ -1,9 +1,6 @@
-# Project state — 01D Final Acceptance candidate
-- Version 0.1.0; G0.0–G0.1: IN_PROGRESS / awaiting remote CI, Git review and explicit Owner acceptance. No tag/release or phase transition.
-- Windows evidence supplied by Owner, reviewed from two ZIPs: 40 PASS, 0 FAIL, 0 BLOCKED, 2 NOT_RUN (github-actions, owner-acceptance). Run UTC 2026-11-29 18:23:31; Vietnam 2026-11-30 01:23:31. See `docs/evidence/verify-20261129T182331424613Z/results.json` and `docs/acceptance/01D-evidence-review.md`.
-- Frontend: npm ci, lint, strict TS, 4 unit tests, production build, npm audit (0 vulnerabilities), browser E2E PASS. Backend: hashed runtime/dev installs, manifest and pip checks, Ruff, 6 pytest tests, pip-audit (no known vulnerabilities) PASS. One Starlette TestClient/httpx deprecation warning (B09).
-- Compose image build, startup, real PostgreSQL and migration, live proxy/health/readiness/version smoke, 1 browser E2E and 3 verifier tests PASS. Three containers healthy; API/web loopback, DB no published port.
-- B01–B03 and B07 closed for verified Windows environment, not for every platform. B05 CI/remote and B08 Git/secret review pending. No Git commit or remote per Owner terminal. Secret pattern scan 299 text files PASS, limited; review staged files and exclude private logs/ZIPs before publication.
-- Uploaded manifests/locks cross-checked; not a fresh execution by reviewer and no run-time source/lock hashes in original verifier. Keep actual Windows source/locks unchanged; confirm hashes in acceptance summary before applying this docs update.
-- Original source/366 product IDs unchanged by this patch; 9 product gates TODO. No Gate G0 acceptance. No solver/3D/AI/cloud development, no commit/push/paid resources in this review.
-- Next: apply docs-only patch, review source and staged files, obtain authorization for private GitHub remote and first commit/push, verify actual CI for same commit, then request explicit Owner sign-off. Master Prompt 02 remains NOT_STARTED.
+# Project state — Initialization accepted (01D final)
+- v0.1.0 internal development baseline; G0.0–G0.1 ACCEPTED by Owner on 30/11/2026. Tag not yet created; finalize docs commit and CI before tagging.
+- Windows verifier `verify-20261129T182331424613Z`: 40 PASS, 0 FAIL/BLOCKED, 2 NOT_RUN; preserved raw records. CI screenshot run 46296794333, main, short commit 16f3021: Success, 3/3 jobs. Owner explicitly accepted. Aggregate 42/42 evidence records.
+- B01–B03 and B07 closed for Windows; B05 remote CI closed for observed commit. B08 limited secret review, B09 deprecation, B10 exact historical source hash, B11 three CI warnings remain open; no claim of exhaustive security or independent QA.
+- Original DOCX, 366 product IDs and nine product gates unchanged. Gate G0 TODO. Next proposed scope: Master Prompt 02 (G0.2–G0.3 schema, device model and graph contract only), NOT_STARTED. No implementation in this patch.
+- Before 02: apply docs patch; verify Git diff, full CI commit SHA and source/lock consistency, commit docs with Owner authorization, CI green for final commit, tag/push v0.1.0 if approved. Work on a new branch thereafter; no cloud costs or database deletion.

@@ -43,3 +43,5 @@ All TODO, independent from init acceptance.
 | MVP-16 | Lazy loading |
 | MVP-17 | Benchmark |
 | MVP-18 | Kiểm chứng solver |
+
+Initialization requirements reviewed in docs/acceptance/01D-final-acceptance.md; next phase requirements are proposed child IDs in docs/prompts/MASTER_PROMPT_02.md. Original product IDs remain TODO.

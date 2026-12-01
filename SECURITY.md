@@ -5,3 +5,6 @@ Development only: web and API bind loopback, DB has no host mapping; internal DB
 - npm audit --audit-level=low: exit 0, found 0 vulnerabilities; pip-audit against hashed dev lock: exit 0, no known vulnerabilities. These are point-in-time results, not certification.
 - Secret scan: 299 text files, high-confidence patterns and ignore checks PASS; no exhaustive history/binary/password review. No commits yet per Owner. Review staged files before first commit. Keep .env, personal paths/logs, exported ZIPs and other confidential artifacts out of remote unless expressly approved and sanitized. Do not use force audit fixes or audit ignores.
 - No production exposure, tenant/auth/payment controls not implemented. GitHub Actions still NOT_RUN.
+
+## Final review (supersedes pending CI statement)
+Private main pushed; CI screenshot success. Owner reported precommit scan PASS (77 text files) and .env ignored. Not an exhaustive audit or independent review. Do not share raw logs/ZIPs. Review three CI warnings and staged content before final tag. No production exposure or certification.

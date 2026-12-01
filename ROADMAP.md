@@ -1,7 +1,7 @@
 # Roadmap — source §10, §24
 | Gate | Target and condition | Status |
 |---|---|---|
-| G0.0–G0.1 | Init only; Master Prompt 01 DoD | BLOCKED |
+| G0.0–G0.1 | Init only; Master Prompt 01 DoD | ACCEPTED (Owner; final tag pending) |
 | G0 | T1–2 P0: versioned schema, ≥10 approved golden tests, 1 room saved/run, no mock solver | TODO |
 | G1a | T3–4: 100 m² house, 30 models, placement/wiring/save/load/2D/3D/control E2E | TODO |
 | G1b | T5–6: load & training warnings, positive/negative/missing tests, engineer review and limitations | TODO |

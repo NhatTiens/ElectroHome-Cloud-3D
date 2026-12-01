@@ -9,3 +9,6 @@ Init tests: API health/version, error envelope for 404 and request IDs (validati
 
 ## 01D reviewed execution (Windows)
 Evidence `docs/evidence/verify-20261129T182331424613Z`: 40 PASS, zero FAIL/BLOCKED, CI and Owner acceptance NOT_RUN. Vitest 4/4; Pytest 6/6 (1 TestClient deprecation warning); verifier 3/3 (intentional FAIL/BLOCKED fixture messages are not actual suite failures); Playwright 1/1; npm/Python audits, Docker build/Compose, DB and migration, smoke PASS. No change to tests by 01D. Re-run full verifier after code/lock changes; CI must pass for actual authorized commit. See acceptance summary for reviewed inputs and limits.
+
+## Final evidence supplement
+CI screenshot run 46296794333, 16f3021: backend 32s, frontend 26s, smoke 1m54s, total 2m31s; 3/3 jobs successful; frontend report 4/4. Three warning annotations not fully inspected. Owner explicitly accepted. Raw local results remain 40/42; combined records 42/42. Final documentation commit CI pending; no new tests run by this patch.

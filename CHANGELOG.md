@@ -19,3 +19,7 @@
 
 ## 0.1.0 — 01D documentation candidate
 - Reviewed two uploaded ZIPs and cross-checked results, exit logs, manifests and lockfiles. Created evidence summary, updated status/checklist/decisions/handover and supporting docs. No application code or dependency files changed by 01D; no Windows re-execution, no commit, push, release/tag or new phase.
+
+## 0.1.0 — 01D Owner acceptance (30/11/2026)
+- Owner committed and pushed private main; screenshot CI run 46296794333 success (3 jobs, 2m31s), commit 16f3021; Owner explicitly accepted G0.0–G0.1.
+- Added final acceptance record and next Master Prompt; updated current status. No application code, locks, tests or product IDs changed. Final docs commit/tag pending; three CI warnings and traceability limits recorded.

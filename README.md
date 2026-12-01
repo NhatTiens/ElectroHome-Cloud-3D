@@ -45,3 +45,6 @@ See CHECKLIST.md and docs/evidence. GitHub Actions workflow is provided but not 
 
 ## 01D acceptance
 40/42 local verifier results PASS; CI and Owner acceptance NOT_RUN. Read docs/acceptance/01D-evidence-review.md. No release or Gate G0 acceptance yet. Keep raw logs and ZIP exports local unless separately reviewed; do not publish them by default.
+
+## Current acceptance status (supersedes 01D candidate above)
+Initialization accepted by Owner, CI observed successful for 16f3021. Final documentation commit/CI and internal tag pending. See docs/acceptance/01D-final-acceptance.md and docs/prompts/MASTER_PROMPT_02.md. Gate G0 not accepted.
