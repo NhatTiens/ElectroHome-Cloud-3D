@@ -48,3 +48,6 @@ See CHECKLIST.md and docs/evidence. GitHub Actions workflow is provided but not 
 
 ## Current acceptance status (supersedes 01D candidate above)
 Initialization accepted by Owner, CI observed successful for 16f3021. Final documentation commit/CI and internal tag pending. See docs/acceptance/01D-final-acceptance.md and docs/prompts/MASTER_PROMPT_02.md. Gate G0 not accepted.
+
+## MP02A — schema foundation (candidate)
+Current baseline v0.1.0 is tagged. Candidate has no new user-facing project workflow yet; existing dashboard remains intact. Run `py -3.13 scripts/verify_initialization.py` from root on Windows with Docker Engine running. Backend pytest now includes schema/graph and generated contract checks. The API Dockerfile uses Compose named build contexts; use `docker compose build api` rather than standalone docker build. No migration changes. See docs/acceptance/MP02A-baseline-and-evidence.md and docs/specs/.

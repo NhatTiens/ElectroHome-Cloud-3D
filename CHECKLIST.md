@@ -15,3 +15,12 @@
 | I12 | Owner acceptance/handover | PASS | explicit Owner acceptance; handover in this patch |
 
 42 evidence records: 40 local PASS, 1 remote CI PASS, 1 Owner approval. No raw logs altered. Internal initialization accepted. Before final tag, review Git index/source, CI warnings, final commit CI and release notes. Independent QA/reviewer and electrical approval are not implied by Owner approval. D01–D08 and product release gates remain mandatory for their scope; G0 TODO.
+
+## MP02A — separate candidate, not G0 acceptance
+- [x] Baseline tag/HEAD and 40 local checks + CI #2–#4 verified from Owner evidence.
+- [x] Schema/device/graph implementation and 40 local pytest results, 3 verifier tests.
+- [x] JSON/TS export and 12 draft golden reference cases.
+- [ ] Locked Windows tests including generator drift, Ruff and new Docker build/import.
+- [ ] Persistence, optimistic locking, API, UI, E2E.
+- [ ] New CI and MP02 Owner review/acceptance.
+- [ ] G0 approved solver reference execution; separate scope.

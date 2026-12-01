@@ -1,5 +1,5 @@
 [tool.pytest.ini_options]
-pythonpath = ["."]
+pythonpath = [".", "../../packages/project-schema", "../../packages/electrical-core"]
 testpaths = ["tests"]
 [tool.ruff]
 target-version = "py313"

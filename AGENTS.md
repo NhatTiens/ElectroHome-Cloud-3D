@@ -9,3 +9,5 @@ Read this file, PROJECT_STATE.md, TASKS.md and HANDOVER.md before editing. Read 
 7. No electrical engine, 3D, AI, marketplace, GPU, microservices or Kubernetes during G0.0–G0.1. No phase advance before owner acceptance.
 8. Production readiness requires real dependencies, not fake success. No changes to existing working repository without inspecting it first. Never skip tests or silently change scope.
 9. Preserve original DOCX in docs/reference and all requirements. Conflicts or missing data go in DECISIONS.md or KNOWN_ISSUES.md. Do not claim source read unless accessed.
+
+Current scope MP02A/B under Master Prompt 02: data contracts and local persistence/API/UI only. Initialization accepted; no solver, 3D, AI or cloud expansion. Baseline evidence recorded, all subsequent changes require testing and owner review.

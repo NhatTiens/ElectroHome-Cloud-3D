@@ -99,7 +99,7 @@ def main():
             v.run(name+'-pip-check',[p,'-m','pip','check'],API,(name+'-install',))
             v.run(name+'-manifest',[p,str(ROOT/'scripts/check_python_manifest.py'),manifest],API,(name+'-install',))
         dp = str(venv_python(dev))
-        v.run('backend-lint',[dp,'-m','ruff','check','.'],API,('dev-install',))
+        v.run('backend-lint',[dp,'-m','ruff','check','.','../../packages/project-schema','../../packages/electrical-core'],API,('dev-install',))
         v.run('backend-unit',[dp,'-m','pytest','-q'],API,('dev-install',))
         v.run('python-audit',[tp,'-m','pip_audit','-r','requirements-dev.lock.txt','--require-hashes'],API,('tools-install','dev-install'))
     v.run('git-worktree',['git','rev-parse','--is-inside-work-tree'])

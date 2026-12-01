@@ -14,7 +14,11 @@ services:
       timeout: 3s
       retries: 15
   api:
-    build: ./services/api
+    build:
+      context: ./services/api
+      additional_contexts:
+        project_schema: ./packages/project-schema
+        electrical_core: ./packages/electrical-core
     environment:
       POSTGRES_HOST: db
       POSTGRES_DB: ${POSTGRES_DB:-electrohome}

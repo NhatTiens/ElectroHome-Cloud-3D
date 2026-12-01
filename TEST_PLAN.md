@@ -12,3 +12,6 @@ Evidence `docs/evidence/verify-20261129T182331424613Z`: 40 PASS, zero FAIL/BLOCK
 
 ## Final evidence supplement
 CI screenshot run 46296794333, 16f3021: backend 32s, frontend 26s, smoke 1m54s, total 2m31s; 3/3 jobs successful; frontend report 4/4. Three warning annotations not fully inspected. Owner explicitly accepted. Raw local results remain 40/42; combined records 42/42. Final documentation commit CI pending; no new tests run by this patch.
+
+## MP02A verification
+Existing pytest discovers 34 new tests in services/api/tests/test_project_contract.py; contract drift test checks generated artifacts. Existing Ruff step covers new packages; DB integration additionally verifies package import inside real API container. Run complete verifier; preserve baseline 40+2 semantics. Local candidate: 40 pytest and 3 verifier tests PASS under preinstalled dependencies; locked tests, lint, audits, Docker and browser pending. 12 proposed solver golden cases not executed.

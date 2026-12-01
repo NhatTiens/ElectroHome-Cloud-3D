@@ -23,3 +23,6 @@
 ## 0.1.0 — 01D Owner acceptance (30/11/2026)
 - Owner committed and pushed private main; screenshot CI run 46296794333 success (3 jobs, 2m31s), commit 16f3021; Owner explicitly accepted G0.0–G0.1.
 - Added final acceptance record and next Master Prompt; updated current status. No application code, locks, tests or product IDs changed. Final docs commit/tag pending; three CI warnings and traceability limits recorded.
+
+## MP02A candidate — 2026-12-01 (unreleased)
+- Baseline CI and tag confirmed by Owner evidence. Added versioned data contract, device and graph validation, generated JSON/TS, synthetic fixture, API adapter, 34 new unit tests, 12 draft golden cases. No dependencies or database migration changed; no public project API or UI yet.

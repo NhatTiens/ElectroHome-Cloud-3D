@@ -45,3 +45,6 @@ All TODO, independent from init acceptance.
 | MVP-18 | Kiểm chứng solver |
 
 Initialization requirements reviewed in docs/acceptance/01D-final-acceptance.md; next phase requirements are proposed child IDs in docs/prompts/MASTER_PROMPT_02.md. Original product IDs remain TODO.
+
+## MP02A candidate
+Child tasks and source locator/test trace in docs/acceptance/MP02A-baseline-and-evidence.md. No original ID status changed. No claim of G0 or MVP acceptance.

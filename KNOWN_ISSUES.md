@@ -35,3 +35,9 @@ Evidence: `docs/evidence/verify-20261129T182331424613Z` and docs/acceptance/01D-
 - B08 OPEN, limited secret scan PASS (77 precommit text files; .env ignored); no exhaustive binary/password/history review evidenced. Keep private, inspect Git contents before tag and record reviewer.
 - B09 OPEN, TestClient deprecation; no suppression. B10 OPEN, original Windows verifier lacks source hash; CI screenshot ties CI to abbreviated commit 16f3021, not proof of original Windows inputs. Record full SHA locally.
 - B11 OPEN, three CI annotations/warnings shown; actual texts not supplied. Owner/next agent to review and triage before tag, fix blockers if any. B04/B06 unchanged. Owner acceptance recorded; no tag yet.
+
+## MP02A current
+- B05 baseline CI #2–#4 success at 85dd1a0; new code CI pending. B08–B11 retained; warning text not supplied.
+- B12: local runtime differs from locked dependency versions; Docker/Postgres/ruff/psycopg and full app tests unavailable here. Validate generated contract and named build contexts in Windows. No audit or CI claim for candidate.
+- B13: graph diagnostics do not determine source reachability, floating voltages, energized state or safety. Full graph engine and numerical solver deferred.
+- B14: server persistence, immutable definition version across snapshots, org authorization, HTTP payload enforcement and revision conflict handling pending. No public project API yet.

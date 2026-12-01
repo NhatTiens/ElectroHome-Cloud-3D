@@ -12,3 +12,5 @@
 | G4b | T15–16: AI/Lab/class, independent content/AI review | TODO |
 | G4c | T17–18: Solar/IoT/Marketplace pilot; separate acceptance for each | TODO |
 Source combined G4b/c in gate table; split according to §10 without removing shared conditions. 18 months is directional, not delivery promise. All original release conditions D01–D08 and §24 retained in SOURCE.md.
+
+Current note: v0.1.0 tag confirmed; G0.0–G0.1 accepted. MP02A candidate within proposed G0.2–G0.3; original gate G0 remains TODO.

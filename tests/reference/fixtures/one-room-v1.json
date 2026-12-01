@@ -1,0 +1,344 @@
+{
+  "buildings": [
+    {
+      "floors": [
+        {
+          "elevation_m": 0.0,
+          "id": "00000000-0000-0000-0000-000000000004",
+          "name": "Floor 1",
+          "rooms": [
+            {
+              "dimensions": {
+                "depth_m": 3.0,
+                "height_m": 2.8,
+                "width_m": 4.0
+              },
+              "id": "00000000-0000-0000-0000-000000000005",
+              "mesh_id": null,
+              "name": "Training room",
+              "transform": {
+                "position_m": {
+                  "x": 0.0,
+                  "y": 0.0,
+                  "z": 0.0
+                },
+                "rotation_rad": {
+                  "x": 0.0,
+                  "y": 0.0,
+                  "z": 0.0
+                }
+              },
+              "walls": []
+            }
+          ]
+        }
+      ],
+      "id": "00000000-0000-0000-0000-000000000003",
+      "name": "Training building",
+      "transform": {
+        "position_m": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "rotation_rad": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        }
+      }
+    }
+  ],
+  "created_at": "2026-12-01T00:00:00.000000Z",
+  "definitions": [
+    {
+      "asset_hash": null,
+      "dimensions": null,
+      "id": "00000000-0000-0000-0000-00000000000a",
+      "kind": "AC_SOURCE",
+      "manufacturer": null,
+      "model": null,
+      "name": "Ideal training source",
+      "ports": [
+        {
+          "id": "00000000-0000-0000-0000-00000000000b",
+          "name": "L",
+          "role": "L"
+        },
+        {
+          "id": "00000000-0000-0000-0000-00000000000c",
+          "name": "N",
+          "role": "N"
+        }
+      ],
+      "provenance": {
+        "datasheet": null,
+        "license": "Project-authored fixture; no third-party assets.",
+        "reviewer": null,
+        "source": "Synthetic training fixture; arbitrary assumptions, not a manufacturer product or installation specification.",
+        "verified_status": "SYNTHETIC_TRAINING_ONLY"
+      },
+      "ratings": {
+        "current_a_rms": null,
+        "power_w": null,
+        "voltage_v_rms": null
+      },
+      "sku": null,
+      "version": 1
+    },
+    {
+      "asset_hash": null,
+      "dimensions": null,
+      "id": "00000000-0000-0000-0000-000000000014",
+      "kind": "RESISTIVE_LOAD",
+      "manufacturer": null,
+      "model": null,
+      "name": "Training resistor",
+      "ports": [
+        {
+          "id": "00000000-0000-0000-0000-000000000015",
+          "name": "L",
+          "role": "L"
+        },
+        {
+          "id": "00000000-0000-0000-0000-000000000016",
+          "name": "N",
+          "role": "N"
+        }
+      ],
+      "provenance": {
+        "datasheet": null,
+        "license": "Project-authored fixture; no third-party assets.",
+        "reviewer": null,
+        "source": "Synthetic training fixture; arbitrary assumptions, not a manufacturer product or installation specification.",
+        "verified_status": "SYNTHETIC_TRAINING_ONLY"
+      },
+      "ratings": {
+        "current_a_rms": null,
+        "power_w": null,
+        "voltage_v_rms": null
+      },
+      "sku": null,
+      "version": 1
+    },
+    {
+      "asset_hash": null,
+      "dimensions": null,
+      "id": "00000000-0000-0000-0000-00000000001e",
+      "kind": "SWITCH",
+      "manufacturer": null,
+      "model": null,
+      "name": "Training switch",
+      "ports": [
+        {
+          "id": "00000000-0000-0000-0000-00000000001f",
+          "name": "Input",
+          "role": "L"
+        },
+        {
+          "id": "00000000-0000-0000-0000-000000000020",
+          "name": "Output",
+          "role": "L"
+        }
+      ],
+      "provenance": {
+        "datasheet": null,
+        "license": "Project-authored fixture; no third-party assets.",
+        "reviewer": null,
+        "source": "Synthetic training fixture; arbitrary assumptions, not a manufacturer product or installation specification.",
+        "verified_status": "SYNTHETIC_TRAINING_ONLY"
+      },
+      "ratings": {
+        "current_a_rms": null,
+        "power_w": null,
+        "voltage_v_rms": null
+      },
+      "sku": null,
+      "version": 1
+    }
+  ],
+  "devices": [
+    {
+      "definition_id": "00000000-0000-0000-0000-00000000000a",
+      "definition_version": 1,
+      "id": "00000000-0000-0000-0000-000000000028",
+      "parameters": {
+        "frequency_hz": 50.0,
+        "resistance_ohm": null,
+        "voltage_v_rms": 100.0
+      },
+      "room_id": "00000000-0000-0000-0000-000000000005",
+      "state": "ON",
+      "terminals": [
+        {
+          "id": "00000000-0000-0000-0000-000000000029",
+          "node_id": "00000000-0000-0000-0000-000000000064",
+          "port_id": "00000000-0000-0000-0000-00000000000b"
+        },
+        {
+          "id": "00000000-0000-0000-0000-00000000002a",
+          "node_id": "00000000-0000-0000-0000-000000000065",
+          "port_id": "00000000-0000-0000-0000-00000000000c"
+        }
+      ],
+      "transform": {
+        "position_m": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "rotation_rad": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        }
+      }
+    },
+    {
+      "definition_id": "00000000-0000-0000-0000-000000000014",
+      "definition_version": 1,
+      "id": "00000000-0000-0000-0000-000000000032",
+      "parameters": {
+        "frequency_hz": null,
+        "resistance_ohm": 100.0,
+        "voltage_v_rms": null
+      },
+      "room_id": "00000000-0000-0000-0000-000000000005",
+      "state": "ON",
+      "terminals": [
+        {
+          "id": "00000000-0000-0000-0000-000000000033",
+          "node_id": "00000000-0000-0000-0000-000000000066",
+          "port_id": "00000000-0000-0000-0000-000000000015"
+        },
+        {
+          "id": "00000000-0000-0000-0000-000000000034",
+          "node_id": "00000000-0000-0000-0000-000000000067",
+          "port_id": "00000000-0000-0000-0000-000000000016"
+        }
+      ],
+      "transform": {
+        "position_m": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "rotation_rad": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        }
+      }
+    },
+    {
+      "definition_id": "00000000-0000-0000-0000-00000000001e",
+      "definition_version": 1,
+      "id": "00000000-0000-0000-0000-00000000003c",
+      "parameters": {
+        "frequency_hz": null,
+        "resistance_ohm": null,
+        "voltage_v_rms": null
+      },
+      "room_id": "00000000-0000-0000-0000-000000000005",
+      "state": "OPEN",
+      "terminals": [
+        {
+          "id": "00000000-0000-0000-0000-00000000003d",
+          "node_id": "00000000-0000-0000-0000-000000000068",
+          "port_id": "00000000-0000-0000-0000-00000000001f"
+        },
+        {
+          "id": "00000000-0000-0000-0000-00000000003e",
+          "node_id": "00000000-0000-0000-0000-000000000069",
+          "port_id": "00000000-0000-0000-0000-000000000020"
+        }
+      ],
+      "transform": {
+        "position_m": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "rotation_rad": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        }
+      }
+    }
+  ],
+  "graph": {
+    "cables": [
+      {
+        "from_node_id": "00000000-0000-0000-0000-000000000064",
+        "id": "00000000-0000-0000-0000-00000000006e",
+        "length_m": 1.0,
+        "resistance_ohm": 0.0,
+        "role": "L",
+        "to_node_id": "00000000-0000-0000-0000-000000000068"
+      },
+      {
+        "from_node_id": "00000000-0000-0000-0000-000000000069",
+        "id": "00000000-0000-0000-0000-00000000006f",
+        "length_m": 1.0,
+        "resistance_ohm": 0.0,
+        "role": "L",
+        "to_node_id": "00000000-0000-0000-0000-000000000066"
+      },
+      {
+        "from_node_id": "00000000-0000-0000-0000-000000000067",
+        "id": "00000000-0000-0000-0000-000000000070",
+        "length_m": 1.0,
+        "resistance_ohm": 0.0,
+        "role": "N",
+        "to_node_id": "00000000-0000-0000-0000-000000000065"
+      }
+    ],
+    "circuits": [
+      {
+        "cable_ids": [
+          "00000000-0000-0000-0000-00000000006e",
+          "00000000-0000-0000-0000-00000000006f",
+          "00000000-0000-0000-0000-000000000070"
+        ],
+        "id": "00000000-0000-0000-0000-000000000078",
+        "name": "Training branch",
+        "protection_device_ids": []
+      }
+    ],
+    "nodes": [
+      {
+        "id": "00000000-0000-0000-0000-000000000064",
+        "role": "L"
+      },
+      {
+        "id": "00000000-0000-0000-0000-000000000065",
+        "role": "N"
+      },
+      {
+        "id": "00000000-0000-0000-0000-000000000066",
+        "role": "L"
+      },
+      {
+        "id": "00000000-0000-0000-0000-000000000067",
+        "role": "N"
+      },
+      {
+        "id": "00000000-0000-0000-0000-000000000068",
+        "role": "L"
+      },
+      {
+        "id": "00000000-0000-0000-0000-000000000069",
+        "role": "L"
+      }
+    ],
+    "phase": "SINGLE_PHASE_AC"
+  },
+  "name": "Synthetic one-room training example",
+  "organization_id": "00000000-0000-0000-0000-000000000002",
+  "project_id": "00000000-0000-0000-0000-000000000001",
+  "revision": 1,
+  "schema_version": "1.0.0",
+  "unit_system": "SI",
+  "updated_at": "2026-12-01T00:00:00.000000Z"
+}

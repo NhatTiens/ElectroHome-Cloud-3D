@@ -14,3 +14,5 @@
 
 - ADR-010: Owner acceptance is explicit; 40 historical local checks + CI screenshot + Owner approval recorded separately, no rewrite of verifier JSON. Internal baseline tag only after final docs commit CI green and review; no public/commercial release. QA/electrical sign-off not inferred.
 - ADR-011 (proposed scope for 02): G0.2–G0.3 versioned schema, device model and graph contract; numeric solver deferred to later explicit prompt. Preserve original grouped IDs and exact gates; use child acceptance IDs without marking original groups PASS.
+
+- ADR-002 (MP02A candidate): Pydantic authoritative model; generated JSON/TS, UUID-shaped IDs, SI, UTC and Python canonical hash; bounded parser; graph diagnostic semantics and two local Docker build contexts. Proposed choices, not original requirement text. See docs/adr/0002-versioned-project-contract.md.

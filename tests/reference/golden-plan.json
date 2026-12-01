@@ -1,0 +1,114 @@
+{
+  "scope": "synthetic reference proposals only",
+  "reviewer": null,
+  "cases": [
+    {
+      "id": "G01",
+      "name": "Single resistor",
+      "assumptions": "100 V; R=100 Ω",
+      "expected": "I=1 A; P=100 W; U=100 V",
+      "method": "Ohm law; P=UI",
+      "review_status": "REVIEW_PENDING",
+      "execution_status": "NOT_RUN"
+    },
+    {
+      "id": "G02",
+      "name": "Two parallel loads",
+      "assumptions": "100 V; R1=R2=100 Ω",
+      "expected": "I1=I2=1 A; Itotal=2 A; Ptotal=200 W",
+      "method": "Parallel branches and KCL",
+      "review_status": "REVIEW_PENDING",
+      "execution_status": "NOT_RUN"
+    },
+    {
+      "id": "G03",
+      "name": "Two series resistors",
+      "assumptions": "100 V; R1=R2=100 Ω",
+      "expected": "I=0.5 A; U1=U2=50 V; Ptotal=50 W",
+      "method": "Series sum and KVL",
+      "review_status": "REVIEW_PENDING",
+      "execution_status": "NOT_RUN"
+    },
+    {
+      "id": "G04",
+      "name": "Three branches",
+      "assumptions": "100 V; R=100,200,400 Ω",
+      "expected": "I=1,0.5,0.25 A; Itotal=1.75 A; Ptotal=175 W",
+      "method": "Ohm law and KCL",
+      "review_status": "REVIEW_PENDING",
+      "execution_status": "NOT_RUN"
+    },
+    {
+      "id": "G05",
+      "name": "Open switch",
+      "assumptions": "100 V; ideal switch open; R=100 Ω",
+      "expected": "Branch I=0 A; load P=0 W if referenced; floating voltage UNKNOWN",
+      "method": "Ideal open branch; no false floating voltage",
+      "review_status": "REVIEW_PENDING",
+      "execution_status": "NOT_RUN"
+    },
+    {
+      "id": "G06",
+      "name": "Closed switch",
+      "assumptions": "100 V; ideal switch closed; R=100 Ω",
+      "expected": "I=1 A; P=100 W",
+      "method": "Ideal closed switch then Ohm law",
+      "review_status": "REVIEW_PENDING",
+      "execution_status": "NOT_RUN"
+    },
+    {
+      "id": "G07",
+      "name": "No source",
+      "assumptions": "R=100 Ω; no source",
+      "expected": "NO_SOURCE; no energized numerical result",
+      "method": "Model scope/diagnostic",
+      "review_status": "REVIEW_PENDING",
+      "execution_status": "NOT_RUN"
+    },
+    {
+      "id": "G08",
+      "name": "Isolated node",
+      "assumptions": "Valid source/load plus unconnected node",
+      "expected": "ISOLATED_NODE; isolated voltage UNKNOWN; connected part may solve after review",
+      "method": "Graph reference policy",
+      "review_status": "REVIEW_PENDING",
+      "execution_status": "NOT_RUN"
+    },
+    {
+      "id": "G09",
+      "name": "Missing load R",
+      "assumptions": "100 V; R=null",
+      "expected": "UNKNOWN_PARAMETERS; no numerical branch result",
+      "method": "Missing input policy",
+      "review_status": "REVIEW_PENDING",
+      "execution_status": "NOT_RUN"
+    },
+    {
+      "id": "G10",
+      "name": "Unsupported phase",
+      "assumptions": "THREE_PHASE_AC or multiple AC sources",
+      "expected": "UNSUPPORTED_PHASE or MULTIPLE_SOURCES; no initial solver result",
+      "method": "Scope policy",
+      "review_status": "REVIEW_PENDING",
+      "execution_status": "NOT_RUN"
+    },
+    {
+      "id": "G11",
+      "name": "Wire drop",
+      "assumptions": "100 V; explicit series wire R=10 Ω; load R=90 Ω",
+      "expected": "I=1 A; wire U=10 V; load U=90 V; Pwire=10 W; Pload=90 W",
+      "method": "Ohm law, KVL, conservation",
+      "review_status": "REVIEW_PENDING",
+      "execution_status": "NOT_RUN"
+    },
+    {
+      "id": "G12",
+      "name": "Missing source voltage",
+      "assumptions": "U=null; R=100 Ω",
+      "expected": "UNKNOWN_PARAMETERS; no numerical result",
+      "method": "Missing input policy",
+      "review_status": "REVIEW_PENDING",
+      "execution_status": "NOT_RUN"
+    }
+  ]
+}

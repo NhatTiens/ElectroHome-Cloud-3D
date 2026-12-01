@@ -8,3 +8,6 @@ Development only: web and API bind loopback, DB has no host mapping; internal DB
 
 ## Final review (supersedes pending CI statement)
 Private main pushed; CI screenshot success. Owner reported precommit scan PASS (77 text files) and .env ignored. Not an exhaustive audit or independent review. Do not share raw logs/ZIPs. Review three CI warnings and staged content before final tag. No production exposure or certification.
+
+## MP02A security boundary
+Strict model, finite values, bounded UTF-8 parsing, duplicate key checks, reference validation. These are data guards, not authentication or public HTTP rate/body limits. No new public endpoints, production auth or secret handling. Re-run audits and secret check on updated workspace; earlier baseline audits do not certify new code.

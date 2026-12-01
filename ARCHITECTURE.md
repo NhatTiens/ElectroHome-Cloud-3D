@@ -6,3 +6,6 @@ Windows host Python 3.13.0, Node 22.16.0, npm 10.9.2; React 19.0.0, TypeScript 5
 
 ## Next phase boundary
 Initialization accepted, no new application architecture implemented. Master Prompt 02 proposes versioned schema/device/graph contract; no solver or renderer yet. Final tag pending.
+
+## MP02A implemented candidate
+Pure Python project-schema and electrical-core packages, Pydantic model + graph checker, adapter in API source. JSON Schema / TypeScript generated. Docker named build contexts restrict source copying to package directories. Persistence/API/UI remain pending; see ADR-002.
