@@ -51,3 +51,6 @@ Initialization accepted by Owner, CI observed successful for 16f3021. Final docu
 
 ## MP02A — schema foundation (candidate)
 Current baseline v0.1.0 is tagged. Candidate has no new user-facing project workflow yet; existing dashboard remains intact. Run `py -3.13 scripts/verify_initialization.py` from root on Windows with Docker Engine running. Backend pytest now includes schema/graph and generated contract checks. The API Dockerfile uses Compose named build contexts; use `docker compose build api` rather than standalone docker build. No migration changes. See docs/acceptance/MP02A-baseline-and-evidence.md and docs/specs/.
+
+## MP02B local project API (candidate)
+See `docs/specs/project-api-v1.md` and `docs/adr/0003-local-project-revision-storage.md`. Compose startup upgrades to migration 0002; back up real DB first and never downgrade/delete the Owner volume for a test. Full verifier runs new real PostgreSQL/HTTP integration in a generated isolated schema. UI remains the existing dashboard. No solver or production authentication.

@@ -9,3 +9,6 @@ Initialization accepted, no new application architecture implemented. Master Pro
 
 ## MP02A implemented candidate
 Pure Python project-schema and electrical-core packages, Pydantic model + graph checker, adapter in API source. JSON Schema / TypeScript generated. Docker named build contexts restrict source copying to package directories. Persistence/API/UI remain pending; see ADR-002.
+
+## MP02B candidate
+FastAPI local project routes -> bounded parser and local policy -> SQLAlchemy Core repository -> PostgreSQL JSONB revisions and definition version registry. Current revision pointer updated conditionally, history append-only via API. Existing graph validator returns diagnostics, not solver outputs. Existing frontend and system endpoints retained. See ADR-003.

@@ -11,3 +11,6 @@ Read this file, PROJECT_STATE.md, TASKS.md and HANDOVER.md before editing. Read 
 9. Preserve original DOCX in docs/reference and all requirements. Conflicts or missing data go in DECISIONS.md or KNOWN_ISSUES.md. Do not claim source read unless accessed.
 
 Current scope MP02A/B under Master Prompt 02: data contracts and local persistence/API/UI only. Initialization accepted; no solver, 3D, AI or cloud expansion. Baseline evidence recorded, all subsequent changes require testing and owner review.
+
+
+MP02B current: verify migration/transaction/API on real PostgreSQL before claiming PASS. MP02A CI success Owner-reported, not independently inspected. No development beyond MP02 scope. Never downgrade Owner DB or delete volume; rollback tests only isolated schema.

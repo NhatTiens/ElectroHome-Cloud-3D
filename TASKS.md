@@ -27,3 +27,19 @@ No product feature IDs marked PASS. Do not begin numeric solver before subsequen
 | MP02-08 | READY 12 reference proposals, review pending |
 | MP02-09 | BLOCKED until Windows / CI |
 | MP02-10 | NOT_RUN final Owner acceptance |
+
+## MP02B current
+| MP02 ID | State |
+|---|---|
+| 01 | baseline verified earlier; MP02A CI Owner-confirmed only |
+| 02–04 | MP02A reviewed; Windows verifier supplied, CI Owner-confirmed; NUL check added |
+| 05 | READY code, BLOCKED real PostgreSQL execution here |
+| 06 | READY code + HTTP unit contract tests; real API/DB integration pending |
+| 07 | NOT_STARTED (MP02C) |
+| 08 | READY 12 reference proposals; electrical review pending |
+| 09 | local unit evidence; Windows/CI pending |
+| 10 | NOT_RUN final Owner acceptance |
+
+## MP02B fix01
+- MP02-05/06: Owner real PostgreSQL cases 01..08 PASS before test-only fix.
+- MP02-09: BLOCKED by backend-unit errors; stable pytest case IDs implemented; Windows rerun and CI pending. MP02-10 NOT_RUN.

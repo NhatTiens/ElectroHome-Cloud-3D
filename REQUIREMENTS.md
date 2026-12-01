@@ -48,3 +48,6 @@ Initialization requirements reviewed in docs/acceptance/01D-final-acceptance.md;
 
 ## MP02A candidate
 Child tasks and source locator/test trace in docs/acceptance/MP02A-baseline-and-evidence.md. No original ID status changed. No claim of G0 or MVP acceptance.
+
+## MP02B traceability
+MP02-05/06 -> SRC-T06-R02/R04/R05, SRC-P030/P033; see ADR-003, project-api-v1.md and MP02B evidence summary. Candidate only; no grouped product ID/gate marked PASS.

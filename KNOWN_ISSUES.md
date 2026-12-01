@@ -41,3 +41,10 @@ Evidence: `docs/evidence/verify-20261129T182331424613Z` and docs/acceptance/01D-
 - B12: local runtime differs from locked dependency versions; Docker/Postgres/ruff/psycopg and full app tests unavailable here. Validate generated contract and named build contexts in Windows. No audit or CI claim for candidate.
 - B13: graph diagnostics do not determine source reachability, floating voltages, energized state or safety. Full graph engine and numerical solver deferred.
 - B14: server persistence, immutable definition version across snapshots, org authorization, HTTP payload enforcement and revision conflict handling pending. No public project API yet.
+
+## MP02B review
+- CR-01: NUL/invalid Unicode rejected at parser/canonicalization; local tests PASS. CR-02: definition hash registry implemented, pending real PostgreSQL cross-project and rollback tests. CR-03: server rejects REVIEWED until authorized reviewer workflow; engineering review still unavailable. CR-04 reachability deferred. CR-05 historical notes superseded by current sections. CR-06 Owner reports MP02A CI success, exact run URL/details not provided.
+- B12/B14: local dependencies differ from lock; Docker/PostgreSQL/psycopg/Ruff not present. Real integration and locked verifier/CI pending. No production auth, public deployment, database-level append-only permissions or tamper-proof log. History capped at latest 100; no paging or listing. Proxy may return 413 before API. Storage limits/retention and backup policy future work. B08–B11 and electrical review remain open.
+
+## MP02B fix01 — backend-unit Windows errors (open)
+Owner log: 55 passed, 2 errors, 1 warning; only tail of oversized case name is present. Extremely long pytest node ID is a plausible cause, not confirmed without full traceback. Short stable parameter IDs implemented; Windows full verifier and CI needed to close. Do not suppress tests.

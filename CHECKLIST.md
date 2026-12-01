@@ -24,3 +24,16 @@
 - [ ] Persistence, optimistic locking, API, UI, E2E.
 - [ ] New CI and MP02 Owner review/acceptance.
 - [ ] G0 approved solver reference execution; separate scope.
+
+## MP02B — candidate, not final acceptance
+- [x] Migration 0002 added; 0001 unchanged; offline SQL compilation.
+- [x] JSONB persistence, CAS, immutable repository history and registry implemented.
+- [x] Local API contract, NUL, review rejection and dependency-unavailable tests.
+- [ ] Run real DB integration MP02B-DB-01..08 under Docker (including isolated migration rollback/upgrade and concurrent writers).
+- [ ] Locked Windows verifier and remote CI for exact new commit.
+- [ ] MP02C browser create/save/reopen/conflict E2E and MP02D Owner review.
+
+## MP02B fix01 evidence
+- [x] Owner supplied log: all 8 real DB integration cases passed before this test-only fix.
+- [ ] Windows backend unit regression: 55 passed, 2 errors before fix; rerun required.
+- [ ] Final full verifier and exact-commit CI; MP02 acceptance remains pending.

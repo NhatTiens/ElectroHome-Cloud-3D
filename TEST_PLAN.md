@@ -15,3 +15,6 @@ CI screenshot run 46296794333, 16f3021: backend 32s, frontend 26s, smoke 1m54s, 
 
 ## MP02A verification
 Existing pytest discovers 34 new tests in services/api/tests/test_project_contract.py; contract drift test checks generated artifacts. Existing Ruff step covers new packages; DB integration additionally verifies package import inside real API container. Run complete verifier; preserve baseline 40+2 semantics. Local candidate: 40 pytest and 3 verifier tests PASS under preinstalled dependencies; locked tests, lint, audits, Docker and browser pending. 12 proposed solver golden cases not executed.
+
+## MP02B candidate tests
+`services/api/tests/test_project_routes.py`: typed HTTP validation and invalid data/errors (no mocked persistence). Existing `tests/integration/check_db.py` now checks real head migration and tests HTTP/DB isolated schema: MP02B-DB-01 head, 02 additive upgrade, 03 create/read, 04 history/conflict, 05 rollback, 06 concurrent/reconnect, 08 cross-project definition conflict, 07 isolated downgrade/upgrade. Already wired to verifier and CI. Require actual execution; offline migration SQL compilation is not DB integration. MP02C browser E2E still pending.

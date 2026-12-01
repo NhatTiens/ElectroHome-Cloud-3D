@@ -11,3 +11,6 @@ Private main pushed; CI screenshot success. Owner reported precommit scan PASS (
 
 ## MP02A security boundary
 Strict model, finite values, bounded UTF-8 parsing, duplicate key checks, reference validation. These are data guards, not authentication or public HTTP rate/body limits. No new public endpoints, production auth or secret handling. Re-run audits and secret check on updated workspace; earlier baseline audits do not certify new code.
+
+## MP02B limitations
+Local-only fixed org context is not auth; keep loopback ports and private DB. No user-supplied REVIEWED claims accepted. Bound snapshot input to 1 MiB; reject duplicate keys, nonfinite numbers, invalid Unicode and structural data. Error envelope avoids raw payload; API logs request ID/method/status. SHA-256 integrity not signing, privileged DB modifications still possible. No production authorization, quotas or retention; no claim of full security audit. Backup database before migration; no automatic downgrade on real data.

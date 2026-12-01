@@ -9,6 +9,9 @@ from starlette.exceptions import HTTPException
 
 from app.config import Settings
 from app.database import Database
+from app.project_repository import ProjectError
+from app.project_routes import project_router
+from sqlalchemy.exc import OperationalError, InterfaceError, TimeoutError as DBTimeout
 
 VERSION = "0.1.0"
 logger = logging.getLogger("electrohome")
@@ -20,11 +23,11 @@ def failure(request: Request, status: int, code: str, message: str) -> JSONRespo
     }}, headers={"X-Request-ID": request.state.request_id})
 
 
-def create_app(settings: Settings | None = None) -> FastAPI:
+def create_app(settings: Settings | None = None, *, database: Database | None = None) -> FastAPI:
     settings = settings or Settings()
     logging.basicConfig(level=settings.log_level.upper(),
                         format="%(asctime)s %(levelname)s %(name)s %(message)s")
-    db = Database(settings)
+    db = database if database is not None else Database(settings)
 
     @asynccontextmanager
     async def lifespan(app: FastAPI):
@@ -57,6 +60,18 @@ def create_app(settings: Settings | None = None) -> FastAPI:
     @app.exception_handler(RequestValidationError)
     async def validation_error(request: Request, exc: RequestValidationError):
         return failure(request, 422, "VALIDATION_ERROR", "Invalid request data")
+
+    @app.exception_handler(ProjectError)
+    async def project_error(request: Request, exc: ProjectError):
+        return failure(request, exc.status, exc.code, "Project request failed")
+
+    async def database_error(request: Request, exc: Exception):
+        return failure(request, 503, "DATABASE_UNAVAILABLE", "Database not ready")
+
+    for error_type in (OperationalError, InterfaceError, DBTimeout):
+        app.add_exception_handler(error_type, database_error)
+
+    app.include_router(project_router(db))
 
     @app.get("/health", tags=["system"])
     def health():

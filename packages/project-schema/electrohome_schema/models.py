@@ -300,6 +300,26 @@ def parse_snapshot(raw: bytes) -> ProjectSnapshot:
                            parse_constant=invalid_number)
     except RecursionError as exc:
         raise ValueError('JSON_NESTING_LIMIT') from exc
+    # Reject invalid Unicode before model validation, consistently across Pydantic versions.
+    def check_strings(item):
+        if isinstance(item, str):
+            if '\x00' in item:
+                raise ValueError('INVALID_UNICODE_NUL')
+            try:
+                item.encode('utf-8')
+            except UnicodeError as exc:
+                raise ValueError('INVALID_UNICODE') from exc
+        elif isinstance(item, dict):
+            for key, child in item.items():
+                check_strings(key)
+                check_strings(child)
+        elif isinstance(item, list):
+            for child in item:
+                check_strings(child)
+    try:
+        check_strings(value)
+    except RecursionError as exc:
+        raise ValueError('JSON_NESTING_LIMIT') from exc
     snapshot = ProjectSnapshot.model_validate(value)
     canonical_bytes(snapshot)  # also rejects invalid Unicode and oversized normalized data
     return snapshot
@@ -311,6 +331,8 @@ def canonical_bytes(snapshot: ProjectSnapshot) -> bytes:
     snapshot = ProjectSnapshot.model_validate(snapshot.model_dump(mode='python'))
 
     def normalize(value):
+        if isinstance(value, str) and '\x00' in value:
+            raise ValueError('INVALID_UNICODE_NUL')
         if isinstance(value, float) and value == 0:
             return 0.0
         if isinstance(value, list):

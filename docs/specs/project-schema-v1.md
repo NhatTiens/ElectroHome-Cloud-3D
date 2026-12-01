@@ -15,3 +15,7 @@ $env:PYTHONPATH = "$PWD\packages\project-schema;$PWD\packages\electrical-core"
 py -3.13 -m electrohome_schema.export --root . --check
 ```
 If a minor-version generator difference appears, regenerate without `--check` only under locked dependencies, inspect the diff and rerun tests. Never skip the drift check.
+
+
+## MP02B update
+Parser and canonical serialization reject Unicode NUL and invalid Unicode; server rejects user REVIEWED status, uses fixed local org, and persists immutable definition fingerprints across all revisions/projects. See ADR-003. Old transport-only limitations above describe MP02A. No schema field changes or version bump.

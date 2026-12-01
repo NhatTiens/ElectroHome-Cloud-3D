@@ -16,3 +16,6 @@
 - ADR-011 (proposed scope for 02): G0.2–G0.3 versioned schema, device model and graph contract; numeric solver deferred to later explicit prompt. Preserve original grouped IDs and exact gates; use child acceptance IDs without marking original groups PASS.
 
 - ADR-002 (MP02A candidate): Pydantic authoritative model; generated JSON/TS, UUID-shaped IDs, SI, UTC and Python canonical hash; bounded parser; graph diagnostic semantics and two local Docker build contexts. Proposed choices, not original requirement text. See docs/adr/0002-versioned-project-contract.md.
+
+## MP02B
+ADR-003: PostgreSQL JSONB + immutable application revisions; full snapshot PATCH expected revision, transaction CAS and deferred pointer FK; global local-catalogue version hashes. No production auth; reject client REVIEWED; allow diagnostic drafts. Tests isolate migration downgrade to generated schema. History latest 100 entries, no list/search in this increment. These are implementation decisions, not new source requirements.

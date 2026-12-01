@@ -14,3 +14,6 @@
 Source combined G4b/c in gate table; split according to §10 without removing shared conditions. 18 months is directional, not delivery promise. All original release conditions D01–D08 and §24 retained in SOURCE.md.
 
 Current note: v0.1.0 tag confirmed; G0.0–G0.1 accepted. MP02A candidate within proposed G0.2–G0.3; original gate G0 remains TODO.
+
+## MP02B current
+MP02A reviewed; MP02B persistence/API candidate, real DB/CI validation pending. Next MP02C UI, MP02D acceptance. Gate G0 remains TODO; solver and engineering golden tests separate.
